@@ -99,16 +99,16 @@ The Framework describes value creation as a process (often drawn as a diagram):
 ### The eight content elements
 The content elements are framed as **questions**. They are linked, not stand-alone sections.
 
-| Content element | Question it answers |
+| Content element | What it covers |
 |---|---|
-| 1. **Organizational overview and external environment** | What does the organization do, and what are the circumstances under which it operates? |
-| 2. **Governance** | How does the organization's governance structure support its ability to create value in the short, medium, and long term? |
-| 3. **Business model** | What is the organization's business model (inputs, activities, outputs, outcomes)? |
-| 4. **Risks and opportunities** | What are the specific risks and opportunities that affect the organization's ability to create value, and how is it dealing with them? |
-| 5. **Strategy and resource allocation** | Where does the organization want to go, and how does it intend to get there? |
-| 6. **Performance** | To what extent has the organization achieved its strategic objectives for the period, and what are its outcomes in terms of effects on the capitals? |
-| 7. **Outlook** | What challenges and uncertainties is the organization likely to encounter in pursuing its strategy, and what are the potential implications for its business model and future performance? |
-| 8. **Basis of preparation and presentation** | How does the organization determine what matters to include in the report, and how are such matters quantified or evaluated? |
+| 1. **Organizational overview and external environment** | What the business does, and the market, legal, social, and environmental setting it works in. |
+| 2. **Governance** | How the leadership and oversight structure helps the business create value now and in the years ahead. |
+| 3. **Business model** | How the business turns inputs into outputs and outcomes through its activities. |
+| 4. **Risks and opportunities** | The particular risks and opportunities that bear on value creation, and the response to each. |
+| 5. **Strategy and resource allocation** | The strategic goals and the plan, including how resources are allocated, to reach them. |
+| 6. **Performance** | How far the period's strategic objectives were met, and the resulting effects on each of the capitals. |
+| 7. **Outlook** | The expected challenges and uncertainties ahead, and what they could mean for the business model and future results. |
+| 8. **Basis of preparation and presentation** | How the business decides which matters are material enough to report, and how it measures or assesses them. |
 
 ### The seven guiding principles (how the report is prepared)
 1. **Strategic focus and future orientation:** insight into strategy and how it relates to value creation over time.

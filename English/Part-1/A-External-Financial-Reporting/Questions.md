@@ -120,7 +120,7 @@ Answer all questions before checking [Answers.md](Answers.md). Allow about 1.5 t
 - C. The active consideration by an organization of the relationships between its operating and functional units and the capitals it uses or affects
 - D. The process of combining the sustainability report with the financial statements
 
-**19.** Which content element of an integrated report answers the question: "What challenges and uncertainties is the organization likely to encounter in pursuing its strategy, and what are the potential implications for its business model and future performance?"
+**19.** Which content element of an integrated report covers the difficulties and uncertainties a company expects to face while carrying out its strategy, and their possible effects on its business model and future results?
 - A. Outlook
 - B. Risks and opportunities
 - C. Performance
