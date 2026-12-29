@@ -22,28 +22,13 @@ IMA members must behave ethically. The Statement contains **overarching principl
 
 ### The four standards (summarized)
 
-**I. Competence**: each member should:
-- Maintain an appropriate level of professional knowledge and skills (continuing education).
-- Perform professional duties in accordance with relevant laws, regulations, and technical standards.
-- Provide decision support information and recommendations that are accurate, clear, concise, and timely, and recognize and help manage risk.
-- Recognize and communicate professional limitations or other constraints that would prevent responsible judgment or successful performance of an activity.
+**I. Competence**: members keep their professional knowledge and skills up to date; carry out their work in line with laws, regulations, and technical standards; give decision makers information and recommendations that are accurate, clear, concise, and timely, while helping identify and manage risk; and tell others when professional limitations or constraints would prevent sound judgment or successful completion of an activity.
 
-**II. Confidentiality**: each member should:
-- Keep information confidential except when disclosure is authorized or legally required.
-- Inform all relevant parties about appropriate use of confidential information and monitor to ensure compliance.
-- Refrain from using confidential information for unethical or illegal advantage.
+**II. Confidentiality**: members do not disclose confidential information unless they are authorized or legally required to; make sure colleagues and others understand how confidential information may be used and check that they comply; and never use confidential information to gain an unethical or illegal advantage.
 
-**III. Integrity**: each member should:
-- Mitigate actual conflicts of interest, regularly communicate with business associates to avoid apparent conflicts, and advise all parties of any potential conflicts.
-- Refrain from engaging in any conduct that would prejudice carrying out duties ethically.
-- Abstain from engaging in or supporting any activity that might discredit the profession.
-- Contribute to a positive ethical culture and place integrity of the profession above personal interests.
+**III. Integrity**: members reduce actual conflicts of interest, communicate regularly with business associates so that apparent conflicts do not arise, and inform the parties involved of potential conflicts; avoid behavior that would interfere with performing their duties ethically; avoid taking part in or supporting activities that could bring the profession into disrepute; and help build a positive ethical culture, putting the integrity of the profession ahead of personal interests.
 
-**IV. Credibility**: each member should:
-- Communicate information fairly and objectively.
-- Provide all relevant information that could reasonably be expected to influence an intended user's understanding of reports, analyses, or recommendations.
-- Report any delays or deficiencies in information, timeliness, processing, or internal controls in conformance with organization policy and/or applicable law.
-- Communicate professional limitations or other constraints that would preclude responsible judgment or successful performance of an activity.
+**IV. Credibility**: members communicate information fairly and objectively; disclose all relevant information that could reasonably be expected to affect a user's understanding of their reports, analyses, or recommendations; report delays or weaknesses in information, timeliness, processing, or internal controls as required by organizational policy or law; and disclose professional limitations or constraints that would prevent responsible judgment or successful performance.
 
 **Memory aid:** the standards are often remembered as **C-C-I-C** (Competence, Confidentiality, Integrity, Credibility) and the principles as **H-F-O-R** (Honesty, Fairness, Objectivity, Responsibility).
 
