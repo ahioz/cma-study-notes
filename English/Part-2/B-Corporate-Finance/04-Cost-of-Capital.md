@@ -65,7 +65,7 @@ A **break point** is the total amount of new capital at which a component's cost
 > **Example 4.2: Marginal cost of capital schedule**
 > Najran Industries expects retained earnings of $3 million this year. Equity is 50% of the capital structure.
 > Retained earnings break point = 3,000,000 ÷ 0.50 = **$6 million** of total new capital.
-> - Up to $6 million: WACC = **8.50%** (using retained earnings at 11.2%; or 8.40% on the DDM basis)
+> - Up to $6 million (retained earnings, DDM basis ke = 11.0%, so both segments use the same method): WACC = 0.40 × 5.25% + 0.10 × 8.0% + 0.50 × 11.0% = **8.40%**
 > - Above $6 million: new equity at 11.32% (DDM basis) → WACC = 0.40 × 5.25% + 0.10 × 8.0% + 0.50 × 11.32% = **8.56%**
 >
 > If lenders charge 8% (6% after tax) on debt above $4 million, there is another break point at 4,000,000 ÷ 0.40 = $10 million, and the MCC rises again.
@@ -91,7 +91,7 @@ A **break point** is the total amount of new capital at which a component's cost
 > | B | $3 million | 9.0% |
 > | C | $4 million | 8.53% |
 >
-> Funding A and B uses $6 million at 8.50%: both are accepted (IRR > MCC). Project C requires capital above the $6 million break point, costing 8.56%; its IRR of 8.53% is below that cost, so C is **rejected**, even though it exceeds the average WACC of 8.50%.
+> Funding A and B uses $6 million at 8.40%: both are accepted (IRR > MCC). Project C requires capital above the $6 million break point, costing 8.56%; its IRR of 8.53% is below that cost, so C is **rejected**, even though it exceeds the 8.40% WACC of the first $6 million.
 
 ## 4.5 Taxes and capital structure (LOS B.2.v)
 
