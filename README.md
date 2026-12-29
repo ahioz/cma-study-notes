@@ -25,7 +25,7 @@ Free, complete study material for the **CMA (Certified Management Accountant)** 
 ### Part 1: Financial Planning, Performance, and Analytics
 | Section | Weight | English | Arabic | PDF (English) | PDF (Arabic) |
 |---|---|---|---|---|---|
-| A. External Financial Reporting Decisions | 15% | [Open](English/Part-1/A-External-Financial-Reporting) | [فتح](Arabic/Part-1/A-External-Financial-Reporting) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/PDF/English/CMA-Part1-A-External-Financial-Reporting-EN.pdf) | Soon |
+| A. External Financial Reporting Decisions | 15% | [Open](English/Part-1/A-External-Financial-Reporting) | [فتح](Arabic/Part-1/A-External-Financial-Reporting) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/PDF/English/CMA-Part1-A-External-Financial-Reporting-EN.pdf) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/PDF/Arabic/CMA-Part1-A-External-Financial-Reporting-AR.pdf) |
 | B. Planning, Budgeting, and Forecasting | 20% | [Open](English/Part-1/B-Planning-Budgeting-Forecasting) | [فتح](Arabic/Part-1/B-Planning-Budgeting-Forecasting) | Soon | Soon |
 | C. Performance Management | 20% | [Open](English/Part-1/C-Performance-Management) | [فتح](Arabic/Part-1/C-Performance-Management) | Soon | Soon |
 | D. Cost Management | 15% | [Open](English/Part-1/D-Cost-Management) | [فتح](Arabic/Part-1/D-Cost-Management) | Soon | Soon |
