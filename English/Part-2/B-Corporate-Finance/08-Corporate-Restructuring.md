@@ -1,11 +1,11 @@
 # 8. Corporate Restructuring
 
 **Part 2 · Section B · Topic 8**
-**LOS covered:** B.5.a to B.5.e
+**LOS covered:** B.5.a to B.5.g
 
 ---
 
-## 8.1 Forms of corporate restructuring (LOS B.5.a)
+## 8.1 Forms of corporate restructuring (LOS B.5.a, B.5.c)
 
 **Corporate restructuring** changes a company's ownership, assets, or capital structure to increase value. It may **expand** the company (combinations), **contract** it (divestitures), or **reorganize** its ownership and financing.
 
@@ -52,6 +52,16 @@ An **LBO** is the acquisition of a company (or a division) financed mostly with 
 
 **Reasons for contraction:** the unit does not fit the strategy, has low returns, needs capital the parent cannot provide, is worth more to another owner, or its value is hidden inside a conglomerate (a "conglomerate discount"); also, to raise cash, to satisfy regulators (antitrust), or to focus management attention.
 
+### How restructuring can benefit shareholders (LOS B.5.d)
+- **Unlocking hidden value:** after a spin-off or carve-out, the market values each business separately and analysts follow it closely, which can remove a conglomerate discount.
+- **Sharper management focus and incentives:** managers of a standalone unit can receive stock-based pay tied to its own results.
+- **Better capital allocation:** each company raises capital at a cost suited to its own risk, and weak units no longer absorb funds from strong ones.
+- **Cash for better uses:** divestiture or carve-out proceeds can repay debt, fund growth, or be returned to shareholders.
+- **Discipline and efficiency:** LBOs and recapitalizations use debt to force cost control and careful investment.
+- **Choice for investors:** shareholders can keep, sell, or rebalance their holdings in each separate business.
+
+Restructuring also carries costs (transaction fees, dis-synergies from separating shared services, tax costs), so benefits must be weighed against them.
+
 ## 8.2 Takeover defenses (LOS B.5.b)
 
 Target managements may resist hostile bids. Defenses may protect shareholders (by forcing a higher price) or may entrench managers at shareholders' expense.
@@ -82,7 +92,7 @@ Target managements may resist hostile bids. Defenses may protect shareholders (b
 | **Litigation** | Suing on antitrust or securities law grounds to delay the bid |
 | **Share repurchase / self-tender** | Buying back shares to raise the price and reduce shares available |
 
-## 8.3 Reasons and evaluation of combinations (LOS B.5.c)
+## 8.3 Reasons and evaluation of combinations (LOS B.5.d, B.5.e, B.5.g)
 
 ### Valid motives: synergies
 **Synergy** exists when the combined company is worth more than the sum of the separate companies: **V(AT) > V(A) + V(T)**.
@@ -124,9 +134,11 @@ Target managements may resist hostile bids. Defenses may protect shareholders (b
 >
 > EPS rises because Najd pays a P/E of 10 (30 ÷ 3.00) while its own P/E is 20: this is **bootstrapping**, and it does not create value by itself. The decision should rest on NPV (synergies vs. premium), not on EPS.
 
-**Other considerations:** due diligence, integration costs and cultural fit, antitrust and regulatory approval, accounting (acquisition method, goodwill), tax effects, and post-merger integration planning.
+**Qualitative factors (LOS B.5.g):** strategic fit, compatibility of corporate cultures, quality and retention of the target's management and key employees, customer and supplier reactions, antitrust and regulatory approval, legal and environmental liabilities found in due diligence, integration complexity (systems, processes), reputation, and the effect on the acquirer's risk profile and credit rating. Many combinations fail to deliver the expected synergies because of poor integration, so these factors can outweigh a positive NPV estimate.
 
-## 8.4 Valuing a business using discounted cash flow (LOS B.5.d)
+**Quantitative factors:** NPV (synergy less premium), DCF and multiples-based values, EPS effects, effect on leverage and credit metrics, integration and transaction costs, and tax effects.
+
+## 8.4 Valuing a business using discounted cash flow (LOS B.5.f)
 
 The **DCF (intrinsic) method** values a business as the present value of its expected **free cash flows**.
 
@@ -156,7 +168,7 @@ Steps:
 >
 > The terminal value accounts for about 74% of the enterprise value, so the valuation is very sensitive to WACC and g: always run sensitivity analysis.
 
-## 8.5 Other valuation methods (LOS B.5.e)
+## 8.5 Other valuation methods (LOS B.5.g)
 
 | Method | Approach | Strengths and weaknesses |
 |---|---|---|
