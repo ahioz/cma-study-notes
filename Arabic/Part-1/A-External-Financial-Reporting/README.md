@@ -3,10 +3,11 @@
 # الجزء الأول · القسم A: قرارات التقارير المالية الخارجية
 
 <!--PDF-->
-> 📥 **حمّل هذا القسم كملف PDF:** [PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/PDF/Arabic/CMA-Part1-A-External-Financial-Reporting-AR.pdf) · [PDF إنجليزي](https://github.com/ahioz/cma-study-notes/raw/main/PDF/English/CMA-Part1-A-External-Financial-Reporting-EN.pdf)
+> 📥 **حمّل هذا القسم كملف PDF:** [PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/CMA-Part1-A-External-Financial-Reporting-AR.pdf) · [PDF إنجليزي](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/A-External-Financial-Reporting/CMA-Part1-A-External-Financial-Reporting-EN.pdf)
 >
 > الملفات أدناه للقراءة أونلاين. وللاحتفاظ بالمادة أو طباعتها استخدم ملف PDF.
 <!--/PDF-->
+
 
 **الوزن في الامتحان: 15% من الجزء الأول** · مستويات التغطية A وB وC
 

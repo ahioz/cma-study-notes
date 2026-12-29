@@ -25,7 +25,7 @@ Free, complete study material for the **CMA (Certified Management Accountant)** 
 ### Part 1: Financial Planning, Performance, and Analytics
 | Section | Weight | Download (English) | Download (Arabic) | Read online |
 |---|---|---|---|---|
-| A. External Financial Reporting Decisions | 15% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/PDF/English/CMA-Part1-A-External-Financial-Reporting-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/PDF/Arabic/CMA-Part1-A-External-Financial-Reporting-AR.pdf) | [English](English/Part-1/A-External-Financial-Reporting) · [عربي](Arabic/Part-1/A-External-Financial-Reporting) |
+| A. External Financial Reporting Decisions | 15% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/A-External-Financial-Reporting/CMA-Part1-A-External-Financial-Reporting-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/CMA-Part1-A-External-Financial-Reporting-AR.pdf) | [English](English/Part-1/A-External-Financial-Reporting) · [عربي](Arabic/Part-1/A-External-Financial-Reporting) |
 | B. Planning, Budgeting, and Forecasting | 20% | Coming soon | قريبًا | [English](English/Part-1/B-Planning-Budgeting-Forecasting) · [عربي](Arabic/Part-1/B-Planning-Budgeting-Forecasting) |
 | C. Performance Management | 20% | Coming soon | قريبًا | [English](English/Part-1/C-Performance-Management) · [عربي](Arabic/Part-1/C-Performance-Management) |
 | D. Cost Management | 15% | Coming soon | قريبًا | [English](English/Part-1/D-Cost-Management) · [عربي](Arabic/Part-1/D-Cost-Management) |

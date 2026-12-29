@@ -1,10 +1,11 @@
 # Part 1 · Section A: External Financial Reporting Decisions
 
 <!--PDF-->
-> 📥 **Download this section as a PDF:** [English PDF](https://github.com/ahioz/cma-study-notes/raw/main/PDF/English/CMA-Part1-A-External-Financial-Reporting-EN.pdf) · [Arabic PDF](https://github.com/ahioz/cma-study-notes/raw/main/PDF/Arabic/CMA-Part1-A-External-Financial-Reporting-AR.pdf)
+> 📥 **Download this section as a PDF:** [English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/A-External-Financial-Reporting/CMA-Part1-A-External-Financial-Reporting-EN.pdf) · [Arabic PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/CMA-Part1-A-External-Financial-Reporting-AR.pdf)
 >
 > The files below are for reading online. To keep or print the material, use the PDF.
 <!--/PDF-->
+
 
 **Exam weight: 15% of Part 1** · Coverage levels A, B, and C
 
