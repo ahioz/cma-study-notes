@@ -44,7 +44,7 @@ A **customer profitability analysis** starts from the gross margin (or contribut
 > | **Customer profit (customer-level operating income)** | **215,400** | **13,200** |
 > | Customer profit as % of sales | 23.9% | 4.4% |
 >
-> The small stores produce one-quarter of the hypermarket's gross margin but cost more than six times as much to serve. This does not automatically mean they should be dropped; it means management should act.
+> The small stores produce one-third of the hypermarket's gross margin but cost more than six times as much to serve. This does not automatically mean they should be dropped; it means management should act.
 
 ### Using controllable margin to evaluate customers and products (LOS C.3.d)
 When deciding whether to keep, improve, or drop a customer or product, use the margin that would actually be lost: the **contribution (or controllable) margin after avoidable customer- or product-level costs**, not a figure that includes allocated common costs.
@@ -55,7 +55,7 @@ Possible actions to improve unprofitable customers or products:
 - Reprice: introduce **delivery fees** or volume-based price lists.
 - Reduce costly activities (fewer sales visits; fewer special packaging requests).
 - Bundle or cross-sell higher-margin products.
-- **Drop** the customer or product only if the lost margin is less than the avoidable costs, and after considering strategic effects (lost market presence, effect on other sales, fixed costs that remain).
+- **Drop** the customer or product only if the contribution margin lost is less than the costs that would be avoided (that is, its margin after avoidable costs is negative), and after considering strategic effects (lost market presence, effect on other sales, fixed costs that remain).
 
 ## 3.3 Return on investment (LOS C.3.e, C.3.f)
 

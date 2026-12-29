@@ -6,7 +6,7 @@
 
 | | Option | Link |
 |---|---|---|
-| 📚 | **Download the whole part** in one PDF (344 pages, 2.4 MB) | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/CMA-Part-2-Complete-EN.pdf) |
+| 📚 | **Download the whole part** in one PDF (345 pages, 2.4 MB) | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/CMA-Part-2-Complete-EN.pdf) |
 | 📘 | **Download one section** as a PDF | "Whole section" column below |
 | 📄 | **Download one topic** | "Topic PDFs" column below |
 | 📖 | **Read online** without downloading | "Read online" column below |

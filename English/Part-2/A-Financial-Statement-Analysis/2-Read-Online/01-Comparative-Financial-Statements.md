@@ -84,7 +84,7 @@ Common-size analysis removes the effect of size, so it allows comparison:
 > | **Operating income** | **11.7%** | **11.0%** |
 > | Interest | 1.6% | 1.6% |
 > | Income tax | 2.5% | 2.3% |
-> | **Net income** | **7.5%** | **7.0%** |
+> | **Net income** | **7.55%** | **7.0%** |
 >
 > **Interpretation:** the cost of goods sold rose from 65% to 67% of sales, cutting the gross margin by 2 percentage points. Better control of SG&A (down 1.2 points) offset part of this, but the operating margin still fell from 11.7% to 11.0%. Management should investigate pricing pressure or rising input costs.
 

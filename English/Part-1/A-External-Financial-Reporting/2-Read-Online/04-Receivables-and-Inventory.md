@@ -285,7 +285,7 @@ Ending inventory at cost = Ending inventory at retail × Cost-to-retail ratio
 | Matching of current costs with current revenues | Poorer | Better |
 | Balance sheet relevance | Better | Poorer |
 
-When prices are **falling**, the effects reverse. Weighted average is always between FIFO and LIFO.
+When prices are **falling**, the effects reverse. When prices move steadily in one direction, weighted average falls between FIFO and LIFO.
 
 ## 4.8 Inventory errors (LOS A.2.g)
 

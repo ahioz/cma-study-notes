@@ -143,7 +143,7 @@ The gross margin depends on **selling prices, unit costs, sales volume, and prod
 | **Operating margin** | Profitability of core operations after operating expenses | Gross margin less selling, R&D, and administrative expenses as a percentage of sales (common-size analysis); operating leverage |
 | **Net margin** | Overall profitability after financing costs, taxes, and non-operating items | Interest burden, effective tax rate, one-time gains and losses, discontinued operations |
 
-At Najd Industrial, the gross margin fell 2.0 points, the SG&A ratio improved 1.2 points, depreciation 0.2 points, so the operating margin fell about 0.7 points; interest and taxes were stable as a percentage of sales, so the net margin fell about 0.55 points.
+At Najd Industrial, the gross margin fell 2.0 points, the SG&A ratio improved about 1.2 points and depreciation about 0.1 point, so the operating margin fell about 0.7 points (11.67% → 10.97%). Interest was almost unchanged as a percentage of sales (+0.04 point), and income tax fell about 0.2 point (because pre-tax income fell as a percentage of sales), so the net margin fell about 0.55 points (7.55% → 7.0%).
 
 ## 4.7 Variation analysis (LOS A.3.i)
 

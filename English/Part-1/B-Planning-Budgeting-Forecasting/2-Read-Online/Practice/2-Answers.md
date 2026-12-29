@@ -63,7 +63,7 @@
 
 **21. C.** The slope (b) is the variable cost per unit of the driver. A is the intercept (1,500). B is R². D is unrelated.
 
-**22. A.** 1,500 + 3.2 × 4,000 = **$14,300**. B omits the fixed cost. C adds instead of multiplying. D is wrong.
+**22. A.** 1,500 + 3.2 × 4,000 = **$14,300**. B omits the fixed cost. C uses 1,000 hours instead of 4,000 (1,500 + 3.2 × 1,000 = 4,700). D is wrong.
 
 **23. D.** Variable rate = (61,000 – 43,000) ÷ (9,000 – 5,000) = $4.50 per hour. Fixed cost = 61,000 – 4.50 × 9,000 = **$20,500**. A is the change in cost. B is total cost at the low point. C is the variable cost at the high point.
 
@@ -105,7 +105,7 @@
 
 **42. A.** Purchases = 106,000 × $3 = $318,000. Payments = 90,000 + 40% × 318,000 = **$217,200**. B is total purchases. C applies the next period's 60% share instead of 40% (90,000 + 60% × 318,000 = 280,800). D is only 40% of purchases.
 
-**43. D.** 30% × 240,000 + 65% × 200,000 = 72,000 + 130,000 = **$202,000**. A is February sales. B and C use incorrect percentages.
+**43. D.** 30% × 240,000 + 65% × 200,000 = 72,000 + 130,000 = **$202,000**. A is February sales. B collects 70% of January sales, ignoring the 5% that is never collected (72,000 + 140,000). C applies the 65% to February sales instead of January sales (72,000 + 156,000).
 
 **44. B.** Labor is needed to produce units, so the labor budget uses units to be produced. A ignores inventory changes. C and D are wrong.
 

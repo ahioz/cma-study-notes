@@ -325,7 +325,7 @@ A **component** has operations and cash flows that can be clearly distinguished,
 2. **Stock dividends and splits do not change total equity.** Small stock dividends move **fair value** from retained earnings; large ones move **par value**; splits move nothing.
 3. **Cumulative preferred dividends in arrears** are disclosed, not recorded as liabilities, until declared.
 4. Revenue follows **control transfer**, not cash receipt. Know the **five steps** and the **three over-time criteria**.
-5. Variable consideration is included only if a significant reversal is **not probable** (the constraint).
+5. Variable consideration is included only to the extent that it is **probable (IFRS: highly probable) that a significant reversal will not occur** (the constraint).
 6. Allocate the transaction price based on **relative standalone selling prices**; the residual approach is allowed only when the SSP is highly variable or uncertain.
 7. A **consignor** recognizes revenue when the consignee sells to the end customer. An **agent** reports revenue **net**.
 8. On disposal of a fixed asset, **update depreciation to the date of sale** before calculating the gain or loss.

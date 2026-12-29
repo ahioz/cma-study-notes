@@ -19,6 +19,8 @@ The **SDLC** is a structured sequence of phases for developing or acquiring an i
 | **6. Implementation (conversion)** | Train users; convert data; switch to the new system | System in production |
 | **7. Operation and maintenance** | Run the system; fix errors; make enhancements; **post-implementation review** | Change requests, review report |
 
+**IMA LOS wording.** The CMA LOS describes the SDLC as: **systems analysis** (survey the current system, find needs, and assess feasibility); **conceptual design** (create and evaluate general design alternatives that meet the requirements, including make, buy or outsource); **physical design** (turn the chosen concept into detailed specifications for outputs, inputs, files and databases, programs, procedures, and controls); **implementation and conversion** (build or install, test, train, convert data, and switch over); and **operations and maintenance** (run, review after implementation, and change the system). In the table above, 'planning and feasibility' and 'systems analysis' together correspond to systems analysis; 'systems design' corresponds to conceptual plus physical design; and development, testing, and implementation correspond to implementation and conversion.
+
 **Conversion (changeover) methods**
 
 | Method | Description | Risk | Cost |
@@ -174,7 +176,7 @@ A **blockchain** is a type of DLT in which transactions are grouped into **block
 
 ## 3.8 Exam traps
 
-1. SDLC order: **planning/feasibility, analysis, design, development, testing, implementation, maintenance**.
+1. SDLC (LOS wording): **systems analysis → conceptual design → physical design → implementation and conversion → operations and maintenance**. Many texts expand this into planning/feasibility, analysis, design, development, testing, implementation, and maintenance.
 2. **Parallel** conversion is the safest and most expensive; **direct** conversion is the riskiest and cheapest.
 3. **Agile** delivers in short iterations with continuous feedback; **waterfall** completes phases in sequence.
 4. **RPA** automates rules-based, repetitive tasks on existing interfaces; it does not exercise judgment.

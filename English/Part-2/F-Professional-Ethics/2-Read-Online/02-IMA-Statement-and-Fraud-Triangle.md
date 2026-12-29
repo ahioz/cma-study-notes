@@ -22,7 +22,7 @@ IMA members must behave ethically. The Statement contains **overarching principl
 
 ### The four standards (summarized)
 
-**I. Competence**: members keep their professional knowledge and skills up to date; carry out their work in line with laws, regulations, and technical standards; give decision makers information and recommendations that are accurate, clear, concise, and timely, while helping identify and manage risk; and tell others when professional limitations or constraints would prevent sound judgment or successful completion of an activity.
+**I. Competence**: members keep their professional knowledge and skills up to date; carry out their work in line with laws, regulations, and technical standards; give decision makers information and recommendations that are accurate, clear, concise, and timely; and help identify and manage risk.
 
 **II. Confidentiality**: members do not disclose confidential information unless they are authorized or legally required to; make sure colleagues and others understand how confidential information may be used and check that they comply; and never use confidential information to gain an unethical or illegal advantage.
 
@@ -47,7 +47,7 @@ To evaluate a situation:
 | Situation | Standard(s) violated |
 |---|---|
 | Preparing a cost analysis without the necessary expertise, or ignoring new accounting rules | **Competence** |
-| Failing to tell management that a budget is unreliable because data were incomplete | **Competence** (communicate limitations) and **Credibility** |
+| Failing to tell management that a budget is unreliable because data were incomplete | **Credibility** (report deficiencies in information; communicate professional limitations) |
 | Telling a friend about the company's unannounced acquisition plans; using inside information to buy shares | **Confidentiality** (and **Integrity**; illegal insider trading) |
 | Discussing a client's financial problems at a social event | **Confidentiality** |
 | Approving purchases from a company owned by a relative without disclosure; accepting expensive gifts from a supplier | **Integrity** (conflict of interest) |
@@ -120,7 +120,7 @@ The **fraud triangle** (developed by criminologist Donald Cressey) explains why 
 ## 2.7 Exam traps
 
 1. Principles: **Honesty, Fairness, Objectivity, Responsibility**. Standards: **Competence, Confidentiality, Integrity, Credibility**.
-2. Communicating limitations appears under **Competence** and **Credibility**.
+2. Communicating professional limitations or other constraints is under **Credibility** in the current Statement (it was under Competence before 2017).
 3. Conflicts of interest → **Integrity**; disclosing all relevant information and reporting control deficiencies → **Credibility**; misuse of inside information → **Confidentiality**.
 4. Resolution: **do not ignore** the issue; weigh **risks and protections against retaliation** → follow the organization's **established policies** (including an **anonymous reporting system**) → only **if there are no policies**: **immediate supervisor** (or **next level of management** if the supervisor is involved), **IMA anonymous helpline**, **own attorney** → if unsuccessful, consider **disassociating** from the organization.
 5. The rule that contacting **outside authorities** is inappropriate **unless there is a clear legal violation** comes from the **pre-2017** Statement; the current Statement has no such clause and does not name the audit committee or board. Disclosure of confidential information is still limited by **Confidentiality** (only when authorized or legally required).

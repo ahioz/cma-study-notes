@@ -120,7 +120,7 @@ A transaction denominated in a foreign currency creates **transaction exposure**
 > | | If spot = 1.30: 1,300,000 – 20,000 | 1,280,000 (keeps the upside) |
 > | **Unhedged** | Depends on spot at settlement | Uncertain |
 >
-> Here the money market hedge yields more than the forward (the forward is not exactly at interest rate parity), so it is the better locked-in choice. The option is best only if the company expects the pound to rise above about $1.26 (break-even with the forward = 1.24 + 0.02) and wants to keep that upside.
+> Here the money market hedge yields more than the forward (the forward is not exactly at interest rate parity), so it is the better locked-in choice. The option is best only if the company expects the pound to rise above about $1.27 (break-even with the money market hedge: (1,253,094 + 20,000) ÷ 1,000,000 = $1.273; against the forward alone, the break-even would be 1.24 + 0.02 = $1.26) and wants to keep that upside.
 
 ## 9.7 International diversification (LOS B.6.g)
 

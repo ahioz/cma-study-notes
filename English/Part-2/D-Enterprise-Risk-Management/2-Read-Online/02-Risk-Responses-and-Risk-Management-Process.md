@@ -17,6 +17,8 @@
 
 The choice depends on the company's **risk appetite**, the **cost-benefit** of each response, and the response's effect on other risks (e.g., outsourcing reduces operational risk but creates supplier risk). Several responses are often combined (e.g., reduce through controls and transfer the residual catastrophic exposure through insurance).
 
+> **Terminology note:** COSO 2017 calls the responses **accept** (= retain), **avoid**, **pursue** (= exploit), **reduce**, and **share** (= transfer). The IMA LOS (D.1.h) writes "exploit (accept)": in that wording, "accept" means deliberately accepting (taking on) more risk to capture an opportunity. Read the question's description of the action, not just the label.
+
 ## 2.2 Risk transfer: insurance and debt (LOS D.i)
 
 ### Insurance
@@ -160,7 +162,7 @@ A **risk register** records each risk, its owner, causes, likelihood and impact,
 
 ## 2.10 Exam traps
 
-1. The five responses: **avoid, retain (accept), reduce, transfer (share), exploit**.
+1. The five responses: **avoid, retain (accept), reduce, transfer (share), exploit (pursue)**. Labels differ: COSO 2017 uses "accept" for retain, while the IMA LOS writes "exploit (accept)". Identify the response from the action described, not the label.
 2. Insurance usually costs **more** than expected loss; it is bought to reduce volatility and protect against unaffordable losses.
 3. **Inherent** risk = before responses; **residual** risk = after responses.
 4. **Appetite** = how much risk the organization is willing to accept; **tolerance** = acceptable variation; **capacity** = maximum it can bear.

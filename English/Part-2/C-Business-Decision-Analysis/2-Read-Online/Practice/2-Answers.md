@@ -129,7 +129,7 @@
 
 **53. B.** (100 – 60) ÷ 60 = **66.7%**. *Why not the others:* A is the markup on price (CM ratio); C is the variable cost ratio; D is 60 ÷ 40.
 
-**54. A.** Target profit = 180,000 ÷ 20,000 = $9; price = 45 + 9 = **$54**. *Why not the others:* B adds 12% to full cost; C earns no return; D divides invested capital by units.
+**54. A.** Target profit = 12% × 1,500,000 = $180,000; markup per unit = 180,000 ÷ 20,000 = $9; price = 45 + 9 = **$54**. *Why not the others:* B adds 12% to full cost; C earns no return; D divides invested capital by units.
 
 **55. B.** Prices may be too high to sell the planned volume or too low to capture value. *Why not the others:* A it is simple; C it is common for custom products; D not necessarily.
 

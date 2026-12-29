@@ -59,6 +59,8 @@ Management has prepared three scenarios for the project's NPV at the risk-adjust
 | Expected | 0.60 | 120,000 |
 | Favorable tariffs | 0.20 | 300,000 |
 
+The scenario NPVs come from management's separate operating forecasts for each scenario. They are not derived from the $260,000 single-point estimate, so the probability-weighted expected NPV need not equal the point-estimate NPV.
+
 The plant is designed so that a second phase could be added in Year 3 if results are good, and the panels could be sold to another operator if the project fails.
 
 **Required:**
@@ -156,6 +158,8 @@ The project is acceptable even at the risk-adjusted rate. **Advantages** of a ri
 - Expected NPV = 0.2 × (–150,000) + 0.6 × 120,000 + 0.2 × 300,000 = **$102,000**
 - Standard deviation = √[0.2 × (–252,000)² + 0.6 × (18,000)² + 0.2 × (198,000)²] = **$144,000**
 - Probability of a negative NPV = **20%** (the poor scenario)
+
+Note that the expected NPV from the scenarios ($102,000) differs from the point-estimate NPV in requirement 1 ($92,601) because the scenarios use different underlying forecasts.
 
 The project has a positive expected NPV but a significant chance of loss; management must judge whether this fits its risk appetite and whether the options below reduce the downside.
 

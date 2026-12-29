@@ -75,7 +75,7 @@ Common methods:
 
 > **Example 1.1: Recognizing fraud schemes**
 > - A payroll clerk who can both add new employees and process payments creates "employees" who do not exist and directs their pay to her own account → **ghost employee payroll fraud**; control: segregate HR and payroll functions.
-> - An accounts payable supervisor adds a company owned by his brother-in-law to the vendor file and approves its invoices for consulting that was never provided → **fictitious vendor / corruption (conflict of interest)**; controls: independent vendor setup and verification, three-way match, conflict-of-interest disclosures.
+> - An accounts payable supervisor adds a company owned by his brother-in-law to the vendor file and approves its invoices for consulting that was never provided → **fictitious (shell) vendor billing scheme, an asset misappropriation**, because no services were provided (it would be a **conflict of interest (corruption)** only if the brother-in-law's company had actually performed the work while the relationship was concealed); controls: independent vendor setup and verification, three-way match, conflict-of-interest disclosures.
 > - A cashier who also posts receivables steals Customer A's payment and later credits A's account with Customer B's payment → **lapping**; control: separate cash handling from posting; independent customer statements.
 > - Management records shipments made on January 3 as December sales to meet annual targets → **financial statement fraud (premature revenue recognition)**.
 

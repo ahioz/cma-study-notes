@@ -54,7 +54,7 @@ B: voting shares decide consolidation under the voting interest model, not the V
 A and B ignore or misapply the NCI. C uses incorrect amounts.
 
 **12. C.** 1,000,000 + 25% × 400,000 – 25% × 120,000 = 1,000,000 + 100,000 – 30,000 = **$1,070,000**.
-A ignores the dividends. B treats the dividends received ($30,000) as the only income, as under the cost method. D ignores both.
+A ignores the dividends. B adds the dividends received (25% × 120,000 = 30,000) to the investment and ignores the share of income: 1,000,000 + 30,000. Dividends reduce an equity-method investment. (Under the cost method the carrying amount would stay at $1,000,000.) D ignores both.
 
 **13. B.** Unrealized profit = (80,000 – 50,000) × 25% = $7,500. The sale is **upstream** (subsidiary to parent), so NCI bears its 20% share: 20% × 7,500 = **$1,500**.
 A would be correct for a downstream sale. C is the parent's share ($6,000). D is the total elimination.
