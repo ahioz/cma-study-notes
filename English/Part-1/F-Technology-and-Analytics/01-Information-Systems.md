@@ -64,6 +64,7 @@ An **ERP system** integrates all business processes and functions (finance, purc
 - **Consolidated reporting** for multiple entities, currencies, and accounting standards.
 
 **Benefits and costs of ERP (LOS F.1.d)**
+
 | Benefits | Costs and risks |
 |---|---|
 | Single version of the truth; consistent data | High cost of software, hardware, consulting, and training |
