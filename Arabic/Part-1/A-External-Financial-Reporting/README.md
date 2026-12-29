@@ -3,10 +3,29 @@
 # الجزء الأول · القسم A: قرارات التقارير المالية الخارجية
 
 <!--PDF-->
-> 📥 **حمّل هذا القسم كملف PDF:** [PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/CMA-Part1-A-External-Financial-Reporting-AR.pdf) · [PDF إنجليزي](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/A-External-Financial-Reporting/CMA-Part1-A-External-Financial-Reporting-EN.pdf)
->
-> الملفات أدناه للقراءة أونلاين. وللاحتفاظ بالمادة أو طباعتها استخدم ملف PDF.
+## 📥 التحميل كملفات PDF
+
+| الملف | PDF |
+|---|---|
+| القسم كاملًا (كل الملفات في ملف واحد) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/PDF/00-Complete-Section-AR.pdf) |
+| 1. القوائم المالية (Financial Statements) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/PDF/01-Financial-Statements-AR.pdf) |
+| 2. القوائم المالية الموحدة (Consolidated Financial Statements) وفق U.S. GAAP | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/PDF/02-Consolidated-Financial-Statements-AR.pdf) |
+| 3. التقارير المتكاملة (Integrated Reporting) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/PDF/03-Integrated-Reporting-AR.pdf) |
+| 4. تقييم الأصول (1): الذمم المدينة والمخزون | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/PDF/04-Receivables-and-Inventory-AR.pdf) |
+| 5. تقييم الأصول (2): الاستثمارات والإهلاك والهبوط في القيمة | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/PDF/05-Investments-PPE-and-Impairment-AR.pdf) |
+| 6. الالتزامات وضرائب الدخل والإيجارات | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/PDF/06-Liabilities-Income-Taxes-and-Leases-AR.pdf) |
+| 7. عمليات حقوق الملكية والاعتراف بالإيراد وقياس الدخل | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/PDF/07-Equity-Revenue-and-Income-Measurement-AR.pdf) |
+| 8. أهم الفروق بين U.S. GAAP وIFRS | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/PDF/08-US-GAAP-vs-IFRS-AR.pdf) |
+| الأسئلة التدريبية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/PDF/Questions-AR.pdf) |
+| الإجابات والشرح | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/PDF/Answers-AR.pdf) |
+| الحالات العملية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/PDF/Case-Studies-AR.pdf) |
+
+النسخة الإنجليزية: [⬇ القسم كاملًا بالإنجليزية](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/A-External-Financial-Reporting/PDF/00-Complete-Section-EN.pdf)
+
+الملفات أدناه للقراءة أونلاين. وللاحتفاظ بالمادة أو طباعتها استخدم ملفات PDF.
 <!--/PDF-->
+
+
 
 
 **الوزن في الامتحان: 15% من الجزء الأول** · مستويات التغطية A وB وC

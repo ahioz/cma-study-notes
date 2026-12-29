@@ -1,10 +1,29 @@
 # Part 1 · Section A: External Financial Reporting Decisions
 
 <!--PDF-->
-> 📥 **Download this section as a PDF:** [English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/A-External-Financial-Reporting/CMA-Part1-A-External-Financial-Reporting-EN.pdf) · [Arabic PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/CMA-Part1-A-External-Financial-Reporting-AR.pdf)
->
-> The files below are for reading online. To keep or print the material, use the PDF.
+## 📥 Download as PDF
+
+| File | PDF |
+|---|---|
+| Complete section (all files in one PDF) | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/A-External-Financial-Reporting/PDF/00-Complete-Section-EN.pdf) |
+| 1. Financial Statements | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/A-External-Financial-Reporting/PDF/01-Financial-Statements-EN.pdf) |
+| 2. Consolidated Financial Statements (U.S. GAAP) | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/A-External-Financial-Reporting/PDF/02-Consolidated-Financial-Statements-EN.pdf) |
+| 3. Integrated Reporting | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/A-External-Financial-Reporting/PDF/03-Integrated-Reporting-EN.pdf) |
+| 4. Asset Valuation I: Receivables and Inventory | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/A-External-Financial-Reporting/PDF/04-Receivables-and-Inventory-EN.pdf) |
+| 5. Asset Valuation II: Investments, Depreciation, and Impairment | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/A-External-Financial-Reporting/PDF/05-Investments-PPE-and-Impairment-EN.pdf) |
+| 6. Liabilities, Income Taxes, and Leases | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/A-External-Financial-Reporting/PDF/06-Liabilities-Income-Taxes-and-Leases-EN.pdf) |
+| 7. Equity Transactions, Revenue Recognition, and Income Measurement | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/A-External-Financial-Reporting/PDF/07-Equity-Revenue-and-Income-Measurement-EN.pdf) |
+| 8. Major Differences Between U.S. GAAP and IFRS | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/A-External-Financial-Reporting/PDF/08-US-GAAP-vs-IFRS-EN.pdf) |
+| Practice questions | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/A-External-Financial-Reporting/PDF/Questions-EN.pdf) |
+| Answers and explanations | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/A-External-Financial-Reporting/PDF/Answers-EN.pdf) |
+| Case studies | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/A-External-Financial-Reporting/PDF/Case-Studies-EN.pdf) |
+
+Arabic version: [⬇ complete section in Arabic](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/PDF/00-Complete-Section-AR.pdf)
+
+The Markdown files below are for reading online. To keep or print the material, use the PDFs.
 <!--/PDF-->
+
+
 
 
 **Exam weight: 15% of Part 1** · Coverage levels A, B, and C
