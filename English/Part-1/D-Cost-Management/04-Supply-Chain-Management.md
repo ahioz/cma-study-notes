@@ -149,11 +149,7 @@ A **supply chain** is the flow of goods, services, information, and money from t
 >
 > Buying saves **$45,000** per year. Comparing the $31 price with the $38 full cost would overstate the saving, because $120,000 of fixed overhead remains whether the company makes or buys. Qualitative factors (supplier quality and reliability, confidentiality of the design) must also be considered.
 
-## 4.7 Capacity and the theory of constraints: overview (LOS D.4.h, D.4.j)
-
-Capacity decisions determine the fixed cost structure. Measuring capacity affects product costs, pricing, and performance evaluation (next section). The **theory of constraints** (§4.9) manages the capacity of the bottleneck.
-
-## 4.8 Capacity levels and their effects (LOS D.4.h, D.4.i)
+## 4.7 Capacity levels and their effects (LOS D.4.h, D.4.i)
 
 | Capacity level | Definition | Type |
 |---|---|---|
@@ -191,7 +187,7 @@ The choice of **denominator level** for the fixed overhead rate affects:
 
 **Tax and reporting:** if the production-volume variance is written off to COGS, income is lower with larger denominators in the year the variance arises. Using a larger denominator lowers inventory values under absorption costing.
 
-## 4.9 Theory of constraints (TOC) (LOS D.4.j)
+## 4.8 Theory of constraints (TOC) (LOS D.4.j)
 
 The **theory of constraints** holds that every system has at least one **constraint (bottleneck)**, a resource whose capacity is lower than the demand placed on it, and the output of the whole system is limited by that constraint. Increasing efficiency at non-bottleneck resources only builds inventory.
 
@@ -240,7 +236,7 @@ Goal: **increase throughput** while decreasing investment and operating expenses
 
 ---
 
-## 4.10 Exam traps
+## 4.9 Exam traps
 
 1. **JIT is pull**, **MRP is push**.
 2. **Overproduction** is the worst lean waste because it hides other problems.

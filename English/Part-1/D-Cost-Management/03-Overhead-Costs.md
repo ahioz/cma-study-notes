@@ -63,7 +63,7 @@
 
 **Fixed overhead rate = Budgeted fixed overhead ÷ Budgeted (denominator) level of the base**
 
-The **denominator level** strongly affects the rate because fixed overhead does not change with activity: a lower denominator gives a higher rate per unit. The choice of capacity level is covered in Topic 4, §4.8.
+The **denominator level** strongly affects the rate because fixed overhead does not change with activity: a lower denominator gives a higher rate per unit. The choice of capacity level is covered in Topic 4, §4.7.
 
 > **Example 3.2: Overhead rates and cost per unit**
 > Al Kharj Plastics budgets for next year:

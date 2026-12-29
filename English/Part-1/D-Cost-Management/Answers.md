@@ -109,7 +109,7 @@
 
 **44. A.** Outbound logistics is primary. Procurement, HR, and technology development are support activities.
 
-**45. B.** Cycle time = 4 + 1 + 3 + 12 = 20 hours; MCE = 4 ÷ 20 = **20%**. A excludes inspection from the cycle. D is the non-value-added share.
+**45. B.** Cycle time = 4 + 1 + 3 + 12 = 20 hours; MCE = 4 ÷ 20 = **20%**. A divides by processing and waiting time only (16 hours). D is the non-value-added share.
 
 **46. D.** Functional benchmarking compares a process with the best performers anywhere. A is internal. B is competitive.
 
