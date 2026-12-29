@@ -181,7 +181,7 @@ When production and sales differ, the two methods report different operating inc
 
 **Absorption costing and performance evaluation:** to reduce the incentive to overproduce, companies can evaluate managers on variable costing income, charge a carrying cost for inventory, or add nonfinancial measures (inventory levels, days of inventory).
 
-**Throughput (super-variable) costing:** treats **only direct materials** as the inventoriable cost; all other costs, including direct labor and variable overhead, are period costs. It creates an even stronger disincentive to build inventory and is linked to the theory of constraints (Topic 4, §4.10).
+**Throughput (super-variable) costing:** treats **only direct materials** as the inventoriable cost; all other costs, including direct labor and variable overhead, are period costs. It creates an even stronger disincentive to build inventory and is linked to the theory of constraints (Topic 4, §4.9).
 
 ## 1.6 Joint products and by-products (LOS D.1.j, D.1.k, D.1.l)
 
