@@ -173,6 +173,7 @@ Traditional systems use unit-level bases for all overhead. Batch-level and produ
 > Overhead per unit: Standard 1.5 × 50 = $75; Custom 3 × 50 = $150.
 >
 > **ABC**
+>
 > | Activity | Cost pool | Driver | Total driver | Rate |
 > |---|---|---|---|---|
 > | Machine setups | 300,000 | Setups | 100 | $3,000 per setup |
@@ -188,6 +189,7 @@ Traditional systems use unit-level bases for all overhead. Batch-level and produ
 > | **Per unit** | **$36** | **$540** |
 >
 > **Unit cost comparison**
+>
 > | | Standard: traditional | Standard: ABC | Custom: traditional | Custom: ABC |
 > |---|---|---|---|---|
 > | Direct materials | 40 | 40 | 200 | 200 |

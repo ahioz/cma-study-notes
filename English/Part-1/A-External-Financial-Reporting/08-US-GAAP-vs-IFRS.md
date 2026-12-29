@@ -31,6 +31,7 @@ Both frameworks measure **equity-settled** awards to employees at **grant-date f
 > On 1 January 2025, Saudi Fintech grants 3,000 options to its CFO. 1,000 options vest on 31 December of each of 2025, 2026, and 2027. Each option has a grant-date fair value of $10, so each tranche is worth $10,000 (total $30,000). Assume no forfeitures.
 >
 > **IFRS (each tranche is a separate award):**
+>
 > | Year | Tranche 1 (1-year vesting) | Tranche 2 (2 years) | Tranche 3 (3 years) | Total expense |
 > |---|---|---|---|---|
 > | 2025 | 10,000 | 5,000 | 3,333.33 | **18,333.33** |

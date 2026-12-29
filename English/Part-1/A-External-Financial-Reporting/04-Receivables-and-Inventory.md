@@ -102,6 +102,7 @@ If any condition fails, the transfer is a **secured borrowing**: the receivables
 > Riyadh Medical Supplies factors $100,000 of receivables. The factor charges a 3% fee and holds back 5% for returns.
 >
 > **(a) Without recourse (a sale):**
+>
 > | Account | Debit | Credit |
 > |---|---|---|
 > | Cash (100,000 – 3,000 – 5,000) | 92,000 | |
@@ -110,6 +111,7 @@ If any condition fails, the transfer is a **secured borrowing**: the receivables
 > | Accounts receivable | | 100,000 |
 >
 > **(b) With recourse, meeting the sale conditions.** The fair value of the recourse obligation is estimated at $1,500.
+>
 > | Account | Debit | Credit |
 > |---|---|---|
 > | Cash | 92,000 | |

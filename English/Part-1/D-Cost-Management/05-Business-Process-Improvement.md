@@ -114,6 +114,7 @@ Some non-value-added activities are currently **necessary** (for example, inspec
 **Limitations:** data may be hard to obtain or not comparable; copying others may not create an advantage; the best performer may change.
 
 > **Example 5.3: Benchmarking the payables process**
+>
 > | Measure | Najd Trading | Best-practice benchmark |
 > |---|---|---|
 > | Cost per invoice processed | $9.40 | $2.60 |

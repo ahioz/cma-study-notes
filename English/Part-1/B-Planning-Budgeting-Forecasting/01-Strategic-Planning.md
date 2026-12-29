@@ -177,6 +177,7 @@ The real value comes from **matching** the factors (the TOWS matrix):
 - **W–T strategies:** minimize weaknesses and avoid threats (defensive).
 
 > **Example 1.1: SWOT for Al Rawabi Dairy**
+>
 > | Strengths | Weaknesses |
 > |---|---|
 > | Own farms (control of quality and supply); trusted brand; cold-chain fleet | High water usage; limited product range; dependence on one country |

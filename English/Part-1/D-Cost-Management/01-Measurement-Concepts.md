@@ -141,6 +141,7 @@ When production and sales differ, the two methods report different operating inc
 > | Cans sold | 10,000 | 12,000 |
 >
 > **Variable costing**
+>
 > | | Year 1 | Year 2 |
 > |---|---|---|
 > | Sales | 400,000 | 480,000 |
@@ -152,6 +153,7 @@ When production and sales differ, the two methods report different operating inc
 > | **Operating income** | **(20,000)** | **16,000** |
 >
 > **Absorption costing** (product cost $30 per can)
+>
 > | | Year 1 | Year 2 |
 > |---|---|---|
 > | Sales | 400,000 | 480,000 |
@@ -247,6 +249,7 @@ Joint costs are allocated for **inventory valuation and financial reporting**. A
 **Process further only if incremental revenue > incremental (separable) cost.** Joint costs are sunk at split-off and are ignored.
 
 > **Example 1.4 (continued): Process-further decisions**
+>
 > | | Premium | Standard |
 > |---|---|---|
 > | Final sales value | 160,000 | 90,000 |

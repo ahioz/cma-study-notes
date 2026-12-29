@@ -99,12 +99,14 @@ A **database** is a shared, integrated collection of logically related data. A *
 > Hail Office Supplies stores sales data in three tables:
 >
 > **Customers**
+>
 > | Customer_ID (PK) | Name | City | Credit_Limit |
 > |---|---|---|---|
 > | C101 | Najd Clinics | Riyadh | 50,000 |
 > | C102 | Jouf Schools | Sakaka | 20,000 |
 >
 > **Invoices**
+>
 > | Invoice_No (PK) | Customer_ID (FK) | Date | Amount |
 > |---|---|---|---|
 > | 5001 | C101 | 2026-03-02 | 12,400 |
@@ -112,6 +114,7 @@ A **database** is a shared, integrated collection of logically related data. A *
 > | 5003 | C101 | 2026-03-09 | 8,600 |
 >
 > **Invoice_Lines** (primary key = Invoice_No + Line_No)
+>
 > | Invoice_No (FK) | Line_No | Product_ID | Qty | Unit_Price |
 > |---|---|---|---|---|
 > | 5001 | 1 | P20 | 40 | 210 |
