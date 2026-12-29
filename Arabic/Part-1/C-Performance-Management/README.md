@@ -3,41 +3,29 @@
 # الجزء الأول · القسم C: إدارة الأداء
 
 <!--PDF-->
-## 📥 التحميل كملفات PDF
+[الجزء الأول](..) · [الصفحة الرئيسية](../../../README.md) · [English version](../../../English/Part-1/C-Performance-Management)
 
-| الملف | PDF |
-|---|---|
-| القسم كاملًا (كل الملفات في ملف واحد) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/C-Performance-Management/PDF/00-Complete-Section-AR.pdf) |
-| 1. مقاييس التكلفة والانحرافات (Cost and Variance Measures) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/C-Performance-Management/PDF/01-Cost-and-Variance-Measures-AR.pdf) |
-| 2. مراكز المسؤولية وقطاعات التقارير وأسعار التحويل | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/C-Performance-Management/PDF/02-Responsibility-Centers-and-Transfer-Pricing-AR.pdf) |
-| 3. مقاييس الأداء (Performance Measures) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/C-Performance-Management/PDF/03-Performance-Measures-AR.pdf) |
-| الأسئلة التدريبية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/C-Performance-Management/PDF/Questions-AR.pdf) |
-| الإجابات والشرح | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/C-Performance-Management/PDF/Answers-AR.pdf) |
-| الحالات العملية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/C-Performance-Management/PDF/Case-Studies-AR.pdf) |
+## اختر طريقة المذاكرة
 
-النسخة الإنجليزية: [⬇ القسم كاملًا بالإنجليزية](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/C-Performance-Management/PDF/00-Complete-Section-EN.pdf)
+| | الطريقة | الرابط |
+|---|---|---|
+| 📘 | **حمّل القسم كاملًا** في ملف PDF واحد | [⬇ Full-Section-C-AR.pdf](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/C-Performance-Management/1-Download-PDF/Full-Section-C-AR.pdf) |
+| 📄 | **حمّل موضوعًا واحدًا** | الجدول أدناه |
+| 📖 | **اقرأ أونلاين** دون تحميل | [افتح الموضوعات](2-Read-Online) |
 
-الملفات أدناه للقراءة أونلاين. وللاحتفاظ بالمادة أو طباعتها استخدم ملفات PDF.
+تريد الجزء الأول كله في ملف واحد؟ [⬇ حمّل الجزء الأول كاملًا](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/CMA-Part-1-Complete-AR.pdf) (465 صفحة)
+
+### ملف لكل موضوع
+
+| # | الموضوع | تحميل | قراءة |
+|---|---|---|---|
+| 1 | مقاييس التكلفة والانحرافات (Cost and Variance Measures) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/C-Performance-Management/1-Download-PDF/1-Topics/01-Cost-and-Variance-Measures-AR.pdf) | [اقرأ](2-Read-Online/01-Cost-and-Variance-Measures.md) |
+| 2 | مراكز المسؤولية وقطاعات التقارير وأسعار التحويل | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/C-Performance-Management/1-Download-PDF/1-Topics/02-Responsibility-Centers-and-Transfer-Pricing-AR.pdf) | [اقرأ](2-Read-Online/02-Responsibility-Centers-and-Transfer-Pricing.md) |
+| 3 | مقاييس الأداء (Performance Measures) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/C-Performance-Management/1-Download-PDF/1-Topics/03-Performance-Measures-AR.pdf) | [اقرأ](2-Read-Online/03-Performance-Measures.md) |
+| — | الأسئلة التدريبية | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/C-Performance-Management/1-Download-PDF/2-Practice/1-Questions-AR.pdf) | [اقرأ](2-Read-Online/Practice/1-Questions.md) |
+| — | الإجابات والشرح | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/C-Performance-Management/1-Download-PDF/2-Practice/2-Answers-AR.pdf) | [اقرأ](2-Read-Online/Practice/2-Answers.md) |
+| — | الحالات العملية | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/C-Performance-Management/1-Download-PDF/2-Practice/3-Case-Studies-AR.pdf) | [اقرأ](2-Read-Online/Practice/3-Case-Studies.md) |
 <!--/PDF-->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 **الوزن في الامتحان: 20% من الجزء الأول** · مستويات التغطية A وB وC
 
@@ -49,12 +37,12 @@
 
 | # | الملف | الموضوعات | أهداف التعلم |
 |---|---|---|---|
-| 1 | [01-Cost-and-Variance-Measures.md](01-Cost-and-Variance-Measures.md) | الموازنة الثابتة مقابل المرنة، وانحرافا حجم المبيعات وسعر البيع، والتكاليف المعيارية، وانحرافات المواد والعمالة، وانحرافات التكاليف غير المباشرة، وانحرافات مزيج المبيعات والمزيج والإنتاجية، وشركات الخدمات، وتحليل الانحرافات | C.1.a–s |
-| 2 | [02-Responsibility-Centers-and-Transfer-Pricing.md](02-Responsibility-Centers-and-Transfer-Pricing.md) | مراكز التكلفة والإيراد والربح والاستثمار، وتقارير هامش المساهمة، والقطاعات، وتوزيع التكاليف المشتركة، وطرق أسعار التحويل، واعتبارات الشركات متعددة الجنسيات | C.2.a–l |
-| 3 | [03-Performance-Measures.md](03-Performance-Measures.md) | ربط المقاييس بالاستراتيجية، وربحية المنتج ووحدة الأعمال والعميل، والعائد على الاستثمار والدخل المتبقي، وأثر السياسات المحاسبية وقياس الأصول، وعوامل النجاح الحرجة ومؤشرات الأداء، وبطاقة الأداء المتوازن، وخرائط الاستراتيجية | C.3.a–r |
-| — | [Questions.md](Questions.md) | 60 سؤال اختيار من متعدد | الكل |
-| — | [Answers.md](Answers.md) | الإجابات مع الشرح | الكل |
-| — | [Case-Studies.md](Case-Studies.md) | 3 حالات عملية بحلول كاملة | الكل |
+| 1 | [01-Cost-and-Variance-Measures.md](2-Read-Online/01-Cost-and-Variance-Measures.md) | الموازنة الثابتة مقابل المرنة، وانحرافا حجم المبيعات وسعر البيع، والتكاليف المعيارية، وانحرافات المواد والعمالة، وانحرافات التكاليف غير المباشرة، وانحرافات مزيج المبيعات والمزيج والإنتاجية، وشركات الخدمات، وتحليل الانحرافات | C.1.a–s |
+| 2 | [02-Responsibility-Centers-and-Transfer-Pricing.md](2-Read-Online/02-Responsibility-Centers-and-Transfer-Pricing.md) | مراكز التكلفة والإيراد والربح والاستثمار، وتقارير هامش المساهمة، والقطاعات، وتوزيع التكاليف المشتركة، وطرق أسعار التحويل، واعتبارات الشركات متعددة الجنسيات | C.2.a–l |
+| 3 | [03-Performance-Measures.md](2-Read-Online/03-Performance-Measures.md) | ربط المقاييس بالاستراتيجية، وربحية المنتج ووحدة الأعمال والعميل، والعائد على الاستثمار والدخل المتبقي، وأثر السياسات المحاسبية وقياس الأصول، وعوامل النجاح الحرجة ومؤشرات الأداء، وبطاقة الأداء المتوازن، وخرائط الاستراتيجية | C.3.a–r |
+| — | [1-Questions.md](2-Read-Online/Practice/1-Questions.md) | 60 سؤال اختيار من متعدد | الكل |
+| — | [2-Answers.md](2-Read-Online/Practice/2-Answers.md) | الإجابات مع الشرح | الكل |
+| — | [3-Case-Studies.md](2-Read-Online/Practice/3-Case-Studies.md) | 3 حالات عملية بحلول كاملة | الكل |
 
 ## جدول تغطية أهداف التعلم
 

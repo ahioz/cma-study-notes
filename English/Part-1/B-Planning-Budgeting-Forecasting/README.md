@@ -1,47 +1,32 @@
 # Part 1 · Section B: Planning, Budgeting, and Forecasting
 
 <!--PDF-->
-## 📥 Download as PDF
+[Part 1](..) · [Main page](../../../README.md) · [النسخة العربية](../../../Arabic/Part-1/B-Planning-Budgeting-Forecasting)
 
-| File | PDF |
-|---|---|
-| Complete section (all files in one PDF) | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/B-Planning-Budgeting-Forecasting/PDF/00-Complete-Section-EN.pdf) |
-| 1. Strategic Planning | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/B-Planning-Budgeting-Forecasting/PDF/01-Strategic-Planning-EN.pdf) |
-| 2. Budgeting Concepts | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/B-Planning-Budgeting-Forecasting/PDF/02-Budgeting-Concepts-EN.pdf) |
-| 3. Forecasting Techniques | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/B-Planning-Budgeting-Forecasting/PDF/03-Forecasting-Techniques-EN.pdf) |
-| 4. Budget Methodologies | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/B-Planning-Budgeting-Forecasting/PDF/04-Budget-Methodologies-EN.pdf) |
-| 5. The Annual Profit Plan and Supporting Schedules | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/B-Planning-Budgeting-Forecasting/PDF/05-Annual-Profit-Plan-EN.pdf) |
-| 6. Top-Level Planning and Analysis: Pro Forma Statements | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/B-Planning-Budgeting-Forecasting/PDF/06-Top-Level-Planning-and-Pro-Forma-Statements-EN.pdf) |
-| Practice questions | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/B-Planning-Budgeting-Forecasting/PDF/Questions-EN.pdf) |
-| Answers and explanations | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/B-Planning-Budgeting-Forecasting/PDF/Answers-EN.pdf) |
-| Case studies | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/B-Planning-Budgeting-Forecasting/PDF/Case-Studies-EN.pdf) |
+## Choose how to study this section
 
-Arabic version: [⬇ complete section in Arabic](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/B-Planning-Budgeting-Forecasting/PDF/00-Complete-Section-AR.pdf)
+| | Option | Link |
+|---|---|---|
+| 📘 | **Download the whole section** in one PDF | [⬇ Full-Section-B-EN.pdf](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/B-Planning-Budgeting-Forecasting/1-Download-PDF/Full-Section-B-EN.pdf) |
+| 📄 | **Download one topic at a time** | table below |
+| 📖 | **Read online** without downloading | [Open the topics](2-Read-Online) |
 
-The Markdown files below are for reading online. To keep or print the material, use the PDFs.
+Want all of Part 1 in one file? [⬇ Download the whole Part 1](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/CMA-Part-1-Complete-EN.pdf) (430 pages)
+
+### One file per topic
+
+| # | Topic | Download | Read |
+|---|---|---|---|
+| 1 | Strategic Planning | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/B-Planning-Budgeting-Forecasting/1-Download-PDF/1-Topics/01-Strategic-Planning-EN.pdf) | [Read](2-Read-Online/01-Strategic-Planning.md) |
+| 2 | Budgeting Concepts | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/B-Planning-Budgeting-Forecasting/1-Download-PDF/1-Topics/02-Budgeting-Concepts-EN.pdf) | [Read](2-Read-Online/02-Budgeting-Concepts.md) |
+| 3 | Forecasting Techniques | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/B-Planning-Budgeting-Forecasting/1-Download-PDF/1-Topics/03-Forecasting-Techniques-EN.pdf) | [Read](2-Read-Online/03-Forecasting-Techniques.md) |
+| 4 | Budget Methodologies | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/B-Planning-Budgeting-Forecasting/1-Download-PDF/1-Topics/04-Budget-Methodologies-EN.pdf) | [Read](2-Read-Online/04-Budget-Methodologies.md) |
+| 5 | The Annual Profit Plan and Supporting Schedules | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/B-Planning-Budgeting-Forecasting/1-Download-PDF/1-Topics/05-Annual-Profit-Plan-EN.pdf) | [Read](2-Read-Online/05-Annual-Profit-Plan.md) |
+| 6 | Top-Level Planning and Analysis: Pro Forma Statements | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/B-Planning-Budgeting-Forecasting/1-Download-PDF/1-Topics/06-Top-Level-Planning-and-Pro-Forma-Statements-EN.pdf) | [Read](2-Read-Online/06-Top-Level-Planning-and-Pro-Forma-Statements.md) |
+| — | Practice questions | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/B-Planning-Budgeting-Forecasting/1-Download-PDF/2-Practice/1-Questions-EN.pdf) | [Read](2-Read-Online/Practice/1-Questions.md) |
+| — | Answers and explanations | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/B-Planning-Budgeting-Forecasting/1-Download-PDF/2-Practice/2-Answers-EN.pdf) | [Read](2-Read-Online/Practice/2-Answers.md) |
+| — | Case studies | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/B-Planning-Budgeting-Forecasting/1-Download-PDF/2-Practice/3-Case-Studies-EN.pdf) | [Read](2-Read-Online/Practice/3-Case-Studies.md) |
 <!--/PDF-->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 **Exam weight: 20% of Part 1** · Coverage levels A, B, and C
 
@@ -53,15 +38,15 @@ This section tests how organizations turn strategy into plans and numbers: strat
 
 | # | File | Topics | LOS |
 |---|---|---|---|
-| 1 | [01-Strategic-Planning.md](01-Strategic-Planning.md) | Vision and mission, external and internal analysis, long-term objectives, alignment with budgets, Porter's generic strategies, SWOT, Five Forces, PEST, scenario and contingency planning, BCG matrix | B.1.a–i |
-| 2 | [02-Budgeting-Concepts.md](02-Budgeting-Concepts.md) | Role of budgets, successful budgeting, controllable costs, participation, cost standards (ideal vs. attainable, authoritative vs. participative), developing material and labor standards, revisions, budgetary slack | B.2.a–s |
-| 3 | [03-Forecasting-Techniques.md](03-Forecasting-Techniques.md) | Simple and multiple regression, high-low method, learning curves (cumulative average-time model), expected value | B.3.a–i |
-| 4 | [04-Budget-Methodologies.md](04-Budget-Methodologies.md) | Master, project, activity-based, zero-based, rolling, and flexible budgets; incremental changes | B.4.a–g |
-| 5 | [05-Annual-Profit-Plan.md](05-Annual-Profit-Plan.md) | A complete master budget: sales, collections, production, materials, labor, overhead, cost of goods sold, contribution margin, selling and administrative, capital expenditure, and cash budgets | B.5.a–v |
-| 6 | [06-Top-Level-Planning-and-Pro-Forma-Statements.md](06-Top-Level-Planning-and-Pro-Forma-Statements.md) | Pro forma income statement, balance sheet, and cash flows; scenarios; strategic targets; long-term cash forecasts; additional funds needed and dividend policy | B.6.a–f |
-| — | [Questions.md](Questions.md) | 60 multiple-choice questions | All |
-| — | [Answers.md](Answers.md) | Answers with explanations | All |
-| — | [Case-Studies.md](Case-Studies.md) | 3 case-based questions with full solutions | All |
+| 1 | [01-Strategic-Planning.md](2-Read-Online/01-Strategic-Planning.md) | Vision and mission, external and internal analysis, long-term objectives, alignment with budgets, Porter's generic strategies, SWOT, Five Forces, PEST, scenario and contingency planning, BCG matrix | B.1.a–i |
+| 2 | [02-Budgeting-Concepts.md](2-Read-Online/02-Budgeting-Concepts.md) | Role of budgets, successful budgeting, controllable costs, participation, cost standards (ideal vs. attainable, authoritative vs. participative), developing material and labor standards, revisions, budgetary slack | B.2.a–s |
+| 3 | [03-Forecasting-Techniques.md](2-Read-Online/03-Forecasting-Techniques.md) | Simple and multiple regression, high-low method, learning curves (cumulative average-time model), expected value | B.3.a–i |
+| 4 | [04-Budget-Methodologies.md](2-Read-Online/04-Budget-Methodologies.md) | Master, project, activity-based, zero-based, rolling, and flexible budgets; incremental changes | B.4.a–g |
+| 5 | [05-Annual-Profit-Plan.md](2-Read-Online/05-Annual-Profit-Plan.md) | A complete master budget: sales, collections, production, materials, labor, overhead, cost of goods sold, contribution margin, selling and administrative, capital expenditure, and cash budgets | B.5.a–v |
+| 6 | [06-Top-Level-Planning-and-Pro-Forma-Statements.md](2-Read-Online/06-Top-Level-Planning-and-Pro-Forma-Statements.md) | Pro forma income statement, balance sheet, and cash flows; scenarios; strategic targets; long-term cash forecasts; additional funds needed and dividend policy | B.6.a–f |
+| — | [1-Questions.md](2-Read-Online/Practice/1-Questions.md) | 60 multiple-choice questions | All |
+| — | [2-Answers.md](2-Read-Online/Practice/2-Answers.md) | Answers with explanations | All |
+| — | [3-Case-Studies.md](2-Read-Online/Practice/3-Case-Studies.md) | 3 case-based questions with full solutions | All |
 
 ## LOS coverage map
 

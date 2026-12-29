@@ -1,26 +1,30 @@
 # Part 2 · Section E: Capital Investment Decisions
 
 <!--PDF-->
-## 📥 Download as PDF
+[Part 2](..) · [Main page](../../../README.md) · [النسخة العربية](../../../Arabic/Part-2/E-Capital-Investment-Decisions)
 
-| File | PDF |
-|---|---|
-| Complete section (all files in one PDF) | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/E-Capital-Investment-Decisions/PDF/00-Complete-Section-EN.pdf) |
-| 1. The Capital Budgeting Process and Relevant Cash Flows | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/E-Capital-Investment-Decisions/PDF/01-Capital-Budgeting-Process-and-Cash-Flows-EN.pdf) |
-| 2. Discounted Cash Flow Methods: NPV, IRR, and Profitability Index | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/E-Capital-Investment-Decisions/PDF/02-NPV-IRR-and-Profitability-Index-EN.pdf) |
-| 3. Payback and Discounted Payback | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/E-Capital-Investment-Decisions/PDF/03-Payback-and-Discounted-Payback-EN.pdf) |
-| 4. Risk Analysis, Real Options, Qualitative Factors, and Post-Audits | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/E-Capital-Investment-Decisions/PDF/04-Risk-Analysis-Real-Options-and-Post-Audit-EN.pdf) |
-| Practice questions | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/E-Capital-Investment-Decisions/PDF/Questions-EN.pdf) |
-| Answers and explanations | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/E-Capital-Investment-Decisions/PDF/Answers-EN.pdf) |
-| Case studies | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/E-Capital-Investment-Decisions/PDF/Case-Studies-EN.pdf) |
+## Choose how to study this section
 
-Arabic version: [⬇ complete section in Arabic](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/E-Capital-Investment-Decisions/PDF/00-Complete-Section-AR.pdf)
+| | Option | Link |
+|---|---|---|
+| 📘 | **Download the whole section** in one PDF | [⬇ Full-Section-E-EN.pdf](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/E-Capital-Investment-Decisions/1-Download-PDF/Full-Section-E-EN.pdf) |
+| 📄 | **Download one topic at a time** | table below |
+| 📖 | **Read online** without downloading | [Open the topics](2-Read-Online) |
 
-The Markdown files below are for reading online. To keep or print the material, use the PDFs.
+Want all of Part 2 in one file? [⬇ Download the whole Part 2](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/CMA-Part-2-Complete-EN.pdf) (340 pages)
+
+### One file per topic
+
+| # | Topic | Download | Read |
+|---|---|---|---|
+| 1 | The Capital Budgeting Process and Relevant Cash Flows | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/E-Capital-Investment-Decisions/1-Download-PDF/1-Topics/01-Capital-Budgeting-Process-and-Cash-Flows-EN.pdf) | [Read](2-Read-Online/01-Capital-Budgeting-Process-and-Cash-Flows.md) |
+| 2 | Discounted Cash Flow Methods: NPV, IRR, and Profitability Index | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/E-Capital-Investment-Decisions/1-Download-PDF/1-Topics/02-NPV-IRR-and-Profitability-Index-EN.pdf) | [Read](2-Read-Online/02-NPV-IRR-and-Profitability-Index.md) |
+| 3 | Payback and Discounted Payback | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/E-Capital-Investment-Decisions/1-Download-PDF/1-Topics/03-Payback-and-Discounted-Payback-EN.pdf) | [Read](2-Read-Online/03-Payback-and-Discounted-Payback.md) |
+| 4 | Risk Analysis, Real Options, Qualitative Factors, and Post-Audits | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/E-Capital-Investment-Decisions/1-Download-PDF/1-Topics/04-Risk-Analysis-Real-Options-and-Post-Audit-EN.pdf) | [Read](2-Read-Online/04-Risk-Analysis-Real-Options-and-Post-Audit.md) |
+| — | Practice questions | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/E-Capital-Investment-Decisions/1-Download-PDF/2-Practice/1-Questions-EN.pdf) | [Read](2-Read-Online/Practice/1-Questions.md) |
+| — | Answers and explanations | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/E-Capital-Investment-Decisions/1-Download-PDF/2-Practice/2-Answers-EN.pdf) | [Read](2-Read-Online/Practice/2-Answers.md) |
+| — | Case studies | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/E-Capital-Investment-Decisions/1-Download-PDF/2-Practice/3-Case-Studies-EN.pdf) | [Read](2-Read-Online/Practice/3-Case-Studies.md) |
 <!--/PDF-->
-
-
-
 
 **Exam weight: 10% of Part 2** · Coverage levels A, B, and C
 
@@ -32,13 +36,13 @@ This section tests how companies evaluate long-term investments: the capital bud
 
 | # | File | Topics | LOS |
 |---|---|---|---|
-| 1 | [01-Capital-Budgeting-Process-and-Cash-Flows.md](01-Capital-Budgeting-Process-and-Cash-Flows.md) | Process and project types, incremental after-tax cash flows, initial, operating, and terminal cash flows, taxes and disposal, working capital, inflation, hurdle rate | E.1.a–g |
-| 2 | [02-NPV-IRR-and-Profitability-Index.md](02-NPV-IRR-and-Profitability-Index.md) | NPV, IRR, decision rules, NPV vs. IRR, multiple IRRs, scale and timing conflicts, crossover rate, reinvestment assumption and MIRR, profitability index and capital rationing, sensitivity | E.2.a–g, k, l |
-| 3 | [03-Payback-and-Discounted-Payback.md](03-Payback-and-Discounted-Payback.md) | Payback, discounted payback, bailout payback, advantages and disadvantages | E.2.h–j |
-| 4 | [04-Risk-Analysis-Real-Options-and-Post-Audit.md](04-Risk-Analysis-Real-Options-and-Post-Audit.md) | Risk approaches, sensitivity, scenario, and Monte Carlo analysis, risk-adjusted rates, certainty equivalents, managerial flexibility and real options, qualitative factors, post-audit | E.1.h–n |
-| — | [Questions.md](Questions.md) | 40 multiple-choice questions | All |
-| — | [Answers.md](Answers.md) | Answers with explanations | All |
-| — | [Case-Studies.md](Case-Studies.md) | 3 case-based questions with full solutions | All |
+| 1 | [01-Capital-Budgeting-Process-and-Cash-Flows.md](2-Read-Online/01-Capital-Budgeting-Process-and-Cash-Flows.md) | Process and project types, incremental after-tax cash flows, initial, operating, and terminal cash flows, taxes and disposal, working capital, inflation, hurdle rate | E.1.a–g |
+| 2 | [02-NPV-IRR-and-Profitability-Index.md](2-Read-Online/02-NPV-IRR-and-Profitability-Index.md) | NPV, IRR, decision rules, NPV vs. IRR, multiple IRRs, scale and timing conflicts, crossover rate, reinvestment assumption and MIRR, profitability index and capital rationing, sensitivity | E.2.a–g, k, l |
+| 3 | [03-Payback-and-Discounted-Payback.md](2-Read-Online/03-Payback-and-Discounted-Payback.md) | Payback, discounted payback, bailout payback, advantages and disadvantages | E.2.h–j |
+| 4 | [04-Risk-Analysis-Real-Options-and-Post-Audit.md](2-Read-Online/04-Risk-Analysis-Real-Options-and-Post-Audit.md) | Risk approaches, sensitivity, scenario, and Monte Carlo analysis, risk-adjusted rates, certainty equivalents, managerial flexibility and real options, qualitative factors, post-audit | E.1.h–n |
+| — | [1-Questions.md](2-Read-Online/Practice/1-Questions.md) | 40 multiple-choice questions | All |
+| — | [2-Answers.md](2-Read-Online/Practice/2-Answers.md) | Answers with explanations | All |
+| — | [3-Case-Studies.md](2-Read-Online/Practice/3-Case-Studies.md) | 3 case-based questions with full solutions | All |
 
 ## LOS coverage map
 

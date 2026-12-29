@@ -3,40 +3,31 @@
 # الجزء الأول · القسم D: إدارة التكلفة
 
 <!--PDF-->
-## 📥 التحميل كملفات PDF
+[الجزء الأول](..) · [الصفحة الرئيسية](../../../README.md) · [English version](../../../English/Part-1/D-Cost-Management)
 
-| الملف | PDF |
-|---|---|
-| القسم كاملًا (كل الملفات في ملف واحد) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/D-Cost-Management/PDF/00-Complete-Section-AR.pdf) |
-| 1. مفاهيم قياس التكلفة (Measurement Concepts) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/D-Cost-Management/PDF/01-Measurement-Concepts-AR.pdf) |
-| 2. أنظمة التكاليف (Costing Systems) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/D-Cost-Management/PDF/02-Costing-Systems-AR.pdf) |
-| 3. التكاليف غير المباشرة (Overhead Costs) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/D-Cost-Management/PDF/03-Overhead-Costs-AR.pdf) |
-| 4. إدارة سلسلة الإمداد (Supply Chain Management) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/D-Cost-Management/PDF/04-Supply-Chain-Management-AR.pdf) |
-| 5. تحسين العمليات (Business Process Improvement) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/D-Cost-Management/PDF/05-Business-Process-Improvement-AR.pdf) |
-| الأسئلة التدريبية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/D-Cost-Management/PDF/Questions-AR.pdf) |
-| الإجابات والشرح | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/D-Cost-Management/PDF/Answers-AR.pdf) |
-| الحالات العملية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/D-Cost-Management/PDF/Case-Studies-AR.pdf) |
+## اختر طريقة المذاكرة
 
-النسخة الإنجليزية: [⬇ القسم كاملًا بالإنجليزية](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/D-Cost-Management/PDF/00-Complete-Section-EN.pdf)
+| | الطريقة | الرابط |
+|---|---|---|
+| 📘 | **حمّل القسم كاملًا** في ملف PDF واحد | [⬇ Full-Section-D-AR.pdf](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/D-Cost-Management/1-Download-PDF/Full-Section-D-AR.pdf) |
+| 📄 | **حمّل موضوعًا واحدًا** | الجدول أدناه |
+| 📖 | **اقرأ أونلاين** دون تحميل | [افتح الموضوعات](2-Read-Online) |
 
-الملفات أدناه للقراءة أونلاين. وللاحتفاظ بالمادة أو طباعتها استخدم ملفات PDF.
+تريد الجزء الأول كله في ملف واحد؟ [⬇ حمّل الجزء الأول كاملًا](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/CMA-Part-1-Complete-AR.pdf) (465 صفحة)
+
+### ملف لكل موضوع
+
+| # | الموضوع | تحميل | قراءة |
+|---|---|---|---|
+| 1 | مفاهيم قياس التكلفة (Measurement Concepts) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/D-Cost-Management/1-Download-PDF/1-Topics/01-Measurement-Concepts-AR.pdf) | [اقرأ](2-Read-Online/01-Measurement-Concepts.md) |
+| 2 | أنظمة التكاليف (Costing Systems) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/D-Cost-Management/1-Download-PDF/1-Topics/02-Costing-Systems-AR.pdf) | [اقرأ](2-Read-Online/02-Costing-Systems.md) |
+| 3 | التكاليف غير المباشرة (Overhead Costs) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/D-Cost-Management/1-Download-PDF/1-Topics/03-Overhead-Costs-AR.pdf) | [اقرأ](2-Read-Online/03-Overhead-Costs.md) |
+| 4 | إدارة سلسلة الإمداد (Supply Chain Management) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/D-Cost-Management/1-Download-PDF/1-Topics/04-Supply-Chain-Management-AR.pdf) | [اقرأ](2-Read-Online/04-Supply-Chain-Management.md) |
+| 5 | تحسين العمليات (Business Process Improvement) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/D-Cost-Management/1-Download-PDF/1-Topics/05-Business-Process-Improvement-AR.pdf) | [اقرأ](2-Read-Online/05-Business-Process-Improvement.md) |
+| — | الأسئلة التدريبية | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/D-Cost-Management/1-Download-PDF/2-Practice/1-Questions-AR.pdf) | [اقرأ](2-Read-Online/Practice/1-Questions.md) |
+| — | الإجابات والشرح | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/D-Cost-Management/1-Download-PDF/2-Practice/2-Answers-AR.pdf) | [اقرأ](2-Read-Online/Practice/2-Answers.md) |
+| — | الحالات العملية | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/D-Cost-Management/1-Download-PDF/2-Practice/3-Case-Studies-AR.pdf) | [اقرأ](2-Read-Online/Practice/3-Case-Studies.md) |
 <!--/PDF-->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 **الوزن في الامتحان: 15% من الجزء الأول** · مستويات التغطية A وB وC
 
@@ -48,14 +39,14 @@
 
 | # | الملف | الموضوعات | أهداف التعلم |
 |---|---|---|---|
-| 1 | [01-Measurement-Concepts.md](01-Measurement-Concepts.md) | سلوك التكلفة والمدى الملائم، وأهداف التكلفة ومجمعاتها ومحركاتها، وتدفق التكاليف، والتكاليف الفعلية والعادية والمعيارية، والتكاليف الكلية مقابل المتغيرة، والمنتجات المشتركة والعرضية | D.1.a–l |
-| 2 | [02-Costing-Systems.md](02-Costing-Systems.md) | نظام تكاليف الأوامر، والتالف، ونظام المراحل والوحدات المعادلة، ومفاهيم ABC وحسابه، وABC في الخدمات، وتكاليف دورة الحياة | D.2.a–j |
-| 3 | [03-Overhead-Costs.md](03-Overhead-Costs.md) | التكاليف غير المباشرة الثابتة والمتغيرة، ومعدل المصنع والأقسام والأنشطة، ومعدلات التحميل، وتوزيع أقسام الخدمات (المباشرة، والتنازلية، والتبادلية، والمزدوجة)، وزيادة ونقص التحميل، والحد الأعلى والأدنى والانحدار | D.3.a–q |
-| 4 | [04-Supply-Chain-Management.md](04-Supply-Chain-Management.md) | إدارة سلسلة الإمداد، والإدارة الرشيقة، وMRP، وJIT، وERP، والاستعانة بمصادر خارجية، ومستويات الطاقة، ونظرية القيود | D.4.a–j |
-| 5 | [05-Business-Process-Improvement.md](05-Business-Process-Improvement.md) | سلسلة القيمة، والأنشطة المضيفة للقيمة، وتحليل العمليات وإعادة الهندسة، وأفضل الممارسات والمقارنة المرجعية، وكايزن وإدارة الجودة، وتكلفة الجودة، والأثر المالي | D.5.a–l |
-| — | [Questions.md](Questions.md) | 50 سؤال اختيار من متعدد | الكل |
-| — | [Answers.md](Answers.md) | الإجابات مع الشرح | الكل |
-| — | [Case-Studies.md](Case-Studies.md) | 3 حالات عملية بحلول كاملة | الكل |
+| 1 | [01-Measurement-Concepts.md](2-Read-Online/01-Measurement-Concepts.md) | سلوك التكلفة والمدى الملائم، وأهداف التكلفة ومجمعاتها ومحركاتها، وتدفق التكاليف، والتكاليف الفعلية والعادية والمعيارية، والتكاليف الكلية مقابل المتغيرة، والمنتجات المشتركة والعرضية | D.1.a–l |
+| 2 | [02-Costing-Systems.md](2-Read-Online/02-Costing-Systems.md) | نظام تكاليف الأوامر، والتالف، ونظام المراحل والوحدات المعادلة، ومفاهيم ABC وحسابه، وABC في الخدمات، وتكاليف دورة الحياة | D.2.a–j |
+| 3 | [03-Overhead-Costs.md](2-Read-Online/03-Overhead-Costs.md) | التكاليف غير المباشرة الثابتة والمتغيرة، ومعدل المصنع والأقسام والأنشطة، ومعدلات التحميل، وتوزيع أقسام الخدمات (المباشرة، والتنازلية، والتبادلية، والمزدوجة)، وزيادة ونقص التحميل، والحد الأعلى والأدنى والانحدار | D.3.a–q |
+| 4 | [04-Supply-Chain-Management.md](2-Read-Online/04-Supply-Chain-Management.md) | إدارة سلسلة الإمداد، والإدارة الرشيقة، وMRP، وJIT، وERP، والاستعانة بمصادر خارجية، ومستويات الطاقة، ونظرية القيود | D.4.a–j |
+| 5 | [05-Business-Process-Improvement.md](2-Read-Online/05-Business-Process-Improvement.md) | سلسلة القيمة، والأنشطة المضيفة للقيمة، وتحليل العمليات وإعادة الهندسة، وأفضل الممارسات والمقارنة المرجعية، وكايزن وإدارة الجودة، وتكلفة الجودة، والأثر المالي | D.5.a–l |
+| — | [1-Questions.md](2-Read-Online/Practice/1-Questions.md) | 50 سؤال اختيار من متعدد | الكل |
+| — | [2-Answers.md](2-Read-Online/Practice/2-Answers.md) | الإجابات مع الشرح | الكل |
+| — | [3-Case-Studies.md](2-Read-Online/Practice/3-Case-Studies.md) | 3 حالات عملية بحلول كاملة | الكل |
 
 ## جدول تغطية أهداف التعلم
 

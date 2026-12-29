@@ -1,27 +1,29 @@
 # Part 2 · Section D: Enterprise Risk Management
 
 <!--PDF-->
-## 📥 Download as PDF
+[Part 2](..) · [Main page](../../../README.md) · [النسخة العربية](../../../Arabic/Part-2/D-Enterprise-Risk-Management)
 
-| File | PDF |
-|---|---|
-| Complete section (all files in one PDF) | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/D-Enterprise-Risk-Management/PDF/00-Complete-Section-EN.pdf) |
-| 1. Types of Risk and Risk Measurement | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/D-Enterprise-Risk-Management/PDF/01-Types-of-Risk-and-Risk-Measurement-EN.pdf) |
-| 2. Risk Responses and the Risk Management Process | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/D-Enterprise-Risk-Management/PDF/02-Risk-Responses-and-Risk-Management-Process-EN.pdf) |
-| 3. Enterprise Risk Management and the COSO ERM Framework | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/D-Enterprise-Risk-Management/PDF/03-ERM-and-the-COSO-Framework-EN.pdf) |
-| Practice questions | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/D-Enterprise-Risk-Management/PDF/Questions-EN.pdf) |
-| Answers and explanations | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/D-Enterprise-Risk-Management/PDF/Answers-EN.pdf) |
-| Case studies | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/D-Enterprise-Risk-Management/PDF/Case-Studies-EN.pdf) |
+## Choose how to study this section
 
-Arabic version: [⬇ complete section in Arabic](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/D-Enterprise-Risk-Management/PDF/00-Complete-Section-AR.pdf)
+| | Option | Link |
+|---|---|---|
+| 📘 | **Download the whole section** in one PDF | [⬇ Full-Section-D-EN.pdf](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/D-Enterprise-Risk-Management/1-Download-PDF/Full-Section-D-EN.pdf) |
+| 📄 | **Download one topic at a time** | table below |
+| 📖 | **Read online** without downloading | [Open the topics](2-Read-Online) |
 
-The Markdown files below are for reading online. To keep or print the material, use the PDFs.
+Want all of Part 2 in one file? [⬇ Download the whole Part 2](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/CMA-Part-2-Complete-EN.pdf) (340 pages)
+
+### One file per topic
+
+| # | Topic | Download | Read |
+|---|---|---|---|
+| 1 | Types of Risk and Risk Measurement | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/D-Enterprise-Risk-Management/1-Download-PDF/1-Topics/01-Types-of-Risk-and-Risk-Measurement-EN.pdf) | [Read](2-Read-Online/01-Types-of-Risk-and-Risk-Measurement.md) |
+| 2 | Risk Responses and the Risk Management Process | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/D-Enterprise-Risk-Management/1-Download-PDF/1-Topics/02-Risk-Responses-and-Risk-Management-Process-EN.pdf) | [Read](2-Read-Online/02-Risk-Responses-and-Risk-Management-Process.md) |
+| 3 | Enterprise Risk Management and the COSO ERM Framework | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/D-Enterprise-Risk-Management/1-Download-PDF/1-Topics/03-ERM-and-the-COSO-Framework-EN.pdf) | [Read](2-Read-Online/03-ERM-and-the-COSO-Framework.md) |
+| — | Practice questions | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/D-Enterprise-Risk-Management/1-Download-PDF/2-Practice/1-Questions-EN.pdf) | [Read](2-Read-Online/Practice/1-Questions.md) |
+| — | Answers and explanations | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/D-Enterprise-Risk-Management/1-Download-PDF/2-Practice/2-Answers-EN.pdf) | [Read](2-Read-Online/Practice/2-Answers.md) |
+| — | Case studies | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/D-Enterprise-Risk-Management/1-Download-PDF/2-Practice/3-Case-Studies-EN.pdf) | [Read](2-Read-Online/Practice/3-Case-Studies.md) |
 <!--/PDF-->
-
-
-
-
-
 
 **Exam weight: 10% of Part 2** · Coverage levels A, B, and C
 
@@ -33,12 +35,12 @@ This section tests how organizations identify, measure, and manage risk: types o
 
 | # | File | Topics | LOS |
 |---|---|---|---|
-| 1 | [01-Types-of-Risk-and-Risk-Measurement.md](01-Types-of-Risk-and-Risk-Measurement.md) | Risk categories, operational, legal, compliance, and political risk, volatility and time, capital adequacy, expected, unexpected, and maximum possible loss, CFaR, EaR, VaR | D.a–g, r, s |
-| 2 | [02-Risk-Responses-and-Risk-Management-Process.md](02-Risk-Responses-and-Risk-Management-Process.md) | Risk responses, insurance and debt as risk transfer, inherent vs. residual risk, benefits, process, appetite/tolerance/capacity, insurance types, operational and financial risk methods, risk maps | D.h–q |
-| 3 | [03-ERM-and-the-COSO-Framework.md](03-ERM-and-the-COSO-Framework.md) | ERM objectives and benefits, event identification, ERM in governance, analytics, portfolio and performance management, scenarios and stress tests, cost-benefit, COSO ERM 2017 and 2004 | D.t–y |
-| — | [Questions.md](Questions.md) | 40 multiple-choice questions | All |
-| — | [Answers.md](Answers.md) | Answers with explanations | All |
-| — | [Case-Studies.md](Case-Studies.md) | 3 case-based questions with full solutions | All |
+| 1 | [01-Types-of-Risk-and-Risk-Measurement.md](2-Read-Online/01-Types-of-Risk-and-Risk-Measurement.md) | Risk categories, operational, legal, compliance, and political risk, volatility and time, capital adequacy, expected, unexpected, and maximum possible loss, CFaR, EaR, VaR | D.a–g, r, s |
+| 2 | [02-Risk-Responses-and-Risk-Management-Process.md](2-Read-Online/02-Risk-Responses-and-Risk-Management-Process.md) | Risk responses, insurance and debt as risk transfer, inherent vs. residual risk, benefits, process, appetite/tolerance/capacity, insurance types, operational and financial risk methods, risk maps | D.h–q |
+| 3 | [03-ERM-and-the-COSO-Framework.md](2-Read-Online/03-ERM-and-the-COSO-Framework.md) | ERM objectives and benefits, event identification, ERM in governance, analytics, portfolio and performance management, scenarios and stress tests, cost-benefit, COSO ERM 2017 and 2004 | D.t–y |
+| — | [1-Questions.md](2-Read-Online/Practice/1-Questions.md) | 40 multiple-choice questions | All |
+| — | [2-Answers.md](2-Read-Online/Practice/2-Answers.md) | Answers with explanations | All |
+| — | [3-Case-Studies.md](2-Read-Online/Practice/3-Case-Studies.md) | 3 case-based questions with full solutions | All |
 
 ## LOS coverage map
 

@@ -1,35 +1,31 @@
 # Part 2 · Section A: Financial Statement Analysis
 
 <!--PDF-->
-## 📥 Download as PDF
+[Part 2](..) · [Main page](../../../README.md) · [النسخة العربية](../../../Arabic/Part-2/A-Financial-Statement-Analysis)
 
-| File | PDF |
-|---|---|
-| Complete section (all files in one PDF) | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/A-Financial-Statement-Analysis/PDF/00-Complete-Section-EN.pdf) |
-| 1. Basic Financial Statement Analysis: Common-Size and Trend Analysis | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/A-Financial-Statement-Analysis/PDF/01-Comparative-Financial-Statements-EN.pdf) |
-| 2. Liquidity, Leverage, and Solvency | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/A-Financial-Statement-Analysis/PDF/02-Liquidity-and-Leverage-EN.pdf) |
-| 3. Activity, Profitability, and Market Ratios | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/A-Financial-Statement-Analysis/PDF/03-Activity-Profitability-and-Market-Ratios-EN.pdf) |
-| 4. Profitability Analysis | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/A-Financial-Statement-Analysis/PDF/04-Profitability-Analysis-EN.pdf) |
-| 5. Special Issues in Financial Statement Analysis | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/A-Financial-Statement-Analysis/PDF/05-Special-Issues-EN.pdf) |
-| Practice questions | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/A-Financial-Statement-Analysis/PDF/Questions-EN.pdf) |
-| Answers and explanations | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/A-Financial-Statement-Analysis/PDF/Answers-EN.pdf) |
-| Case studies | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/A-Financial-Statement-Analysis/PDF/Case-Studies-EN.pdf) |
+## Choose how to study this section
 
-Arabic version: [⬇ complete section in Arabic](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/A-Financial-Statement-Analysis/PDF/00-Complete-Section-AR.pdf)
+| | Option | Link |
+|---|---|---|
+| 📘 | **Download the whole section** in one PDF | [⬇ Full-Section-A-EN.pdf](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/A-Financial-Statement-Analysis/1-Download-PDF/Full-Section-A-EN.pdf) |
+| 📄 | **Download one topic at a time** | table below |
+| 📖 | **Read online** without downloading | [Open the topics](2-Read-Online) |
 
-The Markdown files below are for reading online. To keep or print the material, use the PDFs.
+Want all of Part 2 in one file? [⬇ Download the whole Part 2](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/CMA-Part-2-Complete-EN.pdf) (340 pages)
+
+### One file per topic
+
+| # | Topic | Download | Read |
+|---|---|---|---|
+| 1 | Basic Financial Statement Analysis: Common-Size and Trend Analysis | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/A-Financial-Statement-Analysis/1-Download-PDF/1-Topics/01-Comparative-Financial-Statements-EN.pdf) | [Read](2-Read-Online/01-Comparative-Financial-Statements.md) |
+| 2 | Liquidity, Leverage, and Solvency | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/A-Financial-Statement-Analysis/1-Download-PDF/1-Topics/02-Liquidity-and-Leverage-EN.pdf) | [Read](2-Read-Online/02-Liquidity-and-Leverage.md) |
+| 3 | Activity, Profitability, and Market Ratios | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/A-Financial-Statement-Analysis/1-Download-PDF/1-Topics/03-Activity-Profitability-and-Market-Ratios-EN.pdf) | [Read](2-Read-Online/03-Activity-Profitability-and-Market-Ratios.md) |
+| 4 | Profitability Analysis | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/A-Financial-Statement-Analysis/1-Download-PDF/1-Topics/04-Profitability-Analysis-EN.pdf) | [Read](2-Read-Online/04-Profitability-Analysis.md) |
+| 5 | Special Issues in Financial Statement Analysis | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/A-Financial-Statement-Analysis/1-Download-PDF/1-Topics/05-Special-Issues-EN.pdf) | [Read](2-Read-Online/05-Special-Issues.md) |
+| — | Practice questions | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/A-Financial-Statement-Analysis/1-Download-PDF/2-Practice/1-Questions-EN.pdf) | [Read](2-Read-Online/Practice/1-Questions.md) |
+| — | Answers and explanations | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/A-Financial-Statement-Analysis/1-Download-PDF/2-Practice/2-Answers-EN.pdf) | [Read](2-Read-Online/Practice/2-Answers.md) |
+| — | Case studies | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/A-Financial-Statement-Analysis/1-Download-PDF/2-Practice/3-Case-Studies-EN.pdf) | [Read](2-Read-Online/Practice/3-Case-Studies.md) |
 <!--/PDF-->
-
-
-
-
-
-
-
-
-
-
-
 
 **Exam weight: 20% of Part 2** · Coverage levels A, B, and C
 
@@ -41,14 +37,14 @@ This section tests how to analyze financial statements: common-size and trend an
 
 | # | File | Topics | LOS |
 |---|---|---|---|
-| 1 | [01-Comparative-Financial-Statements.md](01-Comparative-Financial-Statements.md) | The running example (Najd Industrial), common-size statements, horizontal analysis, base-year indexes, growth rates, patterns and trends | A.1.a–d |
-| 2 | [02-Liquidity-and-Leverage.md](02-Liquidity-and-Leverage.md) | Liquidity ratios, effects of transactions on ratios, liquidity of current liabilities, solvency, operating and financial leverage, DOL, DFL, DTL, capital structure ratios, coverage ratios, risk profile | A.2.a–k |
-| 3 | [03-Activity-Profitability-and-Market-Ratios.md](03-Activity-Profitability-and-Market-Ratios.md) | Turnover ratios, operating and cash cycles, margins, ROA, ROE, P/E, market-to-book, BVPS, basic and diluted EPS, yields, payout, shareholder return, limitations, sources, overall evaluation | A.2.l–y |
-| 4 | [04-Profitability-Analysis.md](04-Profitability-Analysis.md) | Definitions of ROA and ROE, DuPont analysis, income measurement factors, revenue analysis, gross margin analysis, margins, variation analysis, sustainable growth | A.3.a–j |
-| 5 | [05-Special-Issues.md](05-Special-Issues.md) | Functional currency, translation and remeasurement, effects on ratios and earnings volatility, inflation, accounting changes, book vs. market value, economic profit (EVA), earnings quality | A.4.a–e |
-| — | [Questions.md](Questions.md) | 60 multiple-choice questions | All |
-| — | [Answers.md](Answers.md) | Answers with explanations | All |
-| — | [Case-Studies.md](Case-Studies.md) | 3 case-based questions with full solutions | All |
+| 1 | [01-Comparative-Financial-Statements.md](2-Read-Online/01-Comparative-Financial-Statements.md) | The running example (Najd Industrial), common-size statements, horizontal analysis, base-year indexes, growth rates, patterns and trends | A.1.a–d |
+| 2 | [02-Liquidity-and-Leverage.md](2-Read-Online/02-Liquidity-and-Leverage.md) | Liquidity ratios, effects of transactions on ratios, liquidity of current liabilities, solvency, operating and financial leverage, DOL, DFL, DTL, capital structure ratios, coverage ratios, risk profile | A.2.a–k |
+| 3 | [03-Activity-Profitability-and-Market-Ratios.md](2-Read-Online/03-Activity-Profitability-and-Market-Ratios.md) | Turnover ratios, operating and cash cycles, margins, ROA, ROE, P/E, market-to-book, BVPS, basic and diluted EPS, yields, payout, shareholder return, limitations, sources, overall evaluation | A.2.l–y |
+| 4 | [04-Profitability-Analysis.md](2-Read-Online/04-Profitability-Analysis.md) | Definitions of ROA and ROE, DuPont analysis, income measurement factors, revenue analysis, gross margin analysis, margins, variation analysis, sustainable growth | A.3.a–j |
+| 5 | [05-Special-Issues.md](2-Read-Online/05-Special-Issues.md) | Functional currency, translation and remeasurement, effects on ratios and earnings volatility, inflation, accounting changes, book vs. market value, economic profit (EVA), earnings quality | A.4.a–e |
+| — | [1-Questions.md](2-Read-Online/Practice/1-Questions.md) | 60 multiple-choice questions | All |
+| — | [2-Answers.md](2-Read-Online/Practice/2-Answers.md) | Answers with explanations | All |
+| — | [3-Case-Studies.md](2-Read-Online/Practice/3-Case-Studies.md) | 3 case-based questions with full solutions | All |
 
 ## LOS coverage map
 

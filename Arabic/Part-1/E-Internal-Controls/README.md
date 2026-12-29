@@ -3,36 +3,29 @@
 # الجزء الأول · القسم E: الرقابة الداخلية
 
 <!--PDF-->
-## 📥 التحميل كملفات PDF
+[الجزء الأول](..) · [الصفحة الرئيسية](../../../README.md) · [English version](../../../English/Part-1/E-Internal-Controls)
 
-| الملف | PDF |
-|---|---|
-| القسم كاملًا (كل الملفات في ملف واحد) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/E-Internal-Controls/PDF/00-Complete-Section-AR.pdf) |
-| 1. الحوكمة والمخاطر والرقابة الداخلية (Governance, Risk, and Internal Control) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/E-Internal-Controls/PDF/01-Governance-and-Internal-Control-AR.pdf) |
-| 2. التشريعات وأطر الرقابة والمراجعة (Regulation, Control Frameworks, and Auditing) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/E-Internal-Controls/PDF/02-Regulation-Frameworks-and-Auditing-AR.pdf) |
-| 3. ضوابط النظم وإجراءات الأمن (Systems Controls and Security Measures) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/E-Internal-Controls/PDF/03-Systems-Controls-and-Security-AR.pdf) |
-| الأسئلة التدريبية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/E-Internal-Controls/PDF/Questions-AR.pdf) |
-| الإجابات والشرح | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/E-Internal-Controls/PDF/Answers-AR.pdf) |
-| الحالات العملية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/E-Internal-Controls/PDF/Case-Studies-AR.pdf) |
+## اختر طريقة المذاكرة
 
-النسخة الإنجليزية: [⬇ القسم كاملًا بالإنجليزية](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/E-Internal-Controls/PDF/00-Complete-Section-EN.pdf)
+| | الطريقة | الرابط |
+|---|---|---|
+| 📘 | **حمّل القسم كاملًا** في ملف PDF واحد | [⬇ Full-Section-E-AR.pdf](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/E-Internal-Controls/1-Download-PDF/Full-Section-E-AR.pdf) |
+| 📄 | **حمّل موضوعًا واحدًا** | الجدول أدناه |
+| 📖 | **اقرأ أونلاين** دون تحميل | [افتح الموضوعات](2-Read-Online) |
 
-الملفات أدناه للقراءة أونلاين. وللاحتفاظ بالمادة أو طباعتها استخدم ملفات PDF.
+تريد الجزء الأول كله في ملف واحد؟ [⬇ حمّل الجزء الأول كاملًا](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/CMA-Part-1-Complete-AR.pdf) (465 صفحة)
+
+### ملف لكل موضوع
+
+| # | الموضوع | تحميل | قراءة |
+|---|---|---|---|
+| 1 | الحوكمة والمخاطر والرقابة الداخلية (Governance, Risk, and Internal Control) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/E-Internal-Controls/1-Download-PDF/1-Topics/01-Governance-and-Internal-Control-AR.pdf) | [اقرأ](2-Read-Online/01-Governance-and-Internal-Control.md) |
+| 2 | التشريعات وأطر الرقابة والمراجعة (Regulation, Control Frameworks, and Auditing) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/E-Internal-Controls/1-Download-PDF/1-Topics/02-Regulation-Frameworks-and-Auditing-AR.pdf) | [اقرأ](2-Read-Online/02-Regulation-Frameworks-and-Auditing.md) |
+| 3 | ضوابط النظم وإجراءات الأمن (Systems Controls and Security Measures) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/E-Internal-Controls/1-Download-PDF/1-Topics/03-Systems-Controls-and-Security-AR.pdf) | [اقرأ](2-Read-Online/03-Systems-Controls-and-Security.md) |
+| — | الأسئلة التدريبية | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/E-Internal-Controls/1-Download-PDF/2-Practice/1-Questions-AR.pdf) | [اقرأ](2-Read-Online/Practice/1-Questions.md) |
+| — | الإجابات والشرح | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/E-Internal-Controls/1-Download-PDF/2-Practice/2-Answers-AR.pdf) | [اقرأ](2-Read-Online/Practice/2-Answers.md) |
+| — | الحالات العملية | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/E-Internal-Controls/1-Download-PDF/2-Practice/3-Case-Studies-AR.pdf) | [اقرأ](2-Read-Online/Practice/3-Case-Studies.md) |
 <!--/PDF-->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 **الوزن في الامتحان: 15% من الجزء الأول** · مستويات التغطية A وB وC
 
@@ -44,12 +37,12 @@
 
 | # | الملف | الموضوعات | أهداف التعلم |
 |---|---|---|---|
-| 1 | [01-Governance-and-Internal-Control.md](01-Governance-and-Internal-Control.md) | الرقابة الداخلية وأهدافها، وبيئة الرقابة، ومسؤوليات المجلس، ووثائق الحوكمة، والأدوار في الحوكمة، والتأكيد المعقول، وسياسات الموظفين، والفصل بين المهام، والفحوص المستقلة، وحماية الأصول، والمستندات مسبقة الترقيم، ومخاطر المراجعة، والضوابط الوقائية والكاشفة | E.1.a–o |
-| 2 | [02-Regulation-Frameworks-and-Auditing.md](02-Regulation-Frameworks-and-Auditing.md) | قانون SOX، وPCAOB، والتقييم من القمة للقاعدة مقابل من القاعدة للقمة، والمعيار AS 2201، وقانون FCPA، ومكونات COSO ومبادئه، وتقييم المخاطر والاستجابة لها، والمراجع الخارجي وآراؤه، وتصنيف أوجه القصور، واختبارات الضوابط، والمعالجة | E.1.p–y |
-| 3 | [03-Systems-Controls-and-Security.md](03-Systems-Controls-and-Security.md) | الفصل بين المهام في التقنية، والتهديدات، وضوابط تطوير النظم، والوصول المادي والمنطقي، وضوابط المدخلات والمعالجة والمخرجات والتخزين، ومخاطر الإنترنت، والتشفير، والجدران النارية، وخرائط التدفق، والنسخ الاحتياطي، واستمرارية الأعمال، والتعافي من الكوارث | E.2.a–n |
-| — | [Questions.md](Questions.md) | 50 سؤال اختيار من متعدد | الكل |
-| — | [Answers.md](Answers.md) | الإجابات مع الشرح | الكل |
-| — | [Case-Studies.md](Case-Studies.md) | 3 حالات عملية بحلول كاملة | الكل |
+| 1 | [01-Governance-and-Internal-Control.md](2-Read-Online/01-Governance-and-Internal-Control.md) | الرقابة الداخلية وأهدافها، وبيئة الرقابة، ومسؤوليات المجلس، ووثائق الحوكمة، والأدوار في الحوكمة، والتأكيد المعقول، وسياسات الموظفين، والفصل بين المهام، والفحوص المستقلة، وحماية الأصول، والمستندات مسبقة الترقيم، ومخاطر المراجعة، والضوابط الوقائية والكاشفة | E.1.a–o |
+| 2 | [02-Regulation-Frameworks-and-Auditing.md](2-Read-Online/02-Regulation-Frameworks-and-Auditing.md) | قانون SOX، وPCAOB، والتقييم من القمة للقاعدة مقابل من القاعدة للقمة، والمعيار AS 2201، وقانون FCPA، ومكونات COSO ومبادئه، وتقييم المخاطر والاستجابة لها، والمراجع الخارجي وآراؤه، وتصنيف أوجه القصور، واختبارات الضوابط، والمعالجة | E.1.p–y |
+| 3 | [03-Systems-Controls-and-Security.md](2-Read-Online/03-Systems-Controls-and-Security.md) | الفصل بين المهام في التقنية، والتهديدات، وضوابط تطوير النظم، والوصول المادي والمنطقي، وضوابط المدخلات والمعالجة والمخرجات والتخزين، ومخاطر الإنترنت، والتشفير، والجدران النارية، وخرائط التدفق، والنسخ الاحتياطي، واستمرارية الأعمال، والتعافي من الكوارث | E.2.a–n |
+| — | [1-Questions.md](2-Read-Online/Practice/1-Questions.md) | 50 سؤال اختيار من متعدد | الكل |
+| — | [2-Answers.md](2-Read-Online/Practice/2-Answers.md) | الإجابات مع الشرح | الكل |
+| — | [3-Case-Studies.md](2-Read-Online/Practice/3-Case-Studies.md) | 3 حالات عملية بحلول كاملة | الكل |
 
 ## جدول تغطية أهداف التعلم
 

@@ -3,53 +3,34 @@
 # الجزء الأول · القسم A: قرارات التقارير المالية الخارجية
 
 <!--PDF-->
-## 📥 التحميل كملفات PDF
+[الجزء الأول](..) · [الصفحة الرئيسية](../../../README.md) · [English version](../../../English/Part-1/A-External-Financial-Reporting)
 
-| الملف | PDF |
-|---|---|
-| القسم كاملًا (كل الملفات في ملف واحد) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/PDF/00-Complete-Section-AR.pdf) |
-| 1. القوائم المالية (Financial Statements) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/PDF/01-Financial-Statements-AR.pdf) |
-| 2. القوائم المالية الموحدة (Consolidated Financial Statements) وفق U.S. GAAP | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/PDF/02-Consolidated-Financial-Statements-AR.pdf) |
-| 3. التقارير المتكاملة (Integrated Reporting) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/PDF/03-Integrated-Reporting-AR.pdf) |
-| 4. تقييم الأصول (1): الذمم المدينة والمخزون | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/PDF/04-Receivables-and-Inventory-AR.pdf) |
-| 5. تقييم الأصول (2): الاستثمارات والإهلاك والهبوط في القيمة | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/PDF/05-Investments-PPE-and-Impairment-AR.pdf) |
-| 6. الالتزامات وضرائب الدخل والإيجارات | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/PDF/06-Liabilities-Income-Taxes-and-Leases-AR.pdf) |
-| 7. عمليات حقوق الملكية والاعتراف بالإيراد وقياس الدخل | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/PDF/07-Equity-Revenue-and-Income-Measurement-AR.pdf) |
-| 8. أهم الفروق بين U.S. GAAP وIFRS | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/PDF/08-US-GAAP-vs-IFRS-AR.pdf) |
-| الأسئلة التدريبية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/PDF/Questions-AR.pdf) |
-| الإجابات والشرح | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/PDF/Answers-AR.pdf) |
-| الحالات العملية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/PDF/Case-Studies-AR.pdf) |
+## اختر طريقة المذاكرة
 
-النسخة الإنجليزية: [⬇ القسم كاملًا بالإنجليزية](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/A-External-Financial-Reporting/PDF/00-Complete-Section-EN.pdf)
+| | الطريقة | الرابط |
+|---|---|---|
+| 📘 | **حمّل القسم كاملًا** في ملف PDF واحد | [⬇ Full-Section-A-AR.pdf](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/1-Download-PDF/Full-Section-A-AR.pdf) |
+| 📄 | **حمّل موضوعًا واحدًا** | الجدول أدناه |
+| 📖 | **اقرأ أونلاين** دون تحميل | [افتح الموضوعات](2-Read-Online) |
 
-الملفات أدناه للقراءة أونلاين. وللاحتفاظ بالمادة أو طباعتها استخدم ملفات PDF.
+تريد الجزء الأول كله في ملف واحد؟ [⬇ حمّل الجزء الأول كاملًا](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/CMA-Part-1-Complete-AR.pdf) (465 صفحة)
+
+### ملف لكل موضوع
+
+| # | الموضوع | تحميل | قراءة |
+|---|---|---|---|
+| 1 | القوائم المالية (Financial Statements) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/1-Download-PDF/1-Topics/01-Financial-Statements-AR.pdf) | [اقرأ](2-Read-Online/01-Financial-Statements.md) |
+| 2 | القوائم المالية الموحدة (Consolidated Financial Statements) وفق U.S. GAAP | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/1-Download-PDF/1-Topics/02-Consolidated-Financial-Statements-AR.pdf) | [اقرأ](2-Read-Online/02-Consolidated-Financial-Statements.md) |
+| 3 | التقارير المتكاملة (Integrated Reporting) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/1-Download-PDF/1-Topics/03-Integrated-Reporting-AR.pdf) | [اقرأ](2-Read-Online/03-Integrated-Reporting.md) |
+| 4 | تقييم الأصول (1): الذمم المدينة والمخزون | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/1-Download-PDF/1-Topics/04-Receivables-and-Inventory-AR.pdf) | [اقرأ](2-Read-Online/04-Receivables-and-Inventory.md) |
+| 5 | تقييم الأصول (2): الاستثمارات والإهلاك والهبوط في القيمة | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/1-Download-PDF/1-Topics/05-Investments-PPE-and-Impairment-AR.pdf) | [اقرأ](2-Read-Online/05-Investments-PPE-and-Impairment.md) |
+| 6 | الالتزامات وضرائب الدخل والإيجارات | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/1-Download-PDF/1-Topics/06-Liabilities-Income-Taxes-and-Leases-AR.pdf) | [اقرأ](2-Read-Online/06-Liabilities-Income-Taxes-and-Leases.md) |
+| 7 | عمليات حقوق الملكية والاعتراف بالإيراد وقياس الدخل | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/1-Download-PDF/1-Topics/07-Equity-Revenue-and-Income-Measurement-AR.pdf) | [اقرأ](2-Read-Online/07-Equity-Revenue-and-Income-Measurement.md) |
+| 8 | أهم الفروق بين U.S. GAAP وIFRS | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/1-Download-PDF/1-Topics/08-US-GAAP-vs-IFRS-AR.pdf) | [اقرأ](2-Read-Online/08-US-GAAP-vs-IFRS.md) |
+| — | الأسئلة التدريبية | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/1-Download-PDF/2-Practice/1-Questions-AR.pdf) | [اقرأ](2-Read-Online/Practice/1-Questions.md) |
+| — | الإجابات والشرح | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/1-Download-PDF/2-Practice/2-Answers-AR.pdf) | [اقرأ](2-Read-Online/Practice/2-Answers.md) |
+| — | الحالات العملية | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/1-Download-PDF/2-Practice/3-Case-Studies-AR.pdf) | [اقرأ](2-Read-Online/Practice/3-Case-Studies.md) |
 <!--/PDF-->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 **الوزن في الامتحان: 15% من الجزء الأول** · مستويات التغطية A وB وC
 
@@ -61,17 +42,17 @@
 
 | # | الملف | الموضوعات | أهداف التعلم |
 |---|---|---|---|
-| 1 | [01-Financial-Statements.md](01-Financial-Statements.md) | المستخدمون، والغرض، والعناصر، والحدود، وتحليل العمليات، وترابط القوائم، وإعداد كل القوائم (الطريقة غير المباشرة للتدفقات) | A.1.a–g |
-| 2 | [02-Consolidated-Financial-Statements.md](02-Consolidated-Financial-Statements.md) | التوحيد، ونموذجا VIE وحقوق التصويت، والتوحيد الكامل مقابل التناسبي مقابل حقوق الملكية، والاستبعادات المتبادلة | A.1.h–k |
-| 3 | [03-Integrated-Reporting.md](03-Integrated-Reporting.md) | التفكير المتكامل، ورؤوس الأموال الستة، وخلق القيمة، وعناصر المحتوى، والمزايا والتحديات | A.1.l–p |
-| 4 | [04-Receivables-and-Inventory.md](04-Receivables-and-Inventory.md) | الخسائر الائتمانية (CECL)، وتحويل الذمم، وتكاليف المخزون وطرق التدفق، وLCM وLCNRV، وطريقة التجزئة، وأخطاء المخزون | A.2.a–i |
-| 5 | [05-Investments-PPE-and-Impairment.md](05-Investments-PPE-and-Impairment.md) | أوراق الدين وأدوات الملكية، وطرق الإهلاك، وهبوط قيمة الأصول طويلة الأجل وغير الملموسة والشهرة | A.2.j–n |
-| 6 | [06-Liabilities-Income-Taxes-and-Leases.md](06-Liabilities-Income-Taxes-and-Leases.md) | إعادة تمويل الديون قصيرة الأجل، والضمانات، والضرائب المؤجلة، ومحاسبة المستأجر | A.2.o–u |
-| 7 | [07-Equity-Revenue-and-Income-Measurement.md](07-Equity-Revenue-and-Income-Measurement.md) | رأس المال المدفوع والأرباح المحتجزة، وتوزيعات الأسهم وتجزئتها، ونموذج الإيراد ذو الخطوات الخمس، والمقابلة، والمكاسب والخسائر، والدخل الشامل، والعمليات المتوقفة | A.2.v–ee |
-| 8 | [08-US-GAAP-vs-IFRS.md](08-US-GAAP-vs-IFRS.md) | المدفوعات القائمة على الأسهم والمعاشات، وتكاليف التطوير، والمخزون، والإيجارات، وإعادة التقييم وتكاليف الاقتراض، والهبوط | A.2.ff |
-| — | [Questions.md](Questions.md) | 54 سؤال اختيار من متعدد | الكل |
-| — | [Answers.md](Answers.md) | الإجابات مع الشرح | الكل |
-| — | [Case-Studies.md](Case-Studies.md) | 3 حالات عملية بحلول كاملة | الكل |
+| 1 | [01-Financial-Statements.md](2-Read-Online/01-Financial-Statements.md) | المستخدمون، والغرض، والعناصر، والحدود، وتحليل العمليات، وترابط القوائم، وإعداد كل القوائم (الطريقة غير المباشرة للتدفقات) | A.1.a–g |
+| 2 | [02-Consolidated-Financial-Statements.md](2-Read-Online/02-Consolidated-Financial-Statements.md) | التوحيد، ونموذجا VIE وحقوق التصويت، والتوحيد الكامل مقابل التناسبي مقابل حقوق الملكية، والاستبعادات المتبادلة | A.1.h–k |
+| 3 | [03-Integrated-Reporting.md](2-Read-Online/03-Integrated-Reporting.md) | التفكير المتكامل، ورؤوس الأموال الستة، وخلق القيمة، وعناصر المحتوى، والمزايا والتحديات | A.1.l–p |
+| 4 | [04-Receivables-and-Inventory.md](2-Read-Online/04-Receivables-and-Inventory.md) | الخسائر الائتمانية (CECL)، وتحويل الذمم، وتكاليف المخزون وطرق التدفق، وLCM وLCNRV، وطريقة التجزئة، وأخطاء المخزون | A.2.a–i |
+| 5 | [05-Investments-PPE-and-Impairment.md](2-Read-Online/05-Investments-PPE-and-Impairment.md) | أوراق الدين وأدوات الملكية، وطرق الإهلاك، وهبوط قيمة الأصول طويلة الأجل وغير الملموسة والشهرة | A.2.j–n |
+| 6 | [06-Liabilities-Income-Taxes-and-Leases.md](2-Read-Online/06-Liabilities-Income-Taxes-and-Leases.md) | إعادة تمويل الديون قصيرة الأجل، والضمانات، والضرائب المؤجلة، ومحاسبة المستأجر | A.2.o–u |
+| 7 | [07-Equity-Revenue-and-Income-Measurement.md](2-Read-Online/07-Equity-Revenue-and-Income-Measurement.md) | رأس المال المدفوع والأرباح المحتجزة، وتوزيعات الأسهم وتجزئتها، ونموذج الإيراد ذو الخطوات الخمس، والمقابلة، والمكاسب والخسائر، والدخل الشامل، والعمليات المتوقفة | A.2.v–ee |
+| 8 | [08-US-GAAP-vs-IFRS.md](2-Read-Online/08-US-GAAP-vs-IFRS.md) | المدفوعات القائمة على الأسهم والمعاشات، وتكاليف التطوير، والمخزون، والإيجارات، وإعادة التقييم وتكاليف الاقتراض، والهبوط | A.2.ff |
+| — | [1-Questions.md](2-Read-Online/Practice/1-Questions.md) | 54 سؤال اختيار من متعدد | الكل |
+| — | [2-Answers.md](2-Read-Online/Practice/2-Answers.md) | الإجابات مع الشرح | الكل |
+| — | [3-Case-Studies.md](2-Read-Online/Practice/3-Case-Studies.md) | 3 حالات عملية بحلول كاملة | الكل |
 
 ## جدول تغطية أهداف التعلم
 

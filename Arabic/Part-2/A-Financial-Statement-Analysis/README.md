@@ -3,34 +3,31 @@
 # الجزء الثاني · القسم A: تحليل القوائم المالية
 
 <!--PDF-->
-## 📥 التحميل كملفات PDF
+[الجزء الثاني](..) · [الصفحة الرئيسية](../../../README.md) · [English version](../../../English/Part-2/A-Financial-Statement-Analysis)
 
-| الملف | PDF |
-|---|---|
-| القسم كاملًا (كل الملفات في ملف واحد) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/A-Financial-Statement-Analysis/PDF/00-Complete-Section-AR.pdf) |
-| 1. التحليل الأساسي للقوائم المالية: التحليل الرأسي وتحليل الاتجاهات | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/A-Financial-Statement-Analysis/PDF/01-Comparative-Financial-Statements-AR.pdf) |
-| 2. السيولة والرافعة والملاءة (Liquidity, Leverage, and Solvency) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/A-Financial-Statement-Analysis/PDF/02-Liquidity-and-Leverage-AR.pdf) |
-| 3. نسب النشاط والربحية والسوق (Activity, Profitability, and Market Ratios) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/A-Financial-Statement-Analysis/PDF/03-Activity-Profitability-and-Market-Ratios-AR.pdf) |
-| 4. تحليل الربحية (Profitability Analysis) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/A-Financial-Statement-Analysis/PDF/04-Profitability-Analysis-AR.pdf) |
-| 5. قضايا خاصة في تحليل القوائم المالية (Special Issues) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/A-Financial-Statement-Analysis/PDF/05-Special-Issues-AR.pdf) |
-| الأسئلة التدريبية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/A-Financial-Statement-Analysis/PDF/Questions-AR.pdf) |
-| الإجابات والشرح | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/A-Financial-Statement-Analysis/PDF/Answers-AR.pdf) |
-| الحالات العملية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/A-Financial-Statement-Analysis/PDF/Case-Studies-AR.pdf) |
+## اختر طريقة المذاكرة
 
-النسخة الإنجليزية: [⬇ القسم كاملًا بالإنجليزية](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/A-Financial-Statement-Analysis/PDF/00-Complete-Section-EN.pdf)
+| | الطريقة | الرابط |
+|---|---|---|
+| 📘 | **حمّل القسم كاملًا** في ملف PDF واحد | [⬇ Full-Section-A-AR.pdf](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/A-Financial-Statement-Analysis/1-Download-PDF/Full-Section-A-AR.pdf) |
+| 📄 | **حمّل موضوعًا واحدًا** | الجدول أدناه |
+| 📖 | **اقرأ أونلاين** دون تحميل | [افتح الموضوعات](2-Read-Online) |
 
-الملفات أدناه للقراءة أونلاين. وللاحتفاظ بالمادة أو طباعتها استخدم ملفات PDF.
+تريد الجزء الثاني كله في ملف واحد؟ [⬇ حمّل الجزء الثاني كاملًا](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/CMA-Part-2-Complete-AR.pdf) (380 صفحة)
+
+### ملف لكل موضوع
+
+| # | الموضوع | تحميل | قراءة |
+|---|---|---|---|
+| 1 | التحليل الأساسي للقوائم المالية: التحليل الرأسي وتحليل الاتجاهات | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/A-Financial-Statement-Analysis/1-Download-PDF/1-Topics/01-Comparative-Financial-Statements-AR.pdf) | [اقرأ](2-Read-Online/01-Comparative-Financial-Statements.md) |
+| 2 | السيولة والرافعة والملاءة (Liquidity, Leverage, and Solvency) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/A-Financial-Statement-Analysis/1-Download-PDF/1-Topics/02-Liquidity-and-Leverage-AR.pdf) | [اقرأ](2-Read-Online/02-Liquidity-and-Leverage.md) |
+| 3 | نسب النشاط والربحية والسوق (Activity, Profitability, and Market Ratios) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/A-Financial-Statement-Analysis/1-Download-PDF/1-Topics/03-Activity-Profitability-and-Market-Ratios-AR.pdf) | [اقرأ](2-Read-Online/03-Activity-Profitability-and-Market-Ratios.md) |
+| 4 | تحليل الربحية (Profitability Analysis) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/A-Financial-Statement-Analysis/1-Download-PDF/1-Topics/04-Profitability-Analysis-AR.pdf) | [اقرأ](2-Read-Online/04-Profitability-Analysis.md) |
+| 5 | قضايا خاصة في تحليل القوائم المالية (Special Issues) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/A-Financial-Statement-Analysis/1-Download-PDF/1-Topics/05-Special-Issues-AR.pdf) | [اقرأ](2-Read-Online/05-Special-Issues.md) |
+| — | الأسئلة التدريبية | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/A-Financial-Statement-Analysis/1-Download-PDF/2-Practice/1-Questions-AR.pdf) | [اقرأ](2-Read-Online/Practice/1-Questions.md) |
+| — | الإجابات والشرح | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/A-Financial-Statement-Analysis/1-Download-PDF/2-Practice/2-Answers-AR.pdf) | [اقرأ](2-Read-Online/Practice/2-Answers.md) |
+| — | الحالات العملية | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/A-Financial-Statement-Analysis/1-Download-PDF/2-Practice/3-Case-Studies-AR.pdf) | [اقرأ](2-Read-Online/Practice/3-Case-Studies.md) |
 <!--/PDF-->
-
-
-
-
-
-
-
-
-
-
 
 **الوزن في الامتحان: 20% من الجزء الثاني** · مستويات التغطية A وB وC
 
@@ -42,14 +39,14 @@
 
 | # | الملف | الموضوعات | أهداف التعلم |
 |---|---|---|---|
-| 1 | [01-Comparative-Financial-Statements.md](01-Comparative-Financial-Statements.md) | المثال المستمر (نجد الصناعية)، والقوائم ذات الحجم الموحد، والتحليل الأفقي، والأرقام القياسية لسنة الأساس، ومعدلات النمو، والأنماط والاتجاهات | A.1.a–d |
-| 2 | [02-Liquidity-and-Leverage.md](02-Liquidity-and-Leverage.md) | نسب السيولة، وأثر المعاملات على النسب، وسيولة الالتزامات المتداولة، والملاءة، والرافعة التشغيلية والمالية، وDOL وDFL وDTL، ونسب هيكل رأس المال، ونسب التغطية، وملف المخاطر | A.2.a–k |
-| 3 | [03-Activity-Profitability-and-Market-Ratios.md](03-Activity-Profitability-and-Market-Ratios.md) | نسب الدوران، ودورتا التشغيل والنقد، والهوامش، والعائد على الأصول وحقوق الملكية، ومضاعف الربحية، والقيمة السوقية إلى الدفترية، والقيمة الدفترية للسهم، وربحية السهم الأساسية والمخففة، والعوائد، والتوزيع، وعائد المساهم، والحدود، والمصادر، والتقييم الشامل | A.2.l–y |
-| 4 | [04-Profitability-Analysis.md](04-Profitability-Analysis.md) | تعريفات العائد على الأصول وحقوق الملكية، وتحليل دوبونت، وعوامل قياس الدخل، وتحليل الإيراد، وتحليل هامش مجمل الربح، والهوامش، وتحليل التباين، والنمو المستدام | A.3.a–j |
-| 5 | [05-Special-Issues.md](05-Special-Issues.md) | العملة الوظيفية، والترجمة وإعادة القياس، والأثر على النسب وتقلب الأرباح، والتضخم، والتغيرات المحاسبية، والقيمة الدفترية مقابل السوقية، والربح الاقتصادي (EVA)، وجودة الأرباح | A.4.a–e |
-| — | [Questions.md](Questions.md) | 60 سؤال اختيار من متعدد | الكل |
-| — | [Answers.md](Answers.md) | الإجابات مع الشرح | الكل |
-| — | [Case-Studies.md](Case-Studies.md) | 3 حالات عملية بحلول كاملة | الكل |
+| 1 | [01-Comparative-Financial-Statements.md](2-Read-Online/01-Comparative-Financial-Statements.md) | المثال المستمر (نجد الصناعية)، والقوائم ذات الحجم الموحد، والتحليل الأفقي، والأرقام القياسية لسنة الأساس، ومعدلات النمو، والأنماط والاتجاهات | A.1.a–d |
+| 2 | [02-Liquidity-and-Leverage.md](2-Read-Online/02-Liquidity-and-Leverage.md) | نسب السيولة، وأثر المعاملات على النسب، وسيولة الالتزامات المتداولة، والملاءة، والرافعة التشغيلية والمالية، وDOL وDFL وDTL، ونسب هيكل رأس المال، ونسب التغطية، وملف المخاطر | A.2.a–k |
+| 3 | [03-Activity-Profitability-and-Market-Ratios.md](2-Read-Online/03-Activity-Profitability-and-Market-Ratios.md) | نسب الدوران، ودورتا التشغيل والنقد، والهوامش، والعائد على الأصول وحقوق الملكية، ومضاعف الربحية، والقيمة السوقية إلى الدفترية، والقيمة الدفترية للسهم، وربحية السهم الأساسية والمخففة، والعوائد، والتوزيع، وعائد المساهم، والحدود، والمصادر، والتقييم الشامل | A.2.l–y |
+| 4 | [04-Profitability-Analysis.md](2-Read-Online/04-Profitability-Analysis.md) | تعريفات العائد على الأصول وحقوق الملكية، وتحليل دوبونت، وعوامل قياس الدخل، وتحليل الإيراد، وتحليل هامش مجمل الربح، والهوامش، وتحليل التباين، والنمو المستدام | A.3.a–j |
+| 5 | [05-Special-Issues.md](2-Read-Online/05-Special-Issues.md) | العملة الوظيفية، والترجمة وإعادة القياس، والأثر على النسب وتقلب الأرباح، والتضخم، والتغيرات المحاسبية، والقيمة الدفترية مقابل السوقية، والربح الاقتصادي (EVA)، وجودة الأرباح | A.4.a–e |
+| — | [1-Questions.md](2-Read-Online/Practice/1-Questions.md) | 60 سؤال اختيار من متعدد | الكل |
+| — | [2-Answers.md](2-Read-Online/Practice/2-Answers.md) | الإجابات مع الشرح | الكل |
+| — | [3-Case-Studies.md](2-Read-Online/Practice/3-Case-Studies.md) | 3 حالات عملية بحلول كاملة | الكل |
 
 ## جدول تغطية أهداف التعلم
 

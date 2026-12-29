@@ -1,37 +1,31 @@
 # Part 1 · Section F: Technology and Analytics
 
 <!--PDF-->
-## 📥 Download as PDF
+[Part 1](..) · [Main page](../../../README.md) · [النسخة العربية](../../../Arabic/Part-1/F-Technology-and-Analytics)
 
-| File | PDF |
-|---|---|
-| Complete section (all files in one PDF) | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/F-Technology-and-Analytics/PDF/00-Complete-Section-EN.pdf) |
-| 1. Information Systems | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/F-Technology-and-Analytics/PDF/01-Information-Systems-EN.pdf) |
-| 2. Data Governance | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/F-Technology-and-Analytics/PDF/02-Data-Governance-EN.pdf) |
-| 3. Technology-Enabled Finance Transformation | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/F-Technology-and-Analytics/PDF/03-Technology-Enabled-Finance-Transformation-EN.pdf) |
-| 4. Data Analytics and Business Intelligence | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/F-Technology-and-Analytics/PDF/04-Data-Analytics-EN.pdf) |
-| 5. Analytic Models, Simulation, and Data Visualization | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/F-Technology-and-Analytics/PDF/05-Analytic-Models-and-Visualization-EN.pdf) |
-| Practice questions | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/F-Technology-and-Analytics/PDF/Questions-EN.pdf) |
-| Answers and explanations | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/F-Technology-and-Analytics/PDF/Answers-EN.pdf) |
-| Case studies | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/F-Technology-and-Analytics/PDF/Case-Studies-EN.pdf) |
+## Choose how to study this section
 
-Arabic version: [⬇ complete section in Arabic](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/F-Technology-and-Analytics/PDF/00-Complete-Section-AR.pdf)
+| | Option | Link |
+|---|---|---|
+| 📘 | **Download the whole section** in one PDF | [⬇ Full-Section-F-EN.pdf](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/F-Technology-and-Analytics/1-Download-PDF/Full-Section-F-EN.pdf) |
+| 📄 | **Download one topic at a time** | table below |
+| 📖 | **Read online** without downloading | [Open the topics](2-Read-Online) |
 
-The Markdown files below are for reading online. To keep or print the material, use the PDFs.
+Want all of Part 1 in one file? [⬇ Download the whole Part 1](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/CMA-Part-1-Complete-EN.pdf) (430 pages)
+
+### One file per topic
+
+| # | Topic | Download | Read |
+|---|---|---|---|
+| 1 | Information Systems | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/F-Technology-and-Analytics/1-Download-PDF/1-Topics/01-Information-Systems-EN.pdf) | [Read](2-Read-Online/01-Information-Systems.md) |
+| 2 | Data Governance | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/F-Technology-and-Analytics/1-Download-PDF/1-Topics/02-Data-Governance-EN.pdf) | [Read](2-Read-Online/02-Data-Governance.md) |
+| 3 | Technology-Enabled Finance Transformation | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/F-Technology-and-Analytics/1-Download-PDF/1-Topics/03-Technology-Enabled-Finance-Transformation-EN.pdf) | [Read](2-Read-Online/03-Technology-Enabled-Finance-Transformation.md) |
+| 4 | Data Analytics and Business Intelligence | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/F-Technology-and-Analytics/1-Download-PDF/1-Topics/04-Data-Analytics-EN.pdf) | [Read](2-Read-Online/04-Data-Analytics.md) |
+| 5 | Analytic Models, Simulation, and Data Visualization | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/F-Technology-and-Analytics/1-Download-PDF/1-Topics/05-Analytic-Models-and-Visualization-EN.pdf) | [Read](2-Read-Online/05-Analytic-Models-and-Visualization.md) |
+| — | Practice questions | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/F-Technology-and-Analytics/1-Download-PDF/2-Practice/1-Questions-EN.pdf) | [Read](2-Read-Online/Practice/1-Questions.md) |
+| — | Answers and explanations | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/F-Technology-and-Analytics/1-Download-PDF/2-Practice/2-Answers-EN.pdf) | [Read](2-Read-Online/Practice/2-Answers.md) |
+| — | Case studies | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/F-Technology-and-Analytics/1-Download-PDF/2-Practice/3-Case-Studies-EN.pdf) | [Read](2-Read-Online/Practice/3-Case-Studies.md) |
 <!--/PDF-->
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 **Exam weight: 15% of Part 1** · Coverage levels A, B, and C
 
@@ -43,14 +37,14 @@ This section tests information systems (AIS cycles, ERP, databases, data warehou
 
 | # | File | Topics | LOS |
 |---|---|---|---|
-| 1 | [01-Information-Systems.md](01-Information-Systems.md) | AIS in the value chain, transaction cycles and the GL, separate systems vs. ERP, relational databases and DBMS, data warehouses, marts, and lakes, EPM | F.1.a–i |
-| 2 | [02-Data-Governance.md](02-Data-Governance.md) | Data governance and management, COSO and COBIT, data life cycle, data preprocessing, record retention, cybersecurity tools | F.2.a–f |
-| 3 | [03-Technology-Enabled-Finance-Transformation.md](03-Technology-Enabled-Finance-Transformation.md) | SDLC, business process analysis, RPA, AI, cloud computing, SaaS, blockchain, DLT, smart contracts | F.3.a–g |
-| 4 | [04-Data-Analytics.md](04-Data-Analytics.md) | Big Data, data types, data to action, data as an asset, BI, data mining, SQL, CRISP-DM, overfitting, types of analytics, clustering vs. classification | F.4.a–n |
-| 5 | [05-Analytic-Models-and-Visualization.md](05-Analytic-Models-and-Visualization.md) | Multiple and logistic regression, R² and correlation, time series, standard error and confidence intervals, EDA, sensitivity, Monte Carlo simulation, what-if and goal seek, model limitations, data visualization, communication | F.4.o–ee |
-| — | [Questions.md](Questions.md) | 50 multiple-choice questions | All |
-| — | [Answers.md](Answers.md) | Answers with explanations | All |
-| — | [Case-Studies.md](Case-Studies.md) | 3 case-based questions with full solutions | All |
+| 1 | [01-Information-Systems.md](2-Read-Online/01-Information-Systems.md) | AIS in the value chain, transaction cycles and the GL, separate systems vs. ERP, relational databases and DBMS, data warehouses, marts, and lakes, EPM | F.1.a–i |
+| 2 | [02-Data-Governance.md](2-Read-Online/02-Data-Governance.md) | Data governance and management, COSO and COBIT, data life cycle, data preprocessing, record retention, cybersecurity tools | F.2.a–f |
+| 3 | [03-Technology-Enabled-Finance-Transformation.md](2-Read-Online/03-Technology-Enabled-Finance-Transformation.md) | SDLC, business process analysis, RPA, AI, cloud computing, SaaS, blockchain, DLT, smart contracts | F.3.a–g |
+| 4 | [04-Data-Analytics.md](2-Read-Online/04-Data-Analytics.md) | Big Data, data types, data to action, data as an asset, BI, data mining, SQL, CRISP-DM, overfitting, types of analytics, clustering vs. classification | F.4.a–n |
+| 5 | [05-Analytic-Models-and-Visualization.md](2-Read-Online/05-Analytic-Models-and-Visualization.md) | Multiple and logistic regression, R² and correlation, time series, standard error and confidence intervals, EDA, sensitivity, Monte Carlo simulation, what-if and goal seek, model limitations, data visualization, communication | F.4.o–ee |
+| — | [1-Questions.md](2-Read-Online/Practice/1-Questions.md) | 50 multiple-choice questions | All |
+| — | [2-Answers.md](2-Read-Online/Practice/2-Answers.md) | Answers with explanations | All |
+| — | [3-Case-Studies.md](2-Read-Online/Practice/3-Case-Studies.md) | 3 case-based questions with full solutions | All |
 
 ## LOS coverage map
 

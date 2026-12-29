@@ -1,37 +1,29 @@
 # Part 1 · Section E: Internal Controls
 
 <!--PDF-->
-## 📥 Download as PDF
+[Part 1](..) · [Main page](../../../README.md) · [النسخة العربية](../../../Arabic/Part-1/E-Internal-Controls)
 
-| File | PDF |
-|---|---|
-| Complete section (all files in one PDF) | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/E-Internal-Controls/PDF/00-Complete-Section-EN.pdf) |
-| 1. Governance, Risk, and Internal Control | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/E-Internal-Controls/PDF/01-Governance-and-Internal-Control-EN.pdf) |
-| 2. Regulation, Control Frameworks, and Auditing | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/E-Internal-Controls/PDF/02-Regulation-Frameworks-and-Auditing-EN.pdf) |
-| 3. Systems Controls and Security Measures | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/E-Internal-Controls/PDF/03-Systems-Controls-and-Security-EN.pdf) |
-| Practice questions | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/E-Internal-Controls/PDF/Questions-EN.pdf) |
-| Answers and explanations | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/E-Internal-Controls/PDF/Answers-EN.pdf) |
-| Case studies | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/E-Internal-Controls/PDF/Case-Studies-EN.pdf) |
+## Choose how to study this section
 
-Arabic version: [⬇ complete section in Arabic](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/E-Internal-Controls/PDF/00-Complete-Section-AR.pdf)
+| | Option | Link |
+|---|---|---|
+| 📘 | **Download the whole section** in one PDF | [⬇ Full-Section-E-EN.pdf](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/E-Internal-Controls/1-Download-PDF/Full-Section-E-EN.pdf) |
+| 📄 | **Download one topic at a time** | table below |
+| 📖 | **Read online** without downloading | [Open the topics](2-Read-Online) |
 
-The Markdown files below are for reading online. To keep or print the material, use the PDFs.
+Want all of Part 1 in one file? [⬇ Download the whole Part 1](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/CMA-Part-1-Complete-EN.pdf) (430 pages)
+
+### One file per topic
+
+| # | Topic | Download | Read |
+|---|---|---|---|
+| 1 | Governance, Risk, and Internal Control | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/E-Internal-Controls/1-Download-PDF/1-Topics/01-Governance-and-Internal-Control-EN.pdf) | [Read](2-Read-Online/01-Governance-and-Internal-Control.md) |
+| 2 | Regulation, Control Frameworks, and Auditing | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/E-Internal-Controls/1-Download-PDF/1-Topics/02-Regulation-Frameworks-and-Auditing-EN.pdf) | [Read](2-Read-Online/02-Regulation-Frameworks-and-Auditing.md) |
+| 3 | Systems Controls and Security Measures | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/E-Internal-Controls/1-Download-PDF/1-Topics/03-Systems-Controls-and-Security-EN.pdf) | [Read](2-Read-Online/03-Systems-Controls-and-Security.md) |
+| — | Practice questions | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/E-Internal-Controls/1-Download-PDF/2-Practice/1-Questions-EN.pdf) | [Read](2-Read-Online/Practice/1-Questions.md) |
+| — | Answers and explanations | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/E-Internal-Controls/1-Download-PDF/2-Practice/2-Answers-EN.pdf) | [Read](2-Read-Online/Practice/2-Answers.md) |
+| — | Case studies | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/E-Internal-Controls/1-Download-PDF/2-Practice/3-Case-Studies-EN.pdf) | [Read](2-Read-Online/Practice/3-Case-Studies.md) |
 <!--/PDF-->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 **Exam weight: 15% of Part 1** · Coverage levels A, B, and C
 
@@ -43,12 +35,12 @@ This section tests governance, risk, and compliance: internal control principles
 
 | # | File | Topics | LOS |
 |---|---|---|---|
-| 1 | [01-Governance-and-Internal-Control.md](01-Governance-and-Internal-Control.md) | Internal control and its objectives, control environment, board duties, governance documents, governance roles, reasonable assurance, personnel policies, segregation of duties, independent checks, safeguarding, prenumbered documents, audit risk, preventive and detective controls | E.1.a–o |
-| 2 | [02-Regulation-Frameworks-and-Auditing.md](02-Regulation-Frameworks-and-Auditing.md) | SOX, PCAOB, top-down vs. bottom-up assessment, AS 2201, FCPA, COSO components and principles, risk assessment and responses, external auditor and opinions, deficiency classification, tests of controls, remediation | E.1.p–y |
-| 3 | [03-Systems-Controls-and-Security.md](03-Systems-Controls-and-Security.md) | IT segregation of duties, threats, systems development controls, physical and logical access, input, processing, output, and storage controls, internet risks, encryption, firewalls, flowcharts, backups, business continuity, disaster recovery | E.2.a–n |
-| — | [Questions.md](Questions.md) | 50 multiple-choice questions | All |
-| — | [Answers.md](Answers.md) | Answers with explanations | All |
-| — | [Case-Studies.md](Case-Studies.md) | 3 case-based questions with full solutions | All |
+| 1 | [01-Governance-and-Internal-Control.md](2-Read-Online/01-Governance-and-Internal-Control.md) | Internal control and its objectives, control environment, board duties, governance documents, governance roles, reasonable assurance, personnel policies, segregation of duties, independent checks, safeguarding, prenumbered documents, audit risk, preventive and detective controls | E.1.a–o |
+| 2 | [02-Regulation-Frameworks-and-Auditing.md](2-Read-Online/02-Regulation-Frameworks-and-Auditing.md) | SOX, PCAOB, top-down vs. bottom-up assessment, AS 2201, FCPA, COSO components and principles, risk assessment and responses, external auditor and opinions, deficiency classification, tests of controls, remediation | E.1.p–y |
+| 3 | [03-Systems-Controls-and-Security.md](2-Read-Online/03-Systems-Controls-and-Security.md) | IT segregation of duties, threats, systems development controls, physical and logical access, input, processing, output, and storage controls, internet risks, encryption, firewalls, flowcharts, backups, business continuity, disaster recovery | E.2.a–n |
+| — | [1-Questions.md](2-Read-Online/Practice/1-Questions.md) | 50 multiple-choice questions | All |
+| — | [2-Answers.md](2-Read-Online/Practice/2-Answers.md) | Answers with explanations | All |
+| — | [3-Case-Studies.md](2-Read-Online/Practice/3-Case-Studies.md) | 3 case-based questions with full solutions | All |
 
 ## LOS coverage map
 

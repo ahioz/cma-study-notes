@@ -3,46 +3,32 @@
 # الجزء الأول · القسم B: التخطيط والموازنة والتنبؤ
 
 <!--PDF-->
-## 📥 التحميل كملفات PDF
+[الجزء الأول](..) · [الصفحة الرئيسية](../../../README.md) · [English version](../../../English/Part-1/B-Planning-Budgeting-Forecasting)
 
-| الملف | PDF |
-|---|---|
-| القسم كاملًا (كل الملفات في ملف واحد) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/B-Planning-Budgeting-Forecasting/PDF/00-Complete-Section-AR.pdf) |
-| 1. التخطيط الاستراتيجي (Strategic Planning) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/B-Planning-Budgeting-Forecasting/PDF/01-Strategic-Planning-AR.pdf) |
-| 2. مفاهيم الموازنة (Budgeting Concepts) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/B-Planning-Budgeting-Forecasting/PDF/02-Budgeting-Concepts-AR.pdf) |
-| 3. أساليب التنبؤ (Forecasting Techniques) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/B-Planning-Budgeting-Forecasting/PDF/03-Forecasting-Techniques-AR.pdf) |
-| 4. منهجيات الموازنة (Budget Methodologies) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/B-Planning-Budgeting-Forecasting/PDF/04-Budget-Methodologies-AR.pdf) |
-| 5. خطة الربح السنوية والجداول المساندة | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/B-Planning-Budgeting-Forecasting/PDF/05-Annual-Profit-Plan-AR.pdf) |
-| 6. التخطيط والتحليل على المستوى الأعلى: القوائم المالية التقديرية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/B-Planning-Budgeting-Forecasting/PDF/06-Top-Level-Planning-and-Pro-Forma-Statements-AR.pdf) |
-| الأسئلة التدريبية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/B-Planning-Budgeting-Forecasting/PDF/Questions-AR.pdf) |
-| الإجابات والشرح | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/B-Planning-Budgeting-Forecasting/PDF/Answers-AR.pdf) |
-| الحالات العملية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/B-Planning-Budgeting-Forecasting/PDF/Case-Studies-AR.pdf) |
+## اختر طريقة المذاكرة
 
-النسخة الإنجليزية: [⬇ القسم كاملًا بالإنجليزية](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/B-Planning-Budgeting-Forecasting/PDF/00-Complete-Section-EN.pdf)
+| | الطريقة | الرابط |
+|---|---|---|
+| 📘 | **حمّل القسم كاملًا** في ملف PDF واحد | [⬇ Full-Section-B-AR.pdf](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/B-Planning-Budgeting-Forecasting/1-Download-PDF/Full-Section-B-AR.pdf) |
+| 📄 | **حمّل موضوعًا واحدًا** | الجدول أدناه |
+| 📖 | **اقرأ أونلاين** دون تحميل | [افتح الموضوعات](2-Read-Online) |
 
-الملفات أدناه للقراءة أونلاين. وللاحتفاظ بالمادة أو طباعتها استخدم ملفات PDF.
+تريد الجزء الأول كله في ملف واحد؟ [⬇ حمّل الجزء الأول كاملًا](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/CMA-Part-1-Complete-AR.pdf) (465 صفحة)
+
+### ملف لكل موضوع
+
+| # | الموضوع | تحميل | قراءة |
+|---|---|---|---|
+| 1 | التخطيط الاستراتيجي (Strategic Planning) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/B-Planning-Budgeting-Forecasting/1-Download-PDF/1-Topics/01-Strategic-Planning-AR.pdf) | [اقرأ](2-Read-Online/01-Strategic-Planning.md) |
+| 2 | مفاهيم الموازنة (Budgeting Concepts) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/B-Planning-Budgeting-Forecasting/1-Download-PDF/1-Topics/02-Budgeting-Concepts-AR.pdf) | [اقرأ](2-Read-Online/02-Budgeting-Concepts.md) |
+| 3 | أساليب التنبؤ (Forecasting Techniques) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/B-Planning-Budgeting-Forecasting/1-Download-PDF/1-Topics/03-Forecasting-Techniques-AR.pdf) | [اقرأ](2-Read-Online/03-Forecasting-Techniques.md) |
+| 4 | منهجيات الموازنة (Budget Methodologies) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/B-Planning-Budgeting-Forecasting/1-Download-PDF/1-Topics/04-Budget-Methodologies-AR.pdf) | [اقرأ](2-Read-Online/04-Budget-Methodologies.md) |
+| 5 | خطة الربح السنوية والجداول المساندة | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/B-Planning-Budgeting-Forecasting/1-Download-PDF/1-Topics/05-Annual-Profit-Plan-AR.pdf) | [اقرأ](2-Read-Online/05-Annual-Profit-Plan.md) |
+| 6 | التخطيط والتحليل على المستوى الأعلى: القوائم المالية التقديرية | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/B-Planning-Budgeting-Forecasting/1-Download-PDF/1-Topics/06-Top-Level-Planning-and-Pro-Forma-Statements-AR.pdf) | [اقرأ](2-Read-Online/06-Top-Level-Planning-and-Pro-Forma-Statements.md) |
+| — | الأسئلة التدريبية | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/B-Planning-Budgeting-Forecasting/1-Download-PDF/2-Practice/1-Questions-AR.pdf) | [اقرأ](2-Read-Online/Practice/1-Questions.md) |
+| — | الإجابات والشرح | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/B-Planning-Budgeting-Forecasting/1-Download-PDF/2-Practice/2-Answers-AR.pdf) | [اقرأ](2-Read-Online/Practice/2-Answers.md) |
+| — | الحالات العملية | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/B-Planning-Budgeting-Forecasting/1-Download-PDF/2-Practice/3-Case-Studies-AR.pdf) | [اقرأ](2-Read-Online/Practice/3-Case-Studies.md) |
 <!--/PDF-->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 **الوزن في الامتحان: 20% من الجزء الأول** · مستويات التغطية A وB وC
 
@@ -54,15 +40,15 @@
 
 | # | الملف | الموضوعات | أهداف التعلم |
 |---|---|---|---|
-| 1 | [01-Strategic-Planning.md](01-Strategic-Planning.md) | الرؤية والرسالة، والتحليل الخارجي والداخلي، والأهداف طويلة الأجل، والمواءمة مع الموازنات، واستراتيجيات بورتر العامة، وSWOT، والقوى الخمس، وPEST، وتخطيط السيناريوهات والطوارئ، ومصفوفة BCG | B.1.a–i |
-| 2 | [02-Budgeting-Concepts.md](02-Budgeting-Concepts.md) | دور الموازنات، والموازنة الناجحة، والتكاليف القابلة للرقابة، والمشاركة، ومعايير التكلفة (مثالية مقابل قابلة للتحقيق، ومفروضة مقابل تشاركية)، ووضع معايير المواد والعمالة، والتعديلات، والتراخي | B.2.a–s |
-| 3 | [03-Forecasting-Techniques.md](03-Forecasting-Techniques.md) | الانحدار البسيط والمتعدد، والحد الأعلى والأدنى، ومنحنيات التعلم (نموذج متوسط الوقت التراكمي)، والقيمة المتوقعة | B.3.a–i |
-| 4 | [04-Budget-Methodologies.md](04-Budget-Methodologies.md) | الموازنة الشاملة، والمشروع، وعلى أساس الأنشطة، والصفرية، والمتجددة، والمرنة؛ والتغيرات الإضافية | B.4.a–g |
-| 5 | [05-Annual-Profit-Plan.md](05-Annual-Profit-Plan.md) | موازنة شاملة كاملة: المبيعات، والتحصيل، والإنتاج، والمواد، والعمالة، والتكاليف غير المباشرة، وتكلفة البضاعة المباعة، وهامش المساهمة، والبيع والإدارة، والإنفاق الرأسمالي، والموازنة النقدية | B.5.a–v |
-| 6 | [06-Top-Level-Planning-and-Pro-Forma-Statements.md](06-Top-Level-Planning-and-Pro-Forma-Statements.md) | قائمة الدخل والميزانية والتدفقات النقدية التقديرية، والسيناريوهات، والمستهدفات الاستراتيجية، وتنبؤات النقد طويلة الأجل، والأموال الإضافية المطلوبة وسياسة التوزيعات | B.6.a–f |
-| — | [Questions.md](Questions.md) | 60 سؤال اختيار من متعدد | الكل |
-| — | [Answers.md](Answers.md) | الإجابات مع الشرح | الكل |
-| — | [Case-Studies.md](Case-Studies.md) | 3 حالات عملية بحلول كاملة | الكل |
+| 1 | [01-Strategic-Planning.md](2-Read-Online/01-Strategic-Planning.md) | الرؤية والرسالة، والتحليل الخارجي والداخلي، والأهداف طويلة الأجل، والمواءمة مع الموازنات، واستراتيجيات بورتر العامة، وSWOT، والقوى الخمس، وPEST، وتخطيط السيناريوهات والطوارئ، ومصفوفة BCG | B.1.a–i |
+| 2 | [02-Budgeting-Concepts.md](2-Read-Online/02-Budgeting-Concepts.md) | دور الموازنات، والموازنة الناجحة، والتكاليف القابلة للرقابة، والمشاركة، ومعايير التكلفة (مثالية مقابل قابلة للتحقيق، ومفروضة مقابل تشاركية)، ووضع معايير المواد والعمالة، والتعديلات، والتراخي | B.2.a–s |
+| 3 | [03-Forecasting-Techniques.md](2-Read-Online/03-Forecasting-Techniques.md) | الانحدار البسيط والمتعدد، والحد الأعلى والأدنى، ومنحنيات التعلم (نموذج متوسط الوقت التراكمي)، والقيمة المتوقعة | B.3.a–i |
+| 4 | [04-Budget-Methodologies.md](2-Read-Online/04-Budget-Methodologies.md) | الموازنة الشاملة، والمشروع، وعلى أساس الأنشطة، والصفرية، والمتجددة، والمرنة؛ والتغيرات الإضافية | B.4.a–g |
+| 5 | [05-Annual-Profit-Plan.md](2-Read-Online/05-Annual-Profit-Plan.md) | موازنة شاملة كاملة: المبيعات، والتحصيل، والإنتاج، والمواد، والعمالة، والتكاليف غير المباشرة، وتكلفة البضاعة المباعة، وهامش المساهمة، والبيع والإدارة، والإنفاق الرأسمالي، والموازنة النقدية | B.5.a–v |
+| 6 | [06-Top-Level-Planning-and-Pro-Forma-Statements.md](2-Read-Online/06-Top-Level-Planning-and-Pro-Forma-Statements.md) | قائمة الدخل والميزانية والتدفقات النقدية التقديرية، والسيناريوهات، والمستهدفات الاستراتيجية، وتنبؤات النقد طويلة الأجل، والأموال الإضافية المطلوبة وسياسة التوزيعات | B.6.a–f |
+| — | [1-Questions.md](2-Read-Online/Practice/1-Questions.md) | 60 سؤال اختيار من متعدد | الكل |
+| — | [2-Answers.md](2-Read-Online/Practice/2-Answers.md) | الإجابات مع الشرح | الكل |
+| — | [3-Case-Studies.md](2-Read-Online/Practice/3-Case-Studies.md) | 3 حالات عملية بحلول كاملة | الكل |
 
 ## جدول تغطية أهداف التعلم
 

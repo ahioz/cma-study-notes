@@ -3,26 +3,29 @@
 # الجزء الثاني · القسم D: إدارة المخاطر المؤسسية (Enterprise Risk Management)
 
 <!--PDF-->
-## 📥 التحميل كملفات PDF
+[الجزء الثاني](..) · [الصفحة الرئيسية](../../../README.md) · [English version](../../../English/Part-2/D-Enterprise-Risk-Management)
 
-| الملف | PDF |
-|---|---|
-| القسم كاملًا (كل الملفات في ملف واحد) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/D-Enterprise-Risk-Management/PDF/00-Complete-Section-AR.pdf) |
-| 1. أنواع المخاطر وقياسها (Types of Risk and Risk Measurement) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/D-Enterprise-Risk-Management/PDF/01-Types-of-Risk-and-Risk-Measurement-AR.pdf) |
-| 2. الاستجابة للمخاطر وعملية إدارة المخاطر (Risk Responses and the Risk Management Process) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/D-Enterprise-Risk-Management/PDF/02-Risk-Responses-and-Risk-Management-Process-AR.pdf) |
-| 3. إدارة المخاطر المؤسسية وإطار COSO (ERM and the COSO Framework) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/D-Enterprise-Risk-Management/PDF/03-ERM-and-the-COSO-Framework-AR.pdf) |
-| الأسئلة التدريبية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/D-Enterprise-Risk-Management/PDF/Questions-AR.pdf) |
-| الإجابات والشرح | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/D-Enterprise-Risk-Management/PDF/Answers-AR.pdf) |
-| الحالات العملية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/D-Enterprise-Risk-Management/PDF/Case-Studies-AR.pdf) |
+## اختر طريقة المذاكرة
 
-النسخة الإنجليزية: [⬇ القسم كاملًا بالإنجليزية](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/D-Enterprise-Risk-Management/PDF/00-Complete-Section-EN.pdf)
+| | الطريقة | الرابط |
+|---|---|---|
+| 📘 | **حمّل القسم كاملًا** في ملف PDF واحد | [⬇ Full-Section-D-AR.pdf](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/D-Enterprise-Risk-Management/1-Download-PDF/Full-Section-D-AR.pdf) |
+| 📄 | **حمّل موضوعًا واحدًا** | الجدول أدناه |
+| 📖 | **اقرأ أونلاين** دون تحميل | [افتح الموضوعات](2-Read-Online) |
 
-الملفات أدناه للقراءة أونلاين. وللاحتفاظ بالمادة أو طباعتها استخدم ملفات PDF.
+تريد الجزء الثاني كله في ملف واحد؟ [⬇ حمّل الجزء الثاني كاملًا](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/CMA-Part-2-Complete-AR.pdf) (380 صفحة)
+
+### ملف لكل موضوع
+
+| # | الموضوع | تحميل | قراءة |
+|---|---|---|---|
+| 1 | أنواع المخاطر وقياسها (Types of Risk and Risk Measurement) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/D-Enterprise-Risk-Management/1-Download-PDF/1-Topics/01-Types-of-Risk-and-Risk-Measurement-AR.pdf) | [اقرأ](2-Read-Online/01-Types-of-Risk-and-Risk-Measurement.md) |
+| 2 | الاستجابة للمخاطر وعملية إدارة المخاطر (Risk Responses and the Risk Management Process) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/D-Enterprise-Risk-Management/1-Download-PDF/1-Topics/02-Risk-Responses-and-Risk-Management-Process-AR.pdf) | [اقرأ](2-Read-Online/02-Risk-Responses-and-Risk-Management-Process.md) |
+| 3 | إدارة المخاطر المؤسسية وإطار COSO (ERM and the COSO Framework) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/D-Enterprise-Risk-Management/1-Download-PDF/1-Topics/03-ERM-and-the-COSO-Framework-AR.pdf) | [اقرأ](2-Read-Online/03-ERM-and-the-COSO-Framework.md) |
+| — | الأسئلة التدريبية | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/D-Enterprise-Risk-Management/1-Download-PDF/2-Practice/1-Questions-AR.pdf) | [اقرأ](2-Read-Online/Practice/1-Questions.md) |
+| — | الإجابات والشرح | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/D-Enterprise-Risk-Management/1-Download-PDF/2-Practice/2-Answers-AR.pdf) | [اقرأ](2-Read-Online/Practice/2-Answers.md) |
+| — | الحالات العملية | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/D-Enterprise-Risk-Management/1-Download-PDF/2-Practice/3-Case-Studies-AR.pdf) | [اقرأ](2-Read-Online/Practice/3-Case-Studies.md) |
 <!--/PDF-->
-
-
-
-
 
 **الوزن في الامتحان: 10% من الجزء الثاني** · مستويات التغطية A وB وC
 
@@ -34,12 +37,12 @@
 
 | # | الملف | الموضوعات | أهداف التعلم |
 |---|---|---|---|
-| 1 | [01-Types-of-Risk-and-Risk-Measurement.md](01-Types-of-Risk-and-Risk-Measurement.md) | فئات المخاطر، والمخاطر التشغيلية والقانونية ومخاطر الالتزام والسياسية، والتقلب والزمن، وكفاية رأس المال، والخسارة المتوقعة وغير المتوقعة والقصوى الممكنة، والتدفق النقدي والأرباح المعرضان للخطر، والقيمة المعرضة للخطر | D.a–g، r، s |
-| 2 | [02-Risk-Responses-and-Risk-Management-Process.md](02-Risk-Responses-and-Risk-Management-Process.md) | الاستجابات للمخاطر، والتأمين والدين كوسيلتين لنقل المخاطر، والمخاطر الكامنة والمتبقية، والمنافع، والعملية، والرغبة والتحمل والطاقة، وأنواع التأمين، وطرق إدارة المخاطر التشغيلية والمالية، وخرائط المخاطر | D.h–q |
-| 3 | [03-ERM-and-the-COSO-Framework.md](03-ERM-and-the-COSO-Framework.md) | أهداف إدارة المخاطر المؤسسية ومنافعها، وتحديد الأحداث، ودورها في الحوكمة والتحليلات وإدارة المحافظ والأداء، والسيناريوهات واختبارات الضغط، والتكلفة والمنفعة، وإطارا COSO لعامي 2017 و2004 | D.t–y |
-| — | [Questions.md](Questions.md) | 40 سؤال اختيار من متعدد | الكل |
-| — | [Answers.md](Answers.md) | الإجابات مع الشرح | الكل |
-| — | [Case-Studies.md](Case-Studies.md) | 3 حالات عملية بحلول كاملة | الكل |
+| 1 | [01-Types-of-Risk-and-Risk-Measurement.md](2-Read-Online/01-Types-of-Risk-and-Risk-Measurement.md) | فئات المخاطر، والمخاطر التشغيلية والقانونية ومخاطر الالتزام والسياسية، والتقلب والزمن، وكفاية رأس المال، والخسارة المتوقعة وغير المتوقعة والقصوى الممكنة، والتدفق النقدي والأرباح المعرضان للخطر، والقيمة المعرضة للخطر | D.a–g، r، s |
+| 2 | [02-Risk-Responses-and-Risk-Management-Process.md](2-Read-Online/02-Risk-Responses-and-Risk-Management-Process.md) | الاستجابات للمخاطر، والتأمين والدين كوسيلتين لنقل المخاطر، والمخاطر الكامنة والمتبقية، والمنافع، والعملية، والرغبة والتحمل والطاقة، وأنواع التأمين، وطرق إدارة المخاطر التشغيلية والمالية، وخرائط المخاطر | D.h–q |
+| 3 | [03-ERM-and-the-COSO-Framework.md](2-Read-Online/03-ERM-and-the-COSO-Framework.md) | أهداف إدارة المخاطر المؤسسية ومنافعها، وتحديد الأحداث، ودورها في الحوكمة والتحليلات وإدارة المحافظ والأداء، والسيناريوهات واختبارات الضغط، والتكلفة والمنفعة، وإطارا COSO لعامي 2017 و2004 | D.t–y |
+| — | [1-Questions.md](2-Read-Online/Practice/1-Questions.md) | 40 سؤال اختيار من متعدد | الكل |
+| — | [2-Answers.md](2-Read-Online/Practice/2-Answers.md) | الإجابات مع الشرح | الكل |
+| — | [3-Case-Studies.md](2-Read-Online/Practice/3-Case-Studies.md) | 3 حالات عملية بحلول كاملة | الكل |
 
 ## جدول تغطية أهداف التعلم
 

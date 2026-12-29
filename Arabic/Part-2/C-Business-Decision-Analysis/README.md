@@ -3,31 +3,32 @@
 # الجزء الثاني · القسم C: تحليل قرارات الأعمال (Business Decision Analysis)
 
 <!--PDF-->
-## 📥 التحميل كملفات PDF
+[الجزء الثاني](..) · [الصفحة الرئيسية](../../../README.md) · [English version](../../../English/Part-2/C-Business-Decision-Analysis)
 
-| الملف | PDF |
-|---|---|
-| القسم كاملًا (كل الملفات في ملف واحد) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/C-Business-Decision-Analysis/PDF/00-Complete-Section-AR.pdf) |
-| 1. تحليل التكلفة والحجم والربح: الأساسيات (CVP Fundamentals) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/C-Business-Decision-Analysis/PDF/01-CVP-Fundamentals-AR.pdf) |
-| 2. نقطة التعادل والربح المستهدف ومزيج المبيعات وتحليل الحساسية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/C-Business-Decision-Analysis/PDF/02-Breakeven-Target-Profit-and-Sensitivity-AR.pdf) |
-| 3. التكاليف الملائمة والتحليل الحدي (Relevant Costs and Marginal Analysis) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/C-Business-Decision-Analysis/PDF/03-Relevant-Costs-and-Marginal-Analysis-AR.pdf) |
-| 4. تطبيق التحليل الحدي: القرارات قصيرة الأجل (Short-Term Decisions) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/C-Business-Decision-Analysis/PDF/04-Short-Term-Decisions-AR.pdf) |
-| 5. التسعير: المداخل والتسعير على أساس التكلفة وهياكل السوق | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/C-Business-Decision-Analysis/PDF/05-Pricing-Approaches-and-Market-Structures-AR.pdf) |
-| 6. التسعير والتكلفة المستهدفة ومرونة الطلب السعرية والتسعير عبر دورة الحياة | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/C-Business-Decision-Analysis/PDF/06-Target-Costing-Elasticity-and-Life-Cycle-Pricing-AR.pdf) |
-| الأسئلة التدريبية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/C-Business-Decision-Analysis/PDF/Questions-AR.pdf) |
-| الإجابات والشرح | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/C-Business-Decision-Analysis/PDF/Answers-AR.pdf) |
-| الحالات العملية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/C-Business-Decision-Analysis/PDF/Case-Studies-AR.pdf) |
+## اختر طريقة المذاكرة
 
-النسخة الإنجليزية: [⬇ القسم كاملًا بالإنجليزية](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/C-Business-Decision-Analysis/PDF/00-Complete-Section-EN.pdf)
+| | الطريقة | الرابط |
+|---|---|---|
+| 📘 | **حمّل القسم كاملًا** في ملف PDF واحد | [⬇ Full-Section-C-AR.pdf](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/C-Business-Decision-Analysis/1-Download-PDF/Full-Section-C-AR.pdf) |
+| 📄 | **حمّل موضوعًا واحدًا** | الجدول أدناه |
+| 📖 | **اقرأ أونلاين** دون تحميل | [افتح الموضوعات](2-Read-Online) |
 
-الملفات أدناه للقراءة أونلاين. وللاحتفاظ بالمادة أو طباعتها استخدم ملفات PDF.
+تريد الجزء الثاني كله في ملف واحد؟ [⬇ حمّل الجزء الثاني كاملًا](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/CMA-Part-2-Complete-AR.pdf) (380 صفحة)
+
+### ملف لكل موضوع
+
+| # | الموضوع | تحميل | قراءة |
+|---|---|---|---|
+| 1 | تحليل التكلفة والحجم والربح: الأساسيات (CVP Fundamentals) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/C-Business-Decision-Analysis/1-Download-PDF/1-Topics/01-CVP-Fundamentals-AR.pdf) | [اقرأ](2-Read-Online/01-CVP-Fundamentals.md) |
+| 2 | نقطة التعادل والربح المستهدف ومزيج المبيعات وتحليل الحساسية | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/C-Business-Decision-Analysis/1-Download-PDF/1-Topics/02-Breakeven-Target-Profit-and-Sensitivity-AR.pdf) | [اقرأ](2-Read-Online/02-Breakeven-Target-Profit-and-Sensitivity.md) |
+| 3 | التكاليف الملائمة والتحليل الحدي (Relevant Costs and Marginal Analysis) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/C-Business-Decision-Analysis/1-Download-PDF/1-Topics/03-Relevant-Costs-and-Marginal-Analysis-AR.pdf) | [اقرأ](2-Read-Online/03-Relevant-Costs-and-Marginal-Analysis.md) |
+| 4 | تطبيق التحليل الحدي: القرارات قصيرة الأجل (Short-Term Decisions) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/C-Business-Decision-Analysis/1-Download-PDF/1-Topics/04-Short-Term-Decisions-AR.pdf) | [اقرأ](2-Read-Online/04-Short-Term-Decisions.md) |
+| 5 | التسعير: المداخل والتسعير على أساس التكلفة وهياكل السوق | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/C-Business-Decision-Analysis/1-Download-PDF/1-Topics/05-Pricing-Approaches-and-Market-Structures-AR.pdf) | [اقرأ](2-Read-Online/05-Pricing-Approaches-and-Market-Structures.md) |
+| 6 | التسعير والتكلفة المستهدفة ومرونة الطلب السعرية والتسعير عبر دورة الحياة | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/C-Business-Decision-Analysis/1-Download-PDF/1-Topics/06-Target-Costing-Elasticity-and-Life-Cycle-Pricing-AR.pdf) | [اقرأ](2-Read-Online/06-Target-Costing-Elasticity-and-Life-Cycle-Pricing.md) |
+| — | الأسئلة التدريبية | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/C-Business-Decision-Analysis/1-Download-PDF/2-Practice/1-Questions-AR.pdf) | [اقرأ](2-Read-Online/Practice/1-Questions.md) |
+| — | الإجابات والشرح | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/C-Business-Decision-Analysis/1-Download-PDF/2-Practice/2-Answers-AR.pdf) | [اقرأ](2-Read-Online/Practice/2-Answers.md) |
+| — | الحالات العملية | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/C-Business-Decision-Analysis/1-Download-PDF/2-Practice/3-Case-Studies-AR.pdf) | [اقرأ](2-Read-Online/Practice/3-Case-Studies.md) |
 <!--/PDF-->
-
-
-
-
-
-
 
 **الوزن في الامتحان: 25% من الجزء الثاني** · مستويات التغطية A وB وC
 
@@ -39,15 +40,15 @@
 
 | # | الملف | الموضوعات | أهداف التعلم |
 |---|---|---|---|
-| 1 | [01-CVP-Fundamentals.md](01-CVP-Fundamentals.md) | معادلة التحليل وافتراضاته، وأثر التغيرات، والدخل عند أحجام مختلفة، والتكاليف الثابتة والمتغيرة، وطريقة الحد الأعلى والحد الأدنى، والإطار الزمني، وهامش المساهمة | C.1.a–e |
-| 2 | [02-Breakeven-Target-Profit-and-Sensitivity.md](02-Breakeven-Target-Profit-and-Sensitivity.md) | التعادل، والدخل التشغيلي والصافي المستهدف، ومزيج المبيعات، وتعادل المنتجات المتعددة، وهامش الأمان، والرافعة التشغيلية، والحساسية ونقطة السواء، والتوصيات، والضرائب | C.1.f–l |
-| 3 | [03-Relevant-Costs-and-Marginal-Analysis.md](03-Relevant-Costs-and-Marginal-Analysis.md) | التكاليف الملائمة والغارقة والقابلة للتجنب والصريحة والضمنية وتكلفة الفرصة البديلة والمشتركة؛ وحساب التكاليف الملائمة؛ والربح الاقتصادي؛ والتكلفة الحدية والإيراد الحدي ومتوسطات التكلفة؛ وقاعدة الإغلاق | C.2.a–g |
-| 4 | [04-Short-Term-Decisions.md](04-Short-Term-Decisions.md) | الطلبيات الخاصة، والتصنيع أو الشراء، والبيع أو التصنيع الإضافي، وإضافة القطاعات أو إلغاؤها، والموارد المقيدة، وتغيير الطاقة، والضرائب، والتوصيات | C.2.h–n |
-| 5 | [05-Pricing-Approaches-and-Market-Structures.md](05-Pricing-Approaches-and-Market-Structures.md) | مداخل التسعير، والتسعير على أساس التكلفة مقابل السوق، وحساب الهامش، والتسعير بعائد مستهدف، والطلب والعرض، وهياكل السوق، والكارتلات، والتوازن عند MR = MC، والتسعير على أساس القيمة والمنافسين | C.3.a–g، l |
-| 6 | [06-Target-Costing-Elasticity-and-Life-Cycle-Pricing.md](06-Target-Costing-Elasticity-and-Life-Cycle-Pricing.md) | التسعير والتكلفة المستهدفة، وهندسة القيمة، والتكاليف المضيفة للقيمة، والمرونة السعرية، والتسعير في المدى القصير مقابل الطويل، ودورة حياة المنتج، وتوصيات التسعير | C.3.h–k، m–r |
-| — | [Questions.md](Questions.md) | 70 سؤال اختيار من متعدد | الكل |
-| — | [Answers.md](Answers.md) | الإجابات مع الشرح | الكل |
-| — | [Case-Studies.md](Case-Studies.md) | 3 حالات عملية بحلول كاملة | الكل |
+| 1 | [01-CVP-Fundamentals.md](2-Read-Online/01-CVP-Fundamentals.md) | معادلة التحليل وافتراضاته، وأثر التغيرات، والدخل عند أحجام مختلفة، والتكاليف الثابتة والمتغيرة، وطريقة الحد الأعلى والحد الأدنى، والإطار الزمني، وهامش المساهمة | C.1.a–e |
+| 2 | [02-Breakeven-Target-Profit-and-Sensitivity.md](2-Read-Online/02-Breakeven-Target-Profit-and-Sensitivity.md) | التعادل، والدخل التشغيلي والصافي المستهدف، ومزيج المبيعات، وتعادل المنتجات المتعددة، وهامش الأمان، والرافعة التشغيلية، والحساسية ونقطة السواء، والتوصيات، والضرائب | C.1.f–l |
+| 3 | [03-Relevant-Costs-and-Marginal-Analysis.md](2-Read-Online/03-Relevant-Costs-and-Marginal-Analysis.md) | التكاليف الملائمة والغارقة والقابلة للتجنب والصريحة والضمنية وتكلفة الفرصة البديلة والمشتركة؛ وحساب التكاليف الملائمة؛ والربح الاقتصادي؛ والتكلفة الحدية والإيراد الحدي ومتوسطات التكلفة؛ وقاعدة الإغلاق | C.2.a–g |
+| 4 | [04-Short-Term-Decisions.md](2-Read-Online/04-Short-Term-Decisions.md) | الطلبيات الخاصة، والتصنيع أو الشراء، والبيع أو التصنيع الإضافي، وإضافة القطاعات أو إلغاؤها، والموارد المقيدة، وتغيير الطاقة، والضرائب، والتوصيات | C.2.h–n |
+| 5 | [05-Pricing-Approaches-and-Market-Structures.md](2-Read-Online/05-Pricing-Approaches-and-Market-Structures.md) | مداخل التسعير، والتسعير على أساس التكلفة مقابل السوق، وحساب الهامش، والتسعير بعائد مستهدف، والطلب والعرض، وهياكل السوق، والكارتلات، والتوازن عند MR = MC، والتسعير على أساس القيمة والمنافسين | C.3.a–g، l |
+| 6 | [06-Target-Costing-Elasticity-and-Life-Cycle-Pricing.md](2-Read-Online/06-Target-Costing-Elasticity-and-Life-Cycle-Pricing.md) | التسعير والتكلفة المستهدفة، وهندسة القيمة، والتكاليف المضيفة للقيمة، والمرونة السعرية، والتسعير في المدى القصير مقابل الطويل، ودورة حياة المنتج، وتوصيات التسعير | C.3.h–k، m–r |
+| — | [1-Questions.md](2-Read-Online/Practice/1-Questions.md) | 70 سؤال اختيار من متعدد | الكل |
+| — | [2-Answers.md](2-Read-Online/Practice/2-Answers.md) | الإجابات مع الشرح | الكل |
+| — | [3-Case-Studies.md](2-Read-Online/Practice/3-Case-Studies.md) | 3 حالات عملية بحلول كاملة | الكل |
 
 ## جدول تغطية أهداف التعلم
 

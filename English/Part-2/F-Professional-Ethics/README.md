@@ -1,24 +1,30 @@
 # Part 2 · Section F: Professional Ethics
 
 <!--PDF-->
-## 📥 Download as PDF
+[Part 2](..) · [Main page](../../../README.md) · [النسخة العربية](../../../Arabic/Part-2/F-Professional-Ethics)
 
-| File | PDF |
-|---|---|
-| Complete section (all files in one PDF) | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/F-Professional-Ethics/PDF/00-Complete-Section-EN.pdf) |
-| 1. Business Ethics and Fraud | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/F-Professional-Ethics/PDF/01-Business-Ethics-and-Fraud-EN.pdf) |
-| 2. The IMA Statement of Ethical Professional Practice and the Fraud Triangle | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/F-Professional-Ethics/PDF/02-IMA-Statement-and-Fraud-Triangle-EN.pdf) |
-| 3. Ethics in the Organization | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/F-Professional-Ethics/PDF/03-Ethics-in-the-Organization-EN.pdf) |
-| 4. Corporate Responsibility, Sustainability, and Data Ethics | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/F-Professional-Ethics/PDF/04-Corporate-Responsibility-Sustainability-and-Data-Ethics-EN.pdf) |
-| Practice questions | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/F-Professional-Ethics/PDF/Questions-EN.pdf) |
-| Answers and explanations | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/F-Professional-Ethics/PDF/Answers-EN.pdf) |
-| Case studies | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/F-Professional-Ethics/PDF/Case-Studies-EN.pdf) |
+## Choose how to study this section
 
-Arabic version: [⬇ complete section in Arabic](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/F-Professional-Ethics/PDF/00-Complete-Section-AR.pdf)
+| | Option | Link |
+|---|---|---|
+| 📘 | **Download the whole section** in one PDF | [⬇ Full-Section-F-EN.pdf](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/F-Professional-Ethics/1-Download-PDF/Full-Section-F-EN.pdf) |
+| 📄 | **Download one topic at a time** | table below |
+| 📖 | **Read online** without downloading | [Open the topics](2-Read-Online) |
 
-The Markdown files below are for reading online. To keep or print the material, use the PDFs.
+Want all of Part 2 in one file? [⬇ Download the whole Part 2](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/CMA-Part-2-Complete-EN.pdf) (340 pages)
+
+### One file per topic
+
+| # | Topic | Download | Read |
+|---|---|---|---|
+| 1 | Business Ethics and Fraud | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/F-Professional-Ethics/1-Download-PDF/1-Topics/01-Business-Ethics-and-Fraud-EN.pdf) | [Read](2-Read-Online/01-Business-Ethics-and-Fraud.md) |
+| 2 | The IMA Statement of Ethical Professional Practice and the Fraud Triangle | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/F-Professional-Ethics/1-Download-PDF/1-Topics/02-IMA-Statement-and-Fraud-Triangle-EN.pdf) | [Read](2-Read-Online/02-IMA-Statement-and-Fraud-Triangle.md) |
+| 3 | Ethics in the Organization | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/F-Professional-Ethics/1-Download-PDF/1-Topics/03-Ethics-in-the-Organization-EN.pdf) | [Read](2-Read-Online/03-Ethics-in-the-Organization.md) |
+| 4 | Corporate Responsibility, Sustainability, and Data Ethics | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/F-Professional-Ethics/1-Download-PDF/1-Topics/04-Corporate-Responsibility-Sustainability-and-Data-Ethics-EN.pdf) | [Read](2-Read-Online/04-Corporate-Responsibility-Sustainability-and-Data-Ethics.md) |
+| — | Practice questions | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/F-Professional-Ethics/1-Download-PDF/2-Practice/1-Questions-EN.pdf) | [Read](2-Read-Online/Practice/1-Questions.md) |
+| — | Answers and explanations | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/F-Professional-Ethics/1-Download-PDF/2-Practice/2-Answers-EN.pdf) | [Read](2-Read-Online/Practice/2-Answers.md) |
+| — | Case studies | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/F-Professional-Ethics/1-Download-PDF/2-Practice/3-Case-Studies-EN.pdf) | [Read](2-Read-Online/Practice/3-Case-Studies.md) |
 <!--/PDF-->
-
 
 **Exam weight: 15% of Part 2** · Coverage levels A, B, and C
 
@@ -32,13 +38,13 @@ This section tests ethical behavior for individuals and organizations: business 
 
 | # | File | Topics | LOS |
 |---|---|---|---|
-| 1 | [01-Business-Ethics-and-Fraud.md](01-Business-Ethics-and-Fraud.md) | Business ethics, ethical reasoning, fairness, integrity, due diligence, fiduciary duty, ACFE fraud categories and schemes | F.1.a–c |
-| 2 | [02-IMA-Statement-and-Fraud-Triangle.md](02-IMA-Statement-and-Fraud-Triangle.md) | IMA principles and standards, evaluating situations, resolution steps, manipulated reports and forecasts, fraud triangle and its application | F.2.a–g |
-| 3 | [03-Ethics-in-the-Organization.md](03-Ethics-in-the-Organization.md) | International values, ethics and internal control, culture, code of conduct, groupthink, diversity of thought, tone at the top, ethical leadership, climate, training, whistleblowing, ethical vs. legal, FCPA and UK Bribery Act | F.3.a–o |
-| 4 | [04-Corporate-Responsibility-Sustainability-and-Data-Ethics.md](04-Corporate-Responsibility-Sustainability-and-Data-Ethics.md) | Corporate responsibility, sustainability and ESG, Carroll's pyramid, three spheres, data ethics and AI, data protection laws | F.3.p–u |
-| — | [Questions.md](Questions.md) | 50 multiple-choice questions | All |
-| — | [Answers.md](Answers.md) | Answers with explanations | All |
-| — | [Case-Studies.md](Case-Studies.md) | 3 case-based questions with full solutions | All |
+| 1 | [01-Business-Ethics-and-Fraud.md](2-Read-Online/01-Business-Ethics-and-Fraud.md) | Business ethics, ethical reasoning, fairness, integrity, due diligence, fiduciary duty, ACFE fraud categories and schemes | F.1.a–c |
+| 2 | [02-IMA-Statement-and-Fraud-Triangle.md](2-Read-Online/02-IMA-Statement-and-Fraud-Triangle.md) | IMA principles and standards, evaluating situations, resolution steps, manipulated reports and forecasts, fraud triangle and its application | F.2.a–g |
+| 3 | [03-Ethics-in-the-Organization.md](2-Read-Online/03-Ethics-in-the-Organization.md) | International values, ethics and internal control, culture, code of conduct, groupthink, diversity of thought, tone at the top, ethical leadership, climate, training, whistleblowing, ethical vs. legal, FCPA and UK Bribery Act | F.3.a–o |
+| 4 | [04-Corporate-Responsibility-Sustainability-and-Data-Ethics.md](2-Read-Online/04-Corporate-Responsibility-Sustainability-and-Data-Ethics.md) | Corporate responsibility, sustainability and ESG, Carroll's pyramid, three spheres, data ethics and AI, data protection laws | F.3.p–u |
+| — | [1-Questions.md](2-Read-Online/Practice/1-Questions.md) | 50 multiple-choice questions | All |
+| — | [2-Answers.md](2-Read-Online/Practice/2-Answers.md) | Answers with explanations | All |
+| — | [3-Case-Studies.md](2-Read-Online/Practice/3-Case-Studies.md) | 3 case-based questions with full solutions | All |
 
 ## LOS coverage map
 

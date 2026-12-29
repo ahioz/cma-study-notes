@@ -3,22 +3,29 @@
 # الجزء الثاني · القسم F: الأخلاقيات المهنية (Professional Ethics)
 
 <!--PDF-->
-## 📥 التحميل كملفات PDF
+[الجزء الثاني](..) · [الصفحة الرئيسية](../../../README.md) · [English version](../../../English/Part-2/F-Professional-Ethics)
 
-| الملف | PDF |
-|---|---|
-| القسم كاملًا (كل الملفات في ملف واحد) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/F-Professional-Ethics/PDF/00-Complete-Section-AR.pdf) |
-| 1. أخلاقيات الأعمال والاحتيال (Business Ethics and Fraud) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/F-Professional-Ethics/PDF/01-Business-Ethics-and-Fraud-AR.pdf) |
-| 2. بيان IMA للممارسة المهنية الأخلاقية ومثلث الاحتيال | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/F-Professional-Ethics/PDF/02-IMA-Statement-and-Fraud-Triangle-AR.pdf) |
-| 3. الأخلاقيات داخل المنظمة (Ethics in the Organization) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/F-Professional-Ethics/PDF/03-Ethics-in-the-Organization-AR.pdf) |
-| 4. مسؤولية الشركات والاستدامة وأخلاقيات البيانات | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/F-Professional-Ethics/PDF/04-Corporate-Responsibility-Sustainability-and-Data-Ethics-AR.pdf) |
-| الأسئلة التدريبية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/F-Professional-Ethics/PDF/Questions-AR.pdf) |
-| الإجابات والشرح | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/F-Professional-Ethics/PDF/Answers-AR.pdf) |
-| الحالات العملية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/F-Professional-Ethics/PDF/Case-Studies-AR.pdf) |
+## اختر طريقة المذاكرة
 
-النسخة الإنجليزية: [⬇ القسم كاملًا بالإنجليزية](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/F-Professional-Ethics/PDF/00-Complete-Section-EN.pdf)
+| | الطريقة | الرابط |
+|---|---|---|
+| 📘 | **حمّل القسم كاملًا** في ملف PDF واحد | [⬇ Full-Section-F-AR.pdf](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/F-Professional-Ethics/1-Download-PDF/Full-Section-F-AR.pdf) |
+| 📄 | **حمّل موضوعًا واحدًا** | الجدول أدناه |
+| 📖 | **اقرأ أونلاين** دون تحميل | [افتح الموضوعات](2-Read-Online) |
 
-الملفات أدناه للقراءة أونلاين. وللاحتفاظ بالمادة أو طباعتها استخدم ملفات PDF.
+تريد الجزء الثاني كله في ملف واحد؟ [⬇ حمّل الجزء الثاني كاملًا](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/CMA-Part-2-Complete-AR.pdf) (380 صفحة)
+
+### ملف لكل موضوع
+
+| # | الموضوع | تحميل | قراءة |
+|---|---|---|---|
+| 1 | أخلاقيات الأعمال والاحتيال (Business Ethics and Fraud) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/F-Professional-Ethics/1-Download-PDF/1-Topics/01-Business-Ethics-and-Fraud-AR.pdf) | [اقرأ](2-Read-Online/01-Business-Ethics-and-Fraud.md) |
+| 2 | بيان IMA للممارسة المهنية الأخلاقية ومثلث الاحتيال | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/F-Professional-Ethics/1-Download-PDF/1-Topics/02-IMA-Statement-and-Fraud-Triangle-AR.pdf) | [اقرأ](2-Read-Online/02-IMA-Statement-and-Fraud-Triangle.md) |
+| 3 | الأخلاقيات داخل المنظمة (Ethics in the Organization) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/F-Professional-Ethics/1-Download-PDF/1-Topics/03-Ethics-in-the-Organization-AR.pdf) | [اقرأ](2-Read-Online/03-Ethics-in-the-Organization.md) |
+| 4 | مسؤولية الشركات والاستدامة وأخلاقيات البيانات | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/F-Professional-Ethics/1-Download-PDF/1-Topics/04-Corporate-Responsibility-Sustainability-and-Data-Ethics-AR.pdf) | [اقرأ](2-Read-Online/04-Corporate-Responsibility-Sustainability-and-Data-Ethics.md) |
+| — | الأسئلة التدريبية | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/F-Professional-Ethics/1-Download-PDF/2-Practice/1-Questions-AR.pdf) | [اقرأ](2-Read-Online/Practice/1-Questions.md) |
+| — | الإجابات والشرح | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/F-Professional-Ethics/1-Download-PDF/2-Practice/2-Answers-AR.pdf) | [اقرأ](2-Read-Online/Practice/2-Answers.md) |
+| — | الحالات العملية | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/F-Professional-Ethics/1-Download-PDF/2-Practice/3-Case-Studies-AR.pdf) | [اقرأ](2-Read-Online/Practice/3-Case-Studies.md) |
 <!--/PDF-->
 
 **الوزن في الامتحان: 15% من الجزء الثاني** · مستويات التغطية A وB وC
@@ -33,13 +40,13 @@
 
 | # | الملف | الموضوعات | أهداف التعلم |
 |---|---|---|---|
-| 1 | [01-Business-Ethics-and-Fraud.md](01-Business-Ethics-and-Fraud.md) | أخلاقيات الأعمال، ومداخل التفكير الأخلاقي، والعدالة، والنزاهة، والعناية الواجبة، والواجب الائتماني، وفئات الاحتيال لدى ACFE وصوره | F.1.a–c |
-| 2 | [02-IMA-Statement-and-Fraud-Triangle.md](02-IMA-Statement-and-Fraud-Triangle.md) | مبادئ IMA ومعاييرها، وتقييم المواقف، وخطوات الحل، والتلاعب بالتقارير والتوقعات، ومثلث الاحتيال وتطبيقه | F.2.a–g |
-| 3 | [03-Ethics-in-the-Organization.md](03-Ethics-in-the-Organization.md) | القيم الدولية، والأخلاقيات والرقابة الداخلية، والثقافة، ومدونة السلوك، والتفكير الجماعي، وتنوع الفكر، والقدوة من القمة، والقيادة الأخلاقية، والمناخ، والتدريب، والإبلاغ عن المخالفات، والأخلاقي مقابل القانوني، وFCPA وقانون الرشوة البريطاني | F.3.a–o |
-| 4 | [04-Corporate-Responsibility-Sustainability-and-Data-Ethics.md](04-Corporate-Responsibility-Sustainability-and-Data-Ethics.md) | مسؤولية الشركات، والاستدامة وESG، وهرم كارول، والدوائر الثلاث، وأخلاقيات البيانات والذكاء الاصطناعي، وأنظمة حماية البيانات | F.3.p–u |
-| — | [Questions.md](Questions.md) | 50 سؤال اختيار من متعدد | الكل |
-| — | [Answers.md](Answers.md) | الإجابات مع الشرح | الكل |
-| — | [Case-Studies.md](Case-Studies.md) | 3 حالات عملية بحلول كاملة | الكل |
+| 1 | [01-Business-Ethics-and-Fraud.md](2-Read-Online/01-Business-Ethics-and-Fraud.md) | أخلاقيات الأعمال، ومداخل التفكير الأخلاقي، والعدالة، والنزاهة، والعناية الواجبة، والواجب الائتماني، وفئات الاحتيال لدى ACFE وصوره | F.1.a–c |
+| 2 | [02-IMA-Statement-and-Fraud-Triangle.md](2-Read-Online/02-IMA-Statement-and-Fraud-Triangle.md) | مبادئ IMA ومعاييرها، وتقييم المواقف، وخطوات الحل، والتلاعب بالتقارير والتوقعات، ومثلث الاحتيال وتطبيقه | F.2.a–g |
+| 3 | [03-Ethics-in-the-Organization.md](2-Read-Online/03-Ethics-in-the-Organization.md) | القيم الدولية، والأخلاقيات والرقابة الداخلية، والثقافة، ومدونة السلوك، والتفكير الجماعي، وتنوع الفكر، والقدوة من القمة، والقيادة الأخلاقية، والمناخ، والتدريب، والإبلاغ عن المخالفات، والأخلاقي مقابل القانوني، وFCPA وقانون الرشوة البريطاني | F.3.a–o |
+| 4 | [04-Corporate-Responsibility-Sustainability-and-Data-Ethics.md](2-Read-Online/04-Corporate-Responsibility-Sustainability-and-Data-Ethics.md) | مسؤولية الشركات، والاستدامة وESG، وهرم كارول، والدوائر الثلاث، وأخلاقيات البيانات والذكاء الاصطناعي، وأنظمة حماية البيانات | F.3.p–u |
+| — | [1-Questions.md](2-Read-Online/Practice/1-Questions.md) | 50 سؤال اختيار من متعدد | الكل |
+| — | [2-Answers.md](2-Read-Online/Practice/2-Answers.md) | الإجابات مع الشرح | الكل |
+| — | [3-Case-Studies.md](2-Read-Online/Practice/3-Case-Studies.md) | 3 حالات عملية بحلول كاملة | الكل |
 
 ## جدول تغطية أهداف التعلم
 

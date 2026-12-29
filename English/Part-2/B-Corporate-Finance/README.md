@@ -1,37 +1,35 @@
 # Part 2 · Section B: Corporate Finance
 
 <!--PDF-->
-## 📥 Download as PDF
+[Part 2](..) · [Main page](../../../README.md) · [النسخة العربية](../../../Arabic/Part-2/B-Corporate-Finance)
 
-| File | PDF |
-|---|---|
-| Complete section (all files in one PDF) | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/PDF/00-Complete-Section-EN.pdf) |
-| 1. Risk and Return | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/PDF/01-Risk-and-Return-EN.pdf) |
-| 2. Long-Term Financing and Valuation of Securities | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/PDF/02-Long-Term-Financing-and-Valuation-EN.pdf) |
-| 3. Derivatives | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/PDF/03-Derivatives-EN.pdf) |
-| 4. Cost of Capital and Capital Structure | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/PDF/04-Cost-of-Capital-EN.pdf) |
-| 5. Raising Capital, Leasing, and Dividend Policy | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/PDF/05-Raising-Capital-and-Dividends-EN.pdf) |
-| 6. Working Capital Management I: Cash and Marketable Securities | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/PDF/06-Working-Capital-Cash-and-Securities-EN.pdf) |
-| 7. Working Capital Management II: Receivables, Inventory, and Short-Term Financing | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/PDF/07-Working-Capital-Receivables-Inventory-Financing-EN.pdf) |
-| 8. Corporate Restructuring | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/PDF/08-Corporate-Restructuring-EN.pdf) |
-| 9. International Finance | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/PDF/09-International-Finance-EN.pdf) |
-| Practice questions | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/PDF/Questions-EN.pdf) |
-| Answers and explanations | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/PDF/Answers-EN.pdf) |
-| Case studies | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/PDF/Case-Studies-EN.pdf) |
+## Choose how to study this section
 
-Arabic version: [⬇ complete section in Arabic](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/PDF/00-Complete-Section-AR.pdf)
+| | Option | Link |
+|---|---|---|
+| 📘 | **Download the whole section** in one PDF | [⬇ Full-Section-B-EN.pdf](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/1-Download-PDF/Full-Section-B-EN.pdf) |
+| 📄 | **Download one topic at a time** | table below |
+| 📖 | **Read online** without downloading | [Open the topics](2-Read-Online) |
 
-The Markdown files below are for reading online. To keep or print the material, use the PDFs.
+Want all of Part 2 in one file? [⬇ Download the whole Part 2](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/CMA-Part-2-Complete-EN.pdf) (340 pages)
+
+### One file per topic
+
+| # | Topic | Download | Read |
+|---|---|---|---|
+| 1 | Risk and Return | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/1-Download-PDF/1-Topics/01-Risk-and-Return-EN.pdf) | [Read](2-Read-Online/01-Risk-and-Return.md) |
+| 2 | Long-Term Financing and Valuation of Securities | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/1-Download-PDF/1-Topics/02-Long-Term-Financing-and-Valuation-EN.pdf) | [Read](2-Read-Online/02-Long-Term-Financing-and-Valuation.md) |
+| 3 | Derivatives | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/1-Download-PDF/1-Topics/03-Derivatives-EN.pdf) | [Read](2-Read-Online/03-Derivatives.md) |
+| 4 | Cost of Capital and Capital Structure | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/1-Download-PDF/1-Topics/04-Cost-of-Capital-EN.pdf) | [Read](2-Read-Online/04-Cost-of-Capital.md) |
+| 5 | Raising Capital, Leasing, and Dividend Policy | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/1-Download-PDF/1-Topics/05-Raising-Capital-and-Dividends-EN.pdf) | [Read](2-Read-Online/05-Raising-Capital-and-Dividends.md) |
+| 6 | Working Capital Management I: Cash and Marketable Securities | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/1-Download-PDF/1-Topics/06-Working-Capital-Cash-and-Securities-EN.pdf) | [Read](2-Read-Online/06-Working-Capital-Cash-and-Securities.md) |
+| 7 | Working Capital Management II: Receivables, Inventory, and Short-Term Financing | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/1-Download-PDF/1-Topics/07-Working-Capital-Receivables-Inventory-Financing-EN.pdf) | [Read](2-Read-Online/07-Working-Capital-Receivables-Inventory-Financing.md) |
+| 8 | Corporate Restructuring | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/1-Download-PDF/1-Topics/08-Corporate-Restructuring-EN.pdf) | [Read](2-Read-Online/08-Corporate-Restructuring.md) |
+| 9 | International Finance | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/1-Download-PDF/1-Topics/09-International-Finance-EN.pdf) | [Read](2-Read-Online/09-International-Finance.md) |
+| — | Practice questions | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/1-Download-PDF/2-Practice/1-Questions-EN.pdf) | [Read](2-Read-Online/Practice/1-Questions.md) |
+| — | Answers and explanations | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/1-Download-PDF/2-Practice/2-Answers-EN.pdf) | [Read](2-Read-Online/Practice/2-Answers.md) |
+| — | Case studies | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/1-Download-PDF/2-Practice/3-Case-Studies-EN.pdf) | [Read](2-Read-Online/Practice/3-Case-Studies.md) |
 <!--/PDF-->
-
-
-
-
-
-
-
-
-
 
 **Exam weight: 20% of Part 2** · Coverage levels A, B, and C
 
@@ -43,18 +41,18 @@ This section tests corporate finance: risk and return, CAPM, the valuation of bo
 
 | # | File | Topics | LOS |
 |---|---|---|---|
-| 1 | [01-Risk-and-Return.md](01-Risk-and-Return.md) | Rates of return, expected return, standard deviation, systematic and unsystematic risk, types of risk, portfolio risk and diversification, beta, CAPM and the SML | B.1.a–h |
-| 2 | [02-Long-Term-Financing-and-Valuation.md](02-Long-Term-Financing-and-Valuation.md) | Term structure, common and preferred stock, bond features, issuance and refunding, bond and stock valuation, dividend growth models, relative valuation, duration, taxes, leases, convertibles, warrants, inflation | B.2.a–g, o, p, w, x |
-| 3 | [03-Derivatives.md](03-Derivatives.md) | Uses of derivatives, forwards and futures, long and short positions, calls and puts, option values, interest rate and currency swaps | B.2.h–n |
-| 4 | [04-Cost-of-Capital.md](04-Cost-of-Capital.md) | Component costs, WACC, flotation costs, marginal cost of capital and break points, cost of capital in investment decisions, taxes and optimal capital structure | B.2.q–v |
-| 5 | [05-Raising-Capital-and-Dividends.md](05-Raising-Capital-and-Dividends.md) | Markets and exchanges, market efficiency, rating agencies, investment banks, IPOs, secondary offerings, lease vs. buy, dividends and splits, dividend policy and dates, repurchases, insider trading, debt vs. equity | B.3.a–m |
-| 6 | [06-Working-Capital-Cash-and-Securities.md](06-Working-Capital-Cash-and-Securities.md) | Working capital, cash forecasts, motives for holding cash, float, lockboxes, concentration banking, compensating balances, disbursement control, marketable securities | B.4.a–p |
-| 7 | [07-Working-Capital-Receivables-Inventory-Financing.md](07-Working-Capital-Receivables-Inventory-Financing.md) | Credit policy, five Cs, inventory costs, reorder point, JIT, EOQ concept, financing policies, short-term credit, cost of forgoing discounts, effective rates, factoring, working capital strategy | B.4.q–gg |
-| 8 | [08-Corporate-Restructuring.md](08-Corporate-Restructuring.md) | Mergers and acquisitions, LBOs, divestitures, spin-offs, carve-outs, tracking stock, takeover defenses, synergies, exchange ratios, DCF and other valuation methods | B.5.a–g |
-| 9 | [09-International-Finance.md](09-International-Finance.md) | Exchange rates, PPP, IRP, appreciation and depreciation, currency derivatives, transaction gains and losses, hedging, international diversification, trade finance | B.6.a–h |
-| — | [Questions.md](Questions.md) | 60 multiple-choice questions | All |
-| — | [Answers.md](Answers.md) | Answers with explanations | All |
-| — | [Case-Studies.md](Case-Studies.md) | 3 case-based questions with full solutions | All |
+| 1 | [01-Risk-and-Return.md](2-Read-Online/01-Risk-and-Return.md) | Rates of return, expected return, standard deviation, systematic and unsystematic risk, types of risk, portfolio risk and diversification, beta, CAPM and the SML | B.1.a–h |
+| 2 | [02-Long-Term-Financing-and-Valuation.md](2-Read-Online/02-Long-Term-Financing-and-Valuation.md) | Term structure, common and preferred stock, bond features, issuance and refunding, bond and stock valuation, dividend growth models, relative valuation, duration, taxes, leases, convertibles, warrants, inflation | B.2.a–g, o, p, w, x |
+| 3 | [03-Derivatives.md](2-Read-Online/03-Derivatives.md) | Uses of derivatives, forwards and futures, long and short positions, calls and puts, option values, interest rate and currency swaps | B.2.h–n |
+| 4 | [04-Cost-of-Capital.md](2-Read-Online/04-Cost-of-Capital.md) | Component costs, WACC, flotation costs, marginal cost of capital and break points, cost of capital in investment decisions, taxes and optimal capital structure | B.2.q–v |
+| 5 | [05-Raising-Capital-and-Dividends.md](2-Read-Online/05-Raising-Capital-and-Dividends.md) | Markets and exchanges, market efficiency, rating agencies, investment banks, IPOs, secondary offerings, lease vs. buy, dividends and splits, dividend policy and dates, repurchases, insider trading, debt vs. equity | B.3.a–m |
+| 6 | [06-Working-Capital-Cash-and-Securities.md](2-Read-Online/06-Working-Capital-Cash-and-Securities.md) | Working capital, cash forecasts, motives for holding cash, float, lockboxes, concentration banking, compensating balances, disbursement control, marketable securities | B.4.a–p |
+| 7 | [07-Working-Capital-Receivables-Inventory-Financing.md](2-Read-Online/07-Working-Capital-Receivables-Inventory-Financing.md) | Credit policy, five Cs, inventory costs, reorder point, JIT, EOQ concept, financing policies, short-term credit, cost of forgoing discounts, effective rates, factoring, working capital strategy | B.4.q–gg |
+| 8 | [08-Corporate-Restructuring.md](2-Read-Online/08-Corporate-Restructuring.md) | Mergers and acquisitions, LBOs, divestitures, spin-offs, carve-outs, tracking stock, takeover defenses, synergies, exchange ratios, DCF and other valuation methods | B.5.a–g |
+| 9 | [09-International-Finance.md](2-Read-Online/09-International-Finance.md) | Exchange rates, PPP, IRP, appreciation and depreciation, currency derivatives, transaction gains and losses, hedging, international diversification, trade finance | B.6.a–h |
+| — | [1-Questions.md](2-Read-Online/Practice/1-Questions.md) | 60 multiple-choice questions | All |
+| — | [2-Answers.md](2-Read-Online/Practice/2-Answers.md) | Answers with explanations | All |
+| — | [3-Case-Studies.md](2-Read-Online/Practice/3-Case-Studies.md) | 3 case-based questions with full solutions | All |
 
 ## LOS coverage map
 

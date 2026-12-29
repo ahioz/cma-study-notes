@@ -1,42 +1,29 @@
 # Part 1 · Section C: Performance Management
 
 <!--PDF-->
-## 📥 Download as PDF
+[Part 1](..) · [Main page](../../../README.md) · [النسخة العربية](../../../Arabic/Part-1/C-Performance-Management)
 
-| File | PDF |
-|---|---|
-| Complete section (all files in one PDF) | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/C-Performance-Management/PDF/00-Complete-Section-EN.pdf) |
-| 1. Cost and Variance Measures | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/C-Performance-Management/PDF/01-Cost-and-Variance-Measures-EN.pdf) |
-| 2. Responsibility Centers, Reporting Segments, and Transfer Pricing | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/C-Performance-Management/PDF/02-Responsibility-Centers-and-Transfer-Pricing-EN.pdf) |
-| 3. Performance Measures | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/C-Performance-Management/PDF/03-Performance-Measures-EN.pdf) |
-| Practice questions | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/C-Performance-Management/PDF/Questions-EN.pdf) |
-| Answers and explanations | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/C-Performance-Management/PDF/Answers-EN.pdf) |
-| Case studies | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/C-Performance-Management/PDF/Case-Studies-EN.pdf) |
+## Choose how to study this section
 
-Arabic version: [⬇ complete section in Arabic](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/C-Performance-Management/PDF/00-Complete-Section-AR.pdf)
+| | Option | Link |
+|---|---|---|
+| 📘 | **Download the whole section** in one PDF | [⬇ Full-Section-C-EN.pdf](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/C-Performance-Management/1-Download-PDF/Full-Section-C-EN.pdf) |
+| 📄 | **Download one topic at a time** | table below |
+| 📖 | **Read online** without downloading | [Open the topics](2-Read-Online) |
 
-The Markdown files below are for reading online. To keep or print the material, use the PDFs.
+Want all of Part 1 in one file? [⬇ Download the whole Part 1](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/CMA-Part-1-Complete-EN.pdf) (430 pages)
+
+### One file per topic
+
+| # | Topic | Download | Read |
+|---|---|---|---|
+| 1 | Cost and Variance Measures | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/C-Performance-Management/1-Download-PDF/1-Topics/01-Cost-and-Variance-Measures-EN.pdf) | [Read](2-Read-Online/01-Cost-and-Variance-Measures.md) |
+| 2 | Responsibility Centers, Reporting Segments, and Transfer Pricing | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/C-Performance-Management/1-Download-PDF/1-Topics/02-Responsibility-Centers-and-Transfer-Pricing-EN.pdf) | [Read](2-Read-Online/02-Responsibility-Centers-and-Transfer-Pricing.md) |
+| 3 | Performance Measures | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/C-Performance-Management/1-Download-PDF/1-Topics/03-Performance-Measures-EN.pdf) | [Read](2-Read-Online/03-Performance-Measures.md) |
+| — | Practice questions | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/C-Performance-Management/1-Download-PDF/2-Practice/1-Questions-EN.pdf) | [Read](2-Read-Online/Practice/1-Questions.md) |
+| — | Answers and explanations | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/C-Performance-Management/1-Download-PDF/2-Practice/2-Answers-EN.pdf) | [Read](2-Read-Online/Practice/2-Answers.md) |
+| — | Case studies | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/C-Performance-Management/1-Download-PDF/2-Practice/3-Case-Studies-EN.pdf) | [Read](2-Read-Online/Practice/3-Case-Studies.md) |
 <!--/PDF-->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 **Exam weight: 20% of Part 1** · Coverage levels A, B, and C
 
@@ -48,12 +35,12 @@ This section tests how organizations measure and evaluate performance: variance 
 
 | # | File | Topics | LOS |
 |---|---|---|---|
-| 1 | [01-Cost-and-Variance-Measures.md](01-Cost-and-Variance-Measures.md) | Static vs. flexible budgets, sales-volume and sales-price variances, standard costing, materials and labor variances, overhead variances, sales-mix, mix and yield variances, service firms, analyzing variances | C.1.a–s |
-| 2 | [02-Responsibility-Centers-and-Transfer-Pricing.md](02-Responsibility-Centers-and-Transfer-Pricing.md) | Cost, revenue, profit, and investment centers; contribution margin reports; segments; common-cost allocation; transfer pricing methods; multinational issues | C.2.a–l |
-| 3 | [03-Performance-Measures.md](03-Performance-Measures.md) | Linking measures to strategy; product, unit, and customer profitability; ROI and residual income; accounting and asset measurement effects; CSFs and KPIs; balanced scorecard; strategy maps | C.3.a–r |
-| — | [Questions.md](Questions.md) | 60 multiple-choice questions | All |
-| — | [Answers.md](Answers.md) | Answers with explanations | All |
-| — | [Case-Studies.md](Case-Studies.md) | 3 case-based questions with full solutions | All |
+| 1 | [01-Cost-and-Variance-Measures.md](2-Read-Online/01-Cost-and-Variance-Measures.md) | Static vs. flexible budgets, sales-volume and sales-price variances, standard costing, materials and labor variances, overhead variances, sales-mix, mix and yield variances, service firms, analyzing variances | C.1.a–s |
+| 2 | [02-Responsibility-Centers-and-Transfer-Pricing.md](2-Read-Online/02-Responsibility-Centers-and-Transfer-Pricing.md) | Cost, revenue, profit, and investment centers; contribution margin reports; segments; common-cost allocation; transfer pricing methods; multinational issues | C.2.a–l |
+| 3 | [03-Performance-Measures.md](2-Read-Online/03-Performance-Measures.md) | Linking measures to strategy; product, unit, and customer profitability; ROI and residual income; accounting and asset measurement effects; CSFs and KPIs; balanced scorecard; strategy maps | C.3.a–r |
+| — | [1-Questions.md](2-Read-Online/Practice/1-Questions.md) | 60 multiple-choice questions | All |
+| — | [2-Answers.md](2-Read-Online/Practice/2-Answers.md) | Answers with explanations | All |
+| — | [3-Case-Studies.md](2-Read-Online/Practice/3-Case-Studies.md) | 3 case-based questions with full solutions | All |
 
 ## LOS coverage map
 

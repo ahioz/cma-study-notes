@@ -1,41 +1,31 @@
 # Part 1 · Section D: Cost Management
 
 <!--PDF-->
-## 📥 Download as PDF
+[Part 1](..) · [Main page](../../../README.md) · [النسخة العربية](../../../Arabic/Part-1/D-Cost-Management)
 
-| File | PDF |
-|---|---|
-| Complete section (all files in one PDF) | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/D-Cost-Management/PDF/00-Complete-Section-EN.pdf) |
-| 1. Measurement Concepts | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/D-Cost-Management/PDF/01-Measurement-Concepts-EN.pdf) |
-| 2. Costing Systems | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/D-Cost-Management/PDF/02-Costing-Systems-EN.pdf) |
-| 3. Overhead Costs | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/D-Cost-Management/PDF/03-Overhead-Costs-EN.pdf) |
-| 4. Supply Chain Management | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/D-Cost-Management/PDF/04-Supply-Chain-Management-EN.pdf) |
-| 5. Business Process Improvement | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/D-Cost-Management/PDF/05-Business-Process-Improvement-EN.pdf) |
-| Practice questions | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/D-Cost-Management/PDF/Questions-EN.pdf) |
-| Answers and explanations | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/D-Cost-Management/PDF/Answers-EN.pdf) |
-| Case studies | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/D-Cost-Management/PDF/Case-Studies-EN.pdf) |
+## Choose how to study this section
 
-Arabic version: [⬇ complete section in Arabic](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/D-Cost-Management/PDF/00-Complete-Section-AR.pdf)
+| | Option | Link |
+|---|---|---|
+| 📘 | **Download the whole section** in one PDF | [⬇ Full-Section-D-EN.pdf](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/D-Cost-Management/1-Download-PDF/Full-Section-D-EN.pdf) |
+| 📄 | **Download one topic at a time** | table below |
+| 📖 | **Read online** without downloading | [Open the topics](2-Read-Online) |
 
-The Markdown files below are for reading online. To keep or print the material, use the PDFs.
+Want all of Part 1 in one file? [⬇ Download the whole Part 1](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/CMA-Part-1-Complete-EN.pdf) (430 pages)
+
+### One file per topic
+
+| # | Topic | Download | Read |
+|---|---|---|---|
+| 1 | Measurement Concepts | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/D-Cost-Management/1-Download-PDF/1-Topics/01-Measurement-Concepts-EN.pdf) | [Read](2-Read-Online/01-Measurement-Concepts.md) |
+| 2 | Costing Systems | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/D-Cost-Management/1-Download-PDF/1-Topics/02-Costing-Systems-EN.pdf) | [Read](2-Read-Online/02-Costing-Systems.md) |
+| 3 | Overhead Costs | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/D-Cost-Management/1-Download-PDF/1-Topics/03-Overhead-Costs-EN.pdf) | [Read](2-Read-Online/03-Overhead-Costs.md) |
+| 4 | Supply Chain Management | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/D-Cost-Management/1-Download-PDF/1-Topics/04-Supply-Chain-Management-EN.pdf) | [Read](2-Read-Online/04-Supply-Chain-Management.md) |
+| 5 | Business Process Improvement | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/D-Cost-Management/1-Download-PDF/1-Topics/05-Business-Process-Improvement-EN.pdf) | [Read](2-Read-Online/05-Business-Process-Improvement.md) |
+| — | Practice questions | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/D-Cost-Management/1-Download-PDF/2-Practice/1-Questions-EN.pdf) | [Read](2-Read-Online/Practice/1-Questions.md) |
+| — | Answers and explanations | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/D-Cost-Management/1-Download-PDF/2-Practice/2-Answers-EN.pdf) | [Read](2-Read-Online/Practice/2-Answers.md) |
+| — | Case studies | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/D-Cost-Management/1-Download-PDF/2-Practice/3-Case-Studies-EN.pdf) | [Read](2-Read-Online/Practice/3-Case-Studies.md) |
 <!--/PDF-->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 **Exam weight: 15% of Part 1** · Coverage levels A, B, and C
 
@@ -47,14 +37,14 @@ This section tests how costs are measured, accumulated, and managed: cost behavi
 
 | # | File | Topics | LOS |
 |---|---|---|---|
-| 1 | [01-Measurement-Concepts.md](01-Measurement-Concepts.md) | Cost behavior and relevant range, cost objects, pools and drivers, cost flows, actual, normal, and standard costing, absorption vs. variable costing, joint products and by-products | D.1.a–l |
-| 2 | [02-Costing-Systems.md](02-Costing-Systems.md) | Job order costing, spoilage, process costing and equivalent units, ABC concepts and calculation, ABC in services, life-cycle costing | D.2.a–j |
-| 3 | [03-Overhead-Costs.md](03-Overhead-Costs.md) | Fixed and variable overhead, plantwide, departmental, and activity rates, overhead rates, service department allocation (direct, step-down, reciprocal, dual), over- and underapplied overhead, high-low and regression | D.3.a–q |
-| 4 | [04-Supply-Chain-Management.md](04-Supply-Chain-Management.md) | Supply chain management, lean, MRP, JIT, ERP, outsourcing, capacity levels, theory of constraints | D.4.a–j |
-| 5 | [05-Business-Process-Improvement.md](05-Business-Process-Improvement.md) | Value chain, value-added activities, process analysis and BPR, best practice and benchmarking, kaizen and quality management, cost of quality, financial impact | D.5.a–l |
-| — | [Questions.md](Questions.md) | 50 multiple-choice questions | All |
-| — | [Answers.md](Answers.md) | Answers with explanations | All |
-| — | [Case-Studies.md](Case-Studies.md) | 3 case-based questions with full solutions | All |
+| 1 | [01-Measurement-Concepts.md](2-Read-Online/01-Measurement-Concepts.md) | Cost behavior and relevant range, cost objects, pools and drivers, cost flows, actual, normal, and standard costing, absorption vs. variable costing, joint products and by-products | D.1.a–l |
+| 2 | [02-Costing-Systems.md](2-Read-Online/02-Costing-Systems.md) | Job order costing, spoilage, process costing and equivalent units, ABC concepts and calculation, ABC in services, life-cycle costing | D.2.a–j |
+| 3 | [03-Overhead-Costs.md](2-Read-Online/03-Overhead-Costs.md) | Fixed and variable overhead, plantwide, departmental, and activity rates, overhead rates, service department allocation (direct, step-down, reciprocal, dual), over- and underapplied overhead, high-low and regression | D.3.a–q |
+| 4 | [04-Supply-Chain-Management.md](2-Read-Online/04-Supply-Chain-Management.md) | Supply chain management, lean, MRP, JIT, ERP, outsourcing, capacity levels, theory of constraints | D.4.a–j |
+| 5 | [05-Business-Process-Improvement.md](2-Read-Online/05-Business-Process-Improvement.md) | Value chain, value-added activities, process analysis and BPR, best practice and benchmarking, kaizen and quality management, cost of quality, financial impact | D.5.a–l |
+| — | [1-Questions.md](2-Read-Online/Practice/1-Questions.md) | 50 multiple-choice questions | All |
+| — | [2-Answers.md](2-Read-Online/Practice/2-Answers.md) | Answers with explanations | All |
+| — | [3-Case-Studies.md](2-Read-Online/Practice/3-Case-Studies.md) | 3 case-based questions with full solutions | All |
 
 ## LOS coverage map
 

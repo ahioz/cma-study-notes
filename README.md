@@ -2,6 +2,17 @@
 
 Free, complete study material for the **CMA (Certified Management Accountant)** exam, covering every section of **Part 1** and **Part 2**. Each section has full explanations, worked examples, multiple-choice practice questions with explained answers, and case studies in the new **Case-Based Question (CBQ)** format.
 
+<!--QUICK-->
+## ⬇ Download a whole part in one PDF · تحميل الجزء كاملًا في ملف واحد
+
+| Part | English | العربية |
+|---|---|---|
+| **Part 1**: Financial Planning, Performance, and Analytics | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/CMA-Part-1-Complete-EN.pdf) (430 pages) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/CMA-Part-1-Complete-AR.pdf) (465 صفحة) |
+| **Part 2**: Strategic Financial Management | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/CMA-Part-2-Complete-EN.pdf) (340 pages) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/CMA-Part-2-Complete-AR.pdf) (380 صفحة) |
+
+Prefer one section or one topic, or reading online? Use the section tables below, or open the [English](English) or [العربية](Arabic) folder.
+<!--/QUICK-->
+
 [English](#english) · [العربية](#arabic)
 
 ---
@@ -27,41 +38,47 @@ Free, complete study material for the **CMA (Certified Management Accountant)** 
 
 | Section | Weight | Download (English) | Download (Arabic) | Read online |
 |---|---|---|---|---|
-| A. External Financial Reporting Decisions | 15% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/A-External-Financial-Reporting/PDF/00-Complete-Section-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/PDF/00-Complete-Section-AR.pdf) | [English](English/Part-1/A-External-Financial-Reporting) · [عربي](Arabic/Part-1/A-External-Financial-Reporting) |
-| B. Planning, Budgeting, and Forecasting | 20% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/B-Planning-Budgeting-Forecasting/PDF/00-Complete-Section-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/B-Planning-Budgeting-Forecasting/PDF/00-Complete-Section-AR.pdf) | [English](English/Part-1/B-Planning-Budgeting-Forecasting) · [عربي](Arabic/Part-1/B-Planning-Budgeting-Forecasting) |
-| C. Performance Management | 20% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/C-Performance-Management/PDF/00-Complete-Section-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/C-Performance-Management/PDF/00-Complete-Section-AR.pdf) | [English](English/Part-1/C-Performance-Management) · [عربي](Arabic/Part-1/C-Performance-Management) |
-| D. Cost Management | 15% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/D-Cost-Management/PDF/00-Complete-Section-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/D-Cost-Management/PDF/00-Complete-Section-AR.pdf) | [English](English/Part-1/D-Cost-Management) · [عربي](Arabic/Part-1/D-Cost-Management) |
-| E. Internal Controls | 15% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/E-Internal-Controls/PDF/00-Complete-Section-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/E-Internal-Controls/PDF/00-Complete-Section-AR.pdf) | [English](English/Part-1/E-Internal-Controls) · [عربي](Arabic/Part-1/E-Internal-Controls) |
-| F. Technology and Analytics | 15% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/F-Technology-and-Analytics/PDF/00-Complete-Section-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/F-Technology-and-Analytics/PDF/00-Complete-Section-AR.pdf) | [English](English/Part-1/F-Technology-and-Analytics) · [عربي](Arabic/Part-1/F-Technology-and-Analytics) |
+| A. External Financial Reporting Decisions | 15% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/A-External-Financial-Reporting/1-Download-PDF/Full-Section-A-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/1-Download-PDF/Full-Section-A-AR.pdf) | [English](English/Part-1/A-External-Financial-Reporting) · [عربي](Arabic/Part-1/A-External-Financial-Reporting) |
+| B. Planning, Budgeting, and Forecasting | 20% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/B-Planning-Budgeting-Forecasting/1-Download-PDF/Full-Section-B-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/B-Planning-Budgeting-Forecasting/1-Download-PDF/Full-Section-B-AR.pdf) | [English](English/Part-1/B-Planning-Budgeting-Forecasting) · [عربي](Arabic/Part-1/B-Planning-Budgeting-Forecasting) |
+| C. Performance Management | 20% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/C-Performance-Management/1-Download-PDF/Full-Section-C-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/C-Performance-Management/1-Download-PDF/Full-Section-C-AR.pdf) | [English](English/Part-1/C-Performance-Management) · [عربي](Arabic/Part-1/C-Performance-Management) |
+| D. Cost Management | 15% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/D-Cost-Management/1-Download-PDF/Full-Section-D-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/D-Cost-Management/1-Download-PDF/Full-Section-D-AR.pdf) | [English](English/Part-1/D-Cost-Management) · [عربي](Arabic/Part-1/D-Cost-Management) |
+| E. Internal Controls | 15% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/E-Internal-Controls/1-Download-PDF/Full-Section-E-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/E-Internal-Controls/1-Download-PDF/Full-Section-E-AR.pdf) | [English](English/Part-1/E-Internal-Controls) · [عربي](Arabic/Part-1/E-Internal-Controls) |
+| F. Technology and Analytics | 15% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/F-Technology-and-Analytics/1-Download-PDF/Full-Section-F-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/F-Technology-and-Analytics/1-Download-PDF/Full-Section-F-AR.pdf) | [English](English/Part-1/F-Technology-and-Analytics) · [عربي](Arabic/Part-1/F-Technology-and-Analytics) |
 
 ### Part 2: Strategic Financial Management
 
 | Section | Weight | Download (English) | Download (Arabic) | Read online |
 |---|---|---|---|---|
-| A. Financial Statement Analysis | 20% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/A-Financial-Statement-Analysis/PDF/00-Complete-Section-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/A-Financial-Statement-Analysis/PDF/00-Complete-Section-AR.pdf) | [English](English/Part-2/A-Financial-Statement-Analysis) · [عربي](Arabic/Part-2/A-Financial-Statement-Analysis) |
-| B. Corporate Finance | 20% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/PDF/00-Complete-Section-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/PDF/00-Complete-Section-AR.pdf) | [English](English/Part-2/B-Corporate-Finance) · [عربي](Arabic/Part-2/B-Corporate-Finance) |
-| C. Business Decision Analysis | 25% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/C-Business-Decision-Analysis/PDF/00-Complete-Section-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/C-Business-Decision-Analysis/PDF/00-Complete-Section-AR.pdf) | [English](English/Part-2/C-Business-Decision-Analysis) · [عربي](Arabic/Part-2/C-Business-Decision-Analysis) |
-| D. Enterprise Risk Management | 10% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/D-Enterprise-Risk-Management/PDF/00-Complete-Section-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/D-Enterprise-Risk-Management/PDF/00-Complete-Section-AR.pdf) | [English](English/Part-2/D-Enterprise-Risk-Management) · [عربي](Arabic/Part-2/D-Enterprise-Risk-Management) |
-| E. Capital Investment Decisions | 10% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/E-Capital-Investment-Decisions/PDF/00-Complete-Section-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/E-Capital-Investment-Decisions/PDF/00-Complete-Section-AR.pdf) | [English](English/Part-2/E-Capital-Investment-Decisions) · [عربي](Arabic/Part-2/E-Capital-Investment-Decisions) |
-| F. Professional Ethics | 15% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/F-Professional-Ethics/PDF/00-Complete-Section-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/F-Professional-Ethics/PDF/00-Complete-Section-AR.pdf) | [English](English/Part-2/F-Professional-Ethics) · [عربي](Arabic/Part-2/F-Professional-Ethics) |
+| A. Financial Statement Analysis | 20% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/A-Financial-Statement-Analysis/1-Download-PDF/Full-Section-A-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/A-Financial-Statement-Analysis/1-Download-PDF/Full-Section-A-AR.pdf) | [English](English/Part-2/A-Financial-Statement-Analysis) · [عربي](Arabic/Part-2/A-Financial-Statement-Analysis) |
+| B. Corporate Finance | 20% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/1-Download-PDF/Full-Section-B-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/1-Download-PDF/Full-Section-B-AR.pdf) | [English](English/Part-2/B-Corporate-Finance) · [عربي](Arabic/Part-2/B-Corporate-Finance) |
+| C. Business Decision Analysis | 25% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/C-Business-Decision-Analysis/1-Download-PDF/Full-Section-C-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/C-Business-Decision-Analysis/1-Download-PDF/Full-Section-C-AR.pdf) | [English](English/Part-2/C-Business-Decision-Analysis) · [عربي](Arabic/Part-2/C-Business-Decision-Analysis) |
+| D. Enterprise Risk Management | 10% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/D-Enterprise-Risk-Management/1-Download-PDF/Full-Section-D-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/D-Enterprise-Risk-Management/1-Download-PDF/Full-Section-D-AR.pdf) | [English](English/Part-2/D-Enterprise-Risk-Management) · [عربي](Arabic/Part-2/D-Enterprise-Risk-Management) |
+| E. Capital Investment Decisions | 10% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/E-Capital-Investment-Decisions/1-Download-PDF/Full-Section-E-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/E-Capital-Investment-Decisions/1-Download-PDF/Full-Section-E-AR.pdf) | [English](English/Part-2/E-Capital-Investment-Decisions) · [عربي](Arabic/Part-2/E-Capital-Investment-Decisions) |
+| F. Professional Ethics | 15% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/F-Professional-Ethics/1-Download-PDF/Full-Section-F-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/F-Professional-Ethics/1-Download-PDF/Full-Section-F-AR.pdf) | [English](English/Part-2/F-Professional-Ethics) · [عربي](Arabic/Part-2/F-Professional-Ethics) |
 
-### Download as PDF
-Every section is also available as a formatted PDF (English and Arabic) that you can read offline or print. Use the **Download** columns in the tables above. A PDF is added as soon as its section is complete.
+### Three ways to use the material
+- **Download a whole part** in one PDF: use the table at the top of this page.
+- **Download one section or one topic:** use the section tables above. Each section page also lists a PDF for every topic.
+- **Read online without downloading:** click a section, then open **2-Read-Online**.
 
-### What is inside each section
+### How each section is organized
 
-| File | Content |
-|---|---|
-| `README.md` | Section overview, file index, and the LOS coverage map |
-| `01-...md`, `02-...md` | Full explanation of each topic, following the official syllabus order |
-| `Questions.md` | Multiple-choice practice questions (answers are in a separate file) |
-| `Answers.md` | The correct answer, why it is correct, and why each other choice is wrong |
-| `Case-Studies.md` | Case-based questions in the new exam format, with full solutions |
+```
+A-External-Financial-Reporting/
+├── 1-Download-PDF/
+│   ├── 1-Topics/          one PDF per topic
+│   ├── 2-Practice/        questions, answers, case studies
+│   └── Full-Section-A-EN.pdf   the whole section in one file
+├── 2-Read-Online/
+│   ├── 01-...md, 02-...md      one page per topic
+│   └── Practice/          1-Questions, 2-Answers, 3-Case-Studies
+└── README.md              section overview, download links, LOS coverage map
+```
 
 ### How to study with it
-1. Read the topic files in order and work through each example yourself before reading the solution.
-2. Answer `Questions.md` without looking, then check `Answers.md`. Read the explanation even when you were right.
-3. Finish with `Case-Studies.md` under time pressure (about 25 to 30 minutes per case).
+1. Read the topics in order and work through each example yourself before reading the solution.
+2. Answer the practice questions without looking, then check the answers. Read the explanation even when you were right.
+3. Finish with the case studies under time pressure (about 25 to 30 minutes per case).
 4. Use the LOS coverage map in each section's README as your final checklist.
 
 ### Disclaimer
@@ -83,26 +100,29 @@ Prepared by **Ahmed Hamdy**, Finance Manager · [LinkedIn](https://www.linkedin.
 - **جاهزة لشكل امتحان 2026:** منذ 2026 حلّت أسئلة الحالات العملية (Case-Based Questions) محل أسئلة المقال، بينما لم يتغير المنهج نفسه. ويحتوي كل قسم على حالات عملية بالشكل الجديد مع حلول كاملة.
 - **بلغتين:** نسخة إنجليزية كاملة، ونسخة عربية كاملة لمن يفهم بالعربية أفضل. وتبقى المصطلحات الإنجليزية بجوار العربية، لأن الامتحان باللغة الإنجليزية.
 
-### التحميل كملف PDF
-كل قسم متاح أيضًا كملف PDF منسق (بالإنجليزية والعربية) للقراءة دون إنترنت أو للطباعة. استخدم أعمدة **Download** في الجداول بالجزء الإنجليزي أعلاه. ويُضاف ملف PDF لكل قسم بمجرد اكتماله.
+### ثلاث طرق لاستخدام المادة
+- **تحميل الجزء كاملًا** في ملف PDF واحد: من الجدول في أعلى هذه الصفحة.
+- **تحميل قسم واحد أو موضوع واحد:** من جداول الأقسام في الجزء الإنجليزي أعلاه (عمود «PDF عربي»). وتعرض صفحة كل قسم ملف PDF لكل موضوع.
+- **القراءة أونلاين دون تحميل:** افتح القسم، ثم افتح فولدر **2-Read-Online**.
 
-### محتوى كل قسم
+### ترتيب كل قسم
 
-| الملف | المحتوى |
-|---|---|
-| `README.md` | نظرة عامة على القسم، وفهرس الملفات، وجدول تغطية أهداف التعلم |
-| `01-...md`، `02-...md` | شرح كامل لكل موضوع بترتيب المنهج الرسمي |
-| `Questions.md` | أسئلة اختيار من متعدد (الإجابات في ملف منفصل) |
-| `Answers.md` | الإجابة الصحيحة، وسبب صحتها، وسبب خطأ كل اختيار آخر |
-| `Case-Studies.md` | حالات عملية بشكل الامتحان الجديد مع حلول كاملة |
-
-### الأجزاء والأقسام
-تحتوي الجداول في الجزء الإنجليزي أعلاه على رابط لكل قسم بالعربية والإنجليزية.
+```
+A-External-Financial-Reporting/
+├── 1-Download-PDF/
+│   ├── 1-Topics/          ملف PDF لكل موضوع
+│   ├── 2-Practice/        الأسئلة والإجابات والحالات العملية
+│   └── Full-Section-A-AR.pdf   القسم كاملًا في ملف واحد
+├── 2-Read-Online/
+│   ├── 01-...md، 02-...md      صفحة لكل موضوع
+│   └── Practice/          1-Questions و2-Answers و3-Case-Studies
+└── README.md              نظرة عامة، وروابط التحميل، وجدول تغطية أهداف التعلم
+```
 
 ### طريقة المذاكرة
-1. اقرأ ملفات الموضوعات بالترتيب، وحاول حل كل مثال بنفسك قبل قراءة الحل.
-2. أجب عن `Questions.md` دون النظر إلى الإجابات، ثم راجع `Answers.md`، واقرأ الشرح حتى لو كانت إجابتك صحيحة.
-3. اختم بملف `Case-Studies.md` مع ضبط الوقت (من 25 إلى 30 دقيقة تقريبًا لكل حالة).
+1. اقرأ الموضوعات بالترتيب، وحاول حل كل مثال بنفسك قبل قراءة الحل.
+2. أجب عن الأسئلة التدريبية دون النظر إلى الإجابات، ثم راجع الإجابات، واقرأ الشرح حتى لو كانت إجابتك صحيحة.
+3. اختم بالحالات العملية مع ضبط الوقت (من 25 إلى 30 دقيقة تقريبًا لكل حالة).
 4. استخدم جدول تغطية أهداف التعلم في ملف README لكل قسم كقائمة مراجعة نهائية.
 
 ### تنبيه

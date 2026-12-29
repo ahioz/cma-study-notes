@@ -3,25 +3,30 @@
 # الجزء الثاني · القسم E: قرارات الاستثمار الرأسمالي (Capital Investment Decisions)
 
 <!--PDF-->
-## 📥 التحميل كملفات PDF
+[الجزء الثاني](..) · [الصفحة الرئيسية](../../../README.md) · [English version](../../../English/Part-2/E-Capital-Investment-Decisions)
 
-| الملف | PDF |
-|---|---|
-| القسم كاملًا (كل الملفات في ملف واحد) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/E-Capital-Investment-Decisions/PDF/00-Complete-Section-AR.pdf) |
-| 1. عملية الموازنة الرأسمالية والتدفقات النقدية الملائمة (Capital Budgeting Process and Cash Flows) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/E-Capital-Investment-Decisions/PDF/01-Capital-Budgeting-Process-and-Cash-Flows-AR.pdf) |
-| 2. طرق التدفقات النقدية المخصومة: صافي القيمة الحالية ومعدل العائد الداخلي ومؤشر الربحية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/E-Capital-Investment-Decisions/PDF/02-NPV-IRR-and-Profitability-Index-AR.pdf) |
-| 3. فترة الاسترداد وفترة الاسترداد المخصومة (Payback and Discounted Payback) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/E-Capital-Investment-Decisions/PDF/03-Payback-and-Discounted-Payback-AR.pdf) |
-| 4. تحليل المخاطر والخيارات الحقيقية والعوامل النوعية والمراجعة اللاحقة | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/E-Capital-Investment-Decisions/PDF/04-Risk-Analysis-Real-Options-and-Post-Audit-AR.pdf) |
-| الأسئلة التدريبية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/E-Capital-Investment-Decisions/PDF/Questions-AR.pdf) |
-| الإجابات والشرح | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/E-Capital-Investment-Decisions/PDF/Answers-AR.pdf) |
-| الحالات العملية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/E-Capital-Investment-Decisions/PDF/Case-Studies-AR.pdf) |
+## اختر طريقة المذاكرة
 
-النسخة الإنجليزية: [⬇ القسم كاملًا بالإنجليزية](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/E-Capital-Investment-Decisions/PDF/00-Complete-Section-EN.pdf)
+| | الطريقة | الرابط |
+|---|---|---|
+| 📘 | **حمّل القسم كاملًا** في ملف PDF واحد | [⬇ Full-Section-E-AR.pdf](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/E-Capital-Investment-Decisions/1-Download-PDF/Full-Section-E-AR.pdf) |
+| 📄 | **حمّل موضوعًا واحدًا** | الجدول أدناه |
+| 📖 | **اقرأ أونلاين** دون تحميل | [افتح الموضوعات](2-Read-Online) |
 
-الملفات أدناه للقراءة أونلاين. وللاحتفاظ بالمادة أو طباعتها استخدم ملفات PDF.
+تريد الجزء الثاني كله في ملف واحد؟ [⬇ حمّل الجزء الثاني كاملًا](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/CMA-Part-2-Complete-AR.pdf) (380 صفحة)
+
+### ملف لكل موضوع
+
+| # | الموضوع | تحميل | قراءة |
+|---|---|---|---|
+| 1 | عملية الموازنة الرأسمالية والتدفقات النقدية الملائمة (Capital Budgeting Process and Cash Flows) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/E-Capital-Investment-Decisions/1-Download-PDF/1-Topics/01-Capital-Budgeting-Process-and-Cash-Flows-AR.pdf) | [اقرأ](2-Read-Online/01-Capital-Budgeting-Process-and-Cash-Flows.md) |
+| 2 | طرق التدفقات النقدية المخصومة: صافي القيمة الحالية ومعدل العائد الداخلي ومؤشر الربحية | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/E-Capital-Investment-Decisions/1-Download-PDF/1-Topics/02-NPV-IRR-and-Profitability-Index-AR.pdf) | [اقرأ](2-Read-Online/02-NPV-IRR-and-Profitability-Index.md) |
+| 3 | فترة الاسترداد وفترة الاسترداد المخصومة (Payback and Discounted Payback) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/E-Capital-Investment-Decisions/1-Download-PDF/1-Topics/03-Payback-and-Discounted-Payback-AR.pdf) | [اقرأ](2-Read-Online/03-Payback-and-Discounted-Payback.md) |
+| 4 | تحليل المخاطر والخيارات الحقيقية والعوامل النوعية والمراجعة اللاحقة | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/E-Capital-Investment-Decisions/1-Download-PDF/1-Topics/04-Risk-Analysis-Real-Options-and-Post-Audit-AR.pdf) | [اقرأ](2-Read-Online/04-Risk-Analysis-Real-Options-and-Post-Audit.md) |
+| — | الأسئلة التدريبية | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/E-Capital-Investment-Decisions/1-Download-PDF/2-Practice/1-Questions-AR.pdf) | [اقرأ](2-Read-Online/Practice/1-Questions.md) |
+| — | الإجابات والشرح | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/E-Capital-Investment-Decisions/1-Download-PDF/2-Practice/2-Answers-AR.pdf) | [اقرأ](2-Read-Online/Practice/2-Answers.md) |
+| — | الحالات العملية | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/E-Capital-Investment-Decisions/1-Download-PDF/2-Practice/3-Case-Studies-AR.pdf) | [اقرأ](2-Read-Online/Practice/3-Case-Studies.md) |
 <!--/PDF-->
-
-
 
 **الوزن في الامتحان: 10% من الجزء الثاني** · مستويات التغطية A وB وC
 
@@ -33,13 +38,13 @@
 
 | # | الملف | الموضوعات | أهداف التعلم |
 |---|---|---|---|
-| 1 | [01-Capital-Budgeting-Process-and-Cash-Flows.md](01-Capital-Budgeting-Process-and-Cash-Flows.md) | العملية وأنواع المشروعات، والتدفقات الإضافية بعد الضريبة، والتدفقات المبدئية والتشغيلية والنهائية، والضرائب والبيع، ورأس المال العامل، والتضخم، ومعدل العائد المطلوب | E.1.a–g |
-| 2 | [02-NPV-IRR-and-Profitability-Index.md](02-NPV-IRR-and-Profitability-Index.md) | صافي القيمة الحالية، ومعدل العائد الداخلي، وقواعد القرار، والمقارنة بينهما، وتعدد المعدلات، وتعارض الحجم والتوقيت، ومعدل التقاطع، وافتراض إعادة الاستثمار والمعدل المعدل، ومؤشر الربحية وترشيد رأس المال، والحساسية | E.2.a–g، k، l |
-| 3 | [03-Payback-and-Discounted-Payback.md](03-Payback-and-Discounted-Payback.md) | فترة الاسترداد، والمخصومة، والاسترداد مع قيمة التخلص، والمزايا والعيوب | E.2.h–j |
-| 4 | [04-Risk-Analysis-Real-Options-and-Post-Audit.md](04-Risk-Analysis-Real-Options-and-Post-Audit.md) | مداخل المخاطر، وتحليل الحساسية والسيناريوهات ومونت كارلو، والمعدلات المعدلة بالمخاطر، والمعادلات المؤكدة، ومرونة الإدارة والخيارات الحقيقية، والعوامل النوعية، والمراجعة اللاحقة | E.1.h–n |
-| — | [Questions.md](Questions.md) | 40 سؤال اختيار من متعدد | الكل |
-| — | [Answers.md](Answers.md) | الإجابات مع الشرح | الكل |
-| — | [Case-Studies.md](Case-Studies.md) | 3 حالات عملية بحلول كاملة | الكل |
+| 1 | [01-Capital-Budgeting-Process-and-Cash-Flows.md](2-Read-Online/01-Capital-Budgeting-Process-and-Cash-Flows.md) | العملية وأنواع المشروعات، والتدفقات الإضافية بعد الضريبة، والتدفقات المبدئية والتشغيلية والنهائية، والضرائب والبيع، ورأس المال العامل، والتضخم، ومعدل العائد المطلوب | E.1.a–g |
+| 2 | [02-NPV-IRR-and-Profitability-Index.md](2-Read-Online/02-NPV-IRR-and-Profitability-Index.md) | صافي القيمة الحالية، ومعدل العائد الداخلي، وقواعد القرار، والمقارنة بينهما، وتعدد المعدلات، وتعارض الحجم والتوقيت، ومعدل التقاطع، وافتراض إعادة الاستثمار والمعدل المعدل، ومؤشر الربحية وترشيد رأس المال، والحساسية | E.2.a–g، k، l |
+| 3 | [03-Payback-and-Discounted-Payback.md](2-Read-Online/03-Payback-and-Discounted-Payback.md) | فترة الاسترداد، والمخصومة، والاسترداد مع قيمة التخلص، والمزايا والعيوب | E.2.h–j |
+| 4 | [04-Risk-Analysis-Real-Options-and-Post-Audit.md](2-Read-Online/04-Risk-Analysis-Real-Options-and-Post-Audit.md) | مداخل المخاطر، وتحليل الحساسية والسيناريوهات ومونت كارلو، والمعدلات المعدلة بالمخاطر، والمعادلات المؤكدة، ومرونة الإدارة والخيارات الحقيقية، والعوامل النوعية، والمراجعة اللاحقة | E.1.h–n |
+| — | [1-Questions.md](2-Read-Online/Practice/1-Questions.md) | 40 سؤال اختيار من متعدد | الكل |
+| — | [2-Answers.md](2-Read-Online/Practice/2-Answers.md) | الإجابات مع الشرح | الكل |
+| — | [3-Case-Studies.md](2-Read-Online/Practice/3-Case-Studies.md) | 3 حالات عملية بحلول كاملة | الكل |
 
 ## جدول تغطية أهداف التعلم
 

@@ -3,36 +3,35 @@
 # الجزء الثاني · القسم B: التمويل المؤسسي (Corporate Finance)
 
 <!--PDF-->
-## 📥 التحميل كملفات PDF
+[الجزء الثاني](..) · [الصفحة الرئيسية](../../../README.md) · [English version](../../../English/Part-2/B-Corporate-Finance)
 
-| الملف | PDF |
-|---|---|
-| القسم كاملًا (كل الملفات في ملف واحد) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/PDF/00-Complete-Section-AR.pdf) |
-| 1. العائد والمخاطر (Risk and Return) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/PDF/01-Risk-and-Return-AR.pdf) |
-| 2. التمويل طويل الأجل وتقييم الأوراق المالية (Long-Term Financing and Valuation) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/PDF/02-Long-Term-Financing-and-Valuation-AR.pdf) |
-| 3. المشتقات المالية (Derivatives) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/PDF/03-Derivatives-AR.pdf) |
-| 4. تكلفة رأس المال وهيكل رأس المال (Cost of Capital and Capital Structure) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/PDF/04-Cost-of-Capital-AR.pdf) |
-| 5. رفع رأس المال والاستئجار وسياسة التوزيعات (Raising Capital, Leasing, and Dividend Policy) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/PDF/05-Raising-Capital-and-Dividends-AR.pdf) |
-| 6. إدارة رأس المال العامل (1): النقدية والأوراق المالية القابلة للتداول (Cash and Marketable Securities) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/PDF/06-Working-Capital-Cash-and-Securities-AR.pdf) |
-| 7. إدارة رأس المال العامل (2): الذمم المدينة والمخزون والتمويل قصير الأجل | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/PDF/07-Working-Capital-Receivables-Inventory-Financing-AR.pdf) |
-| 8. إعادة هيكلة الشركات (Corporate Restructuring) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/PDF/08-Corporate-Restructuring-AR.pdf) |
-| 9. التمويل الدولي (International Finance) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/PDF/09-International-Finance-AR.pdf) |
-| الأسئلة التدريبية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/PDF/Questions-AR.pdf) |
-| الإجابات والشرح | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/PDF/Answers-AR.pdf) |
-| الحالات العملية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/PDF/Case-Studies-AR.pdf) |
+## اختر طريقة المذاكرة
 
-النسخة الإنجليزية: [⬇ القسم كاملًا بالإنجليزية](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/PDF/00-Complete-Section-EN.pdf)
+| | الطريقة | الرابط |
+|---|---|---|
+| 📘 | **حمّل القسم كاملًا** في ملف PDF واحد | [⬇ Full-Section-B-AR.pdf](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/1-Download-PDF/Full-Section-B-AR.pdf) |
+| 📄 | **حمّل موضوعًا واحدًا** | الجدول أدناه |
+| 📖 | **اقرأ أونلاين** دون تحميل | [افتح الموضوعات](2-Read-Online) |
 
-الملفات أدناه للقراءة أونلاين. وللاحتفاظ بالمادة أو طباعتها استخدم ملفات PDF.
+تريد الجزء الثاني كله في ملف واحد؟ [⬇ حمّل الجزء الثاني كاملًا](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/CMA-Part-2-Complete-AR.pdf) (380 صفحة)
+
+### ملف لكل موضوع
+
+| # | الموضوع | تحميل | قراءة |
+|---|---|---|---|
+| 1 | العائد والمخاطر (Risk and Return) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/1-Download-PDF/1-Topics/01-Risk-and-Return-AR.pdf) | [اقرأ](2-Read-Online/01-Risk-and-Return.md) |
+| 2 | التمويل طويل الأجل وتقييم الأوراق المالية (Long-Term Financing and Valuation) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/1-Download-PDF/1-Topics/02-Long-Term-Financing-and-Valuation-AR.pdf) | [اقرأ](2-Read-Online/02-Long-Term-Financing-and-Valuation.md) |
+| 3 | المشتقات المالية (Derivatives) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/1-Download-PDF/1-Topics/03-Derivatives-AR.pdf) | [اقرأ](2-Read-Online/03-Derivatives.md) |
+| 4 | تكلفة رأس المال وهيكل رأس المال (Cost of Capital and Capital Structure) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/1-Download-PDF/1-Topics/04-Cost-of-Capital-AR.pdf) | [اقرأ](2-Read-Online/04-Cost-of-Capital.md) |
+| 5 | رفع رأس المال والاستئجار وسياسة التوزيعات (Raising Capital, Leasing, and Dividend Policy) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/1-Download-PDF/1-Topics/05-Raising-Capital-and-Dividends-AR.pdf) | [اقرأ](2-Read-Online/05-Raising-Capital-and-Dividends.md) |
+| 6 | إدارة رأس المال العامل (1): النقدية والأوراق المالية القابلة للتداول (Cash and Marketable Securities) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/1-Download-PDF/1-Topics/06-Working-Capital-Cash-and-Securities-AR.pdf) | [اقرأ](2-Read-Online/06-Working-Capital-Cash-and-Securities.md) |
+| 7 | إدارة رأس المال العامل (2): الذمم المدينة والمخزون والتمويل قصير الأجل | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/1-Download-PDF/1-Topics/07-Working-Capital-Receivables-Inventory-Financing-AR.pdf) | [اقرأ](2-Read-Online/07-Working-Capital-Receivables-Inventory-Financing.md) |
+| 8 | إعادة هيكلة الشركات (Corporate Restructuring) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/1-Download-PDF/1-Topics/08-Corporate-Restructuring-AR.pdf) | [اقرأ](2-Read-Online/08-Corporate-Restructuring.md) |
+| 9 | التمويل الدولي (International Finance) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/1-Download-PDF/1-Topics/09-International-Finance-AR.pdf) | [اقرأ](2-Read-Online/09-International-Finance.md) |
+| — | الأسئلة التدريبية | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/1-Download-PDF/2-Practice/1-Questions-AR.pdf) | [اقرأ](2-Read-Online/Practice/1-Questions.md) |
+| — | الإجابات والشرح | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/1-Download-PDF/2-Practice/2-Answers-AR.pdf) | [اقرأ](2-Read-Online/Practice/2-Answers.md) |
+| — | الحالات العملية | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/1-Download-PDF/2-Practice/3-Case-Studies-AR.pdf) | [اقرأ](2-Read-Online/Practice/3-Case-Studies.md) |
 <!--/PDF-->
-
-
-
-
-
-
-
-
 
 **الوزن في الامتحان: 20% من الجزء الثاني** · مستويات التغطية A وB وC
 
@@ -44,18 +43,18 @@
 
 | # | الملف | الموضوعات | أهداف التعلم |
 |---|---|---|---|
-| 1 | [01-Risk-and-Return.md](01-Risk-and-Return.md) | معدلات العائد، والعائد المتوقع، والانحراف المعياري، والمخاطر المنتظمة وغير المنتظمة، وأنواع المخاطر، ومخاطر المحفظة والتنويع، وبيتا، ونموذج CAPM وخط سوق الأوراق المالية | B.1.a–h |
-| 2 | [02-Long-Term-Financing-and-Valuation.md](02-Long-Term-Financing-and-Valuation.md) | الهيكل الزمني لأسعار الفائدة، والأسهم العادية والممتازة، وخصائص السندات، والإصدار وإعادة التمويل، وتقييم السندات والأسهم، ونماذج نمو التوزيعات، والتقييم النسبي، والمدة، والضرائب، والإيجار، والأوراق القابلة للتحويل، وشهادات حق الشراء، والتضخم | B.2.a–g، o، p، w، x |
-| 3 | [03-Derivatives.md](03-Derivatives.md) | استخدامات المشتقات، والعقود الآجلة والمستقبلية، والمراكز الطويلة والقصيرة، وخيارات الشراء والبيع، وقيمة الخيارات، ومبادلات أسعار الفائدة والعملات | B.2.h–n |
-| 4 | [04-Cost-of-Capital.md](04-Cost-of-Capital.md) | تكاليف المكونات، والمتوسط المرجح، وتكاليف الإصدار، والتكلفة الحدية ونقاط الانكسار، وتكلفة رأس المال في قرارات الاستثمار، والضرائب وهيكل رأس المال الأمثل | B.2.q–v |
-| 5 | [05-Raising-Capital-and-Dividends.md](05-Raising-Capital-and-Dividends.md) | الأسواق والبورصات، وكفاءة السوق، ووكالات التصنيف، وبنوك الاستثمار، والطرح العام الأولي، والطروحات اللاحقة، والاستئجار مقابل الشراء، والتوزيعات والتجزئة، وسياسة التوزيعات وتواريخها، وإعادة الشراء، والتداول بناءً على معلومات داخلية، والدين مقابل حقوق الملكية | B.3.a–m |
-| 6 | [06-Working-Capital-Cash-and-Securities.md](06-Working-Capital-Cash-and-Securities.md) | رأس المال العامل، والتنبؤات النقدية، ودوافع الاحتفاظ بالنقدية، والعائم، وصناديق البريد المصرفية، والبنوك المركزة، والأرصدة المعوضة، وضبط المدفوعات، والأوراق المالية القابلة للتداول | B.4.a–p |
-| 7 | [07-Working-Capital-Receivables-Inventory-Financing.md](07-Working-Capital-Receivables-Inventory-Financing.md) | سياسة الائتمان، والعناصر الخمسة، وتكاليف المخزون، ونقطة إعادة الطلب، ونظام JIT، ومفهوم الكمية الاقتصادية، وسياسات التمويل، والائتمان قصير الأجل، وتكلفة التنازل عن الخصم، والمعدلات الفعلية، وتحويل الذمم، واستراتيجية رأس المال العامل | B.4.q–gg |
-| 8 | [08-Corporate-Restructuring.md](08-Corporate-Restructuring.md) | الاندماج والاستحواذ، والاستحواذ بالرافعة، والتخارج، والفصل، والطرح الجزئي، وأسهم التتبع، ووسائل الدفاع ضد الاستحواذ، والتآزر، ونسب المبادلة، والتدفقات المخصومة وطرق التقييم الأخرى | B.5.a–g |
-| 9 | [09-International-Finance.md](09-International-Finance.md) | أسعار الصرف، وتعادل القوة الشرائية وتعادل أسعار الفائدة، والارتفاع والانخفاض، ومشتقات العملات، وأرباح المعاملات وخسائرها، والتحوط، والتنويع الدولي، وتمويل التجارة | B.6.a–h |
-| — | [Questions.md](Questions.md) | 60 سؤال اختيار من متعدد | الكل |
-| — | [Answers.md](Answers.md) | الإجابات مع الشرح | الكل |
-| — | [Case-Studies.md](Case-Studies.md) | 3 حالات عملية بحلول كاملة | الكل |
+| 1 | [01-Risk-and-Return.md](2-Read-Online/01-Risk-and-Return.md) | معدلات العائد، والعائد المتوقع، والانحراف المعياري، والمخاطر المنتظمة وغير المنتظمة، وأنواع المخاطر، ومخاطر المحفظة والتنويع، وبيتا، ونموذج CAPM وخط سوق الأوراق المالية | B.1.a–h |
+| 2 | [02-Long-Term-Financing-and-Valuation.md](2-Read-Online/02-Long-Term-Financing-and-Valuation.md) | الهيكل الزمني لأسعار الفائدة، والأسهم العادية والممتازة، وخصائص السندات، والإصدار وإعادة التمويل، وتقييم السندات والأسهم، ونماذج نمو التوزيعات، والتقييم النسبي، والمدة، والضرائب، والإيجار، والأوراق القابلة للتحويل، وشهادات حق الشراء، والتضخم | B.2.a–g، o، p، w، x |
+| 3 | [03-Derivatives.md](2-Read-Online/03-Derivatives.md) | استخدامات المشتقات، والعقود الآجلة والمستقبلية، والمراكز الطويلة والقصيرة، وخيارات الشراء والبيع، وقيمة الخيارات، ومبادلات أسعار الفائدة والعملات | B.2.h–n |
+| 4 | [04-Cost-of-Capital.md](2-Read-Online/04-Cost-of-Capital.md) | تكاليف المكونات، والمتوسط المرجح، وتكاليف الإصدار، والتكلفة الحدية ونقاط الانكسار، وتكلفة رأس المال في قرارات الاستثمار، والضرائب وهيكل رأس المال الأمثل | B.2.q–v |
+| 5 | [05-Raising-Capital-and-Dividends.md](2-Read-Online/05-Raising-Capital-and-Dividends.md) | الأسواق والبورصات، وكفاءة السوق، ووكالات التصنيف، وبنوك الاستثمار، والطرح العام الأولي، والطروحات اللاحقة، والاستئجار مقابل الشراء، والتوزيعات والتجزئة، وسياسة التوزيعات وتواريخها، وإعادة الشراء، والتداول بناءً على معلومات داخلية، والدين مقابل حقوق الملكية | B.3.a–m |
+| 6 | [06-Working-Capital-Cash-and-Securities.md](2-Read-Online/06-Working-Capital-Cash-and-Securities.md) | رأس المال العامل، والتنبؤات النقدية، ودوافع الاحتفاظ بالنقدية، والعائم، وصناديق البريد المصرفية، والبنوك المركزة، والأرصدة المعوضة، وضبط المدفوعات، والأوراق المالية القابلة للتداول | B.4.a–p |
+| 7 | [07-Working-Capital-Receivables-Inventory-Financing.md](2-Read-Online/07-Working-Capital-Receivables-Inventory-Financing.md) | سياسة الائتمان، والعناصر الخمسة، وتكاليف المخزون، ونقطة إعادة الطلب، ونظام JIT، ومفهوم الكمية الاقتصادية، وسياسات التمويل، والائتمان قصير الأجل، وتكلفة التنازل عن الخصم، والمعدلات الفعلية، وتحويل الذمم، واستراتيجية رأس المال العامل | B.4.q–gg |
+| 8 | [08-Corporate-Restructuring.md](2-Read-Online/08-Corporate-Restructuring.md) | الاندماج والاستحواذ، والاستحواذ بالرافعة، والتخارج، والفصل، والطرح الجزئي، وأسهم التتبع، ووسائل الدفاع ضد الاستحواذ، والتآزر، ونسب المبادلة، والتدفقات المخصومة وطرق التقييم الأخرى | B.5.a–g |
+| 9 | [09-International-Finance.md](2-Read-Online/09-International-Finance.md) | أسعار الصرف، وتعادل القوة الشرائية وتعادل أسعار الفائدة، والارتفاع والانخفاض، ومشتقات العملات، وأرباح المعاملات وخسائرها، والتحوط، والتنويع الدولي، وتمويل التجارة | B.6.a–h |
+| — | [1-Questions.md](2-Read-Online/Practice/1-Questions.md) | 60 سؤال اختيار من متعدد | الكل |
+| — | [2-Answers.md](2-Read-Online/Practice/2-Answers.md) | الإجابات مع الشرح | الكل |
+| — | [3-Case-Studies.md](2-Read-Online/Practice/3-Case-Studies.md) | 3 حالات عملية بحلول كاملة | الكل |
 
 ## جدول تغطية أهداف التعلم
 

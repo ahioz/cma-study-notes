@@ -1,32 +1,32 @@
 # Part 2 · Section C: Business Decision Analysis
 
 <!--PDF-->
-## 📥 Download as PDF
+[Part 2](..) · [Main page](../../../README.md) · [النسخة العربية](../../../Arabic/Part-2/C-Business-Decision-Analysis)
 
-| File | PDF |
-|---|---|
-| Complete section (all files in one PDF) | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/C-Business-Decision-Analysis/PDF/00-Complete-Section-EN.pdf) |
-| 1. Cost-Volume-Profit Analysis: Fundamentals | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/C-Business-Decision-Analysis/PDF/01-CVP-Fundamentals-EN.pdf) |
-| 2. Breakeven, Target Profit, Sales Mix, and Sensitivity Analysis | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/C-Business-Decision-Analysis/PDF/02-Breakeven-Target-Profit-and-Sensitivity-EN.pdf) |
-| 3. Relevant Costs and Marginal Analysis | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/C-Business-Decision-Analysis/PDF/03-Relevant-Costs-and-Marginal-Analysis-EN.pdf) |
-| 4. Applying Marginal Analysis: Short-Term Decisions | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/C-Business-Decision-Analysis/PDF/04-Short-Term-Decisions-EN.pdf) |
-| 5. Pricing: Approaches, Cost-Based Pricing, and Market Structures | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/C-Business-Decision-Analysis/PDF/05-Pricing-Approaches-and-Market-Structures-EN.pdf) |
-| 6. Target Pricing and Costing, Price Elasticity, and Life-Cycle Pricing | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/C-Business-Decision-Analysis/PDF/06-Target-Costing-Elasticity-and-Life-Cycle-Pricing-EN.pdf) |
-| Practice questions | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/C-Business-Decision-Analysis/PDF/Questions-EN.pdf) |
-| Answers and explanations | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/C-Business-Decision-Analysis/PDF/Answers-EN.pdf) |
-| Case studies | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/C-Business-Decision-Analysis/PDF/Case-Studies-EN.pdf) |
+## Choose how to study this section
 
-Arabic version: [⬇ complete section in Arabic](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/C-Business-Decision-Analysis/PDF/00-Complete-Section-AR.pdf)
+| | Option | Link |
+|---|---|---|
+| 📘 | **Download the whole section** in one PDF | [⬇ Full-Section-C-EN.pdf](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/C-Business-Decision-Analysis/1-Download-PDF/Full-Section-C-EN.pdf) |
+| 📄 | **Download one topic at a time** | table below |
+| 📖 | **Read online** without downloading | [Open the topics](2-Read-Online) |
 
-The Markdown files below are for reading online. To keep or print the material, use the PDFs.
+Want all of Part 2 in one file? [⬇ Download the whole Part 2](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/CMA-Part-2-Complete-EN.pdf) (340 pages)
+
+### One file per topic
+
+| # | Topic | Download | Read |
+|---|---|---|---|
+| 1 | Cost-Volume-Profit Analysis: Fundamentals | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/C-Business-Decision-Analysis/1-Download-PDF/1-Topics/01-CVP-Fundamentals-EN.pdf) | [Read](2-Read-Online/01-CVP-Fundamentals.md) |
+| 2 | Breakeven, Target Profit, Sales Mix, and Sensitivity Analysis | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/C-Business-Decision-Analysis/1-Download-PDF/1-Topics/02-Breakeven-Target-Profit-and-Sensitivity-EN.pdf) | [Read](2-Read-Online/02-Breakeven-Target-Profit-and-Sensitivity.md) |
+| 3 | Relevant Costs and Marginal Analysis | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/C-Business-Decision-Analysis/1-Download-PDF/1-Topics/03-Relevant-Costs-and-Marginal-Analysis-EN.pdf) | [Read](2-Read-Online/03-Relevant-Costs-and-Marginal-Analysis.md) |
+| 4 | Applying Marginal Analysis: Short-Term Decisions | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/C-Business-Decision-Analysis/1-Download-PDF/1-Topics/04-Short-Term-Decisions-EN.pdf) | [Read](2-Read-Online/04-Short-Term-Decisions.md) |
+| 5 | Pricing: Approaches, Cost-Based Pricing, and Market Structures | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/C-Business-Decision-Analysis/1-Download-PDF/1-Topics/05-Pricing-Approaches-and-Market-Structures-EN.pdf) | [Read](2-Read-Online/05-Pricing-Approaches-and-Market-Structures.md) |
+| 6 | Target Pricing and Costing, Price Elasticity, and Life-Cycle Pricing | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/C-Business-Decision-Analysis/1-Download-PDF/1-Topics/06-Target-Costing-Elasticity-and-Life-Cycle-Pricing-EN.pdf) | [Read](2-Read-Online/06-Target-Costing-Elasticity-and-Life-Cycle-Pricing.md) |
+| — | Practice questions | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/C-Business-Decision-Analysis/1-Download-PDF/2-Practice/1-Questions-EN.pdf) | [Read](2-Read-Online/Practice/1-Questions.md) |
+| — | Answers and explanations | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/C-Business-Decision-Analysis/1-Download-PDF/2-Practice/2-Answers-EN.pdf) | [Read](2-Read-Online/Practice/2-Answers.md) |
+| — | Case studies | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/C-Business-Decision-Analysis/1-Download-PDF/2-Practice/3-Case-Studies-EN.pdf) | [Read](2-Read-Online/Practice/3-Case-Studies.md) |
 <!--/PDF-->
-
-
-
-
-
-
-
 
 **Exam weight: 25% of Part 2** · Coverage levels A, B, and C
 
@@ -38,15 +38,15 @@ This section tests how management accountants support short-term business decisi
 
 | # | File | Topics | LOS |
 |---|---|---|---|
-| 1 | [01-CVP-Fundamentals.md](01-CVP-Fundamentals.md) | CVP equation and assumptions, effects of changes, income at different volumes, fixed and variable costs, high-low method, time frame, contribution margin | C.1.a–e |
-| 2 | [02-Breakeven-Target-Profit-and-Sensitivity.md](02-Breakeven-Target-Profit-and-Sensitivity.md) | Breakeven, target operating and net income, sales mix, multiproduct breakeven, margin of safety, DOL, sensitivity and indifference analysis, recommendations, taxes | C.1.f–l |
-| 3 | [03-Relevant-Costs-and-Marginal-Analysis.md](03-Relevant-Costs-and-Marginal-Analysis.md) | Relevant, sunk, avoidable, explicit, implicit, opportunity, and joint costs; relevant cost calculations; economic profit; MC, MR, AFC, AVC, ATC; shutdown rule | C.2.a–g |
-| 4 | [04-Short-Term-Decisions.md](04-Short-Term-Decisions.md) | Special orders, make-or-buy, sell or process further, add or drop segments, constrained resources, capacity changes, taxes, recommendations | C.2.h–n |
-| 5 | [05-Pricing-Approaches-and-Market-Structures.md](05-Pricing-Approaches-and-Market-Structures.md) | Pricing approaches, cost-based vs. market-based pricing, markup calculations, target-ROR pricing, demand and supply, market structures, cartels, MR = MC equilibrium, value- and competitor-based pricing | C.3.a–g, l |
-| 6 | [06-Target-Costing-Elasticity-and-Life-Cycle-Pricing.md](06-Target-Costing-Elasticity-and-Life-Cycle-Pricing.md) | Target pricing and costing, value engineering, value-added costs, price elasticity, short-run vs. long-run pricing, product life cycle, pricing recommendations | C.3.h–k, m–r |
-| — | [Questions.md](Questions.md) | 70 multiple-choice questions | All |
-| — | [Answers.md](Answers.md) | Answers with explanations | All |
-| — | [Case-Studies.md](Case-Studies.md) | 3 case-based questions with full solutions | All |
+| 1 | [01-CVP-Fundamentals.md](2-Read-Online/01-CVP-Fundamentals.md) | CVP equation and assumptions, effects of changes, income at different volumes, fixed and variable costs, high-low method, time frame, contribution margin | C.1.a–e |
+| 2 | [02-Breakeven-Target-Profit-and-Sensitivity.md](2-Read-Online/02-Breakeven-Target-Profit-and-Sensitivity.md) | Breakeven, target operating and net income, sales mix, multiproduct breakeven, margin of safety, DOL, sensitivity and indifference analysis, recommendations, taxes | C.1.f–l |
+| 3 | [03-Relevant-Costs-and-Marginal-Analysis.md](2-Read-Online/03-Relevant-Costs-and-Marginal-Analysis.md) | Relevant, sunk, avoidable, explicit, implicit, opportunity, and joint costs; relevant cost calculations; economic profit; MC, MR, AFC, AVC, ATC; shutdown rule | C.2.a–g |
+| 4 | [04-Short-Term-Decisions.md](2-Read-Online/04-Short-Term-Decisions.md) | Special orders, make-or-buy, sell or process further, add or drop segments, constrained resources, capacity changes, taxes, recommendations | C.2.h–n |
+| 5 | [05-Pricing-Approaches-and-Market-Structures.md](2-Read-Online/05-Pricing-Approaches-and-Market-Structures.md) | Pricing approaches, cost-based vs. market-based pricing, markup calculations, target-ROR pricing, demand and supply, market structures, cartels, MR = MC equilibrium, value- and competitor-based pricing | C.3.a–g, l |
+| 6 | [06-Target-Costing-Elasticity-and-Life-Cycle-Pricing.md](2-Read-Online/06-Target-Costing-Elasticity-and-Life-Cycle-Pricing.md) | Target pricing and costing, value engineering, value-added costs, price elasticity, short-run vs. long-run pricing, product life cycle, pricing recommendations | C.3.h–k, m–r |
+| — | [1-Questions.md](2-Read-Online/Practice/1-Questions.md) | 70 multiple-choice questions | All |
+| — | [2-Answers.md](2-Read-Online/Practice/2-Answers.md) | Answers with explanations | All |
+| — | [3-Case-Studies.md](2-Read-Online/Practice/3-Case-Studies.md) | 3 case-based questions with full solutions | All |
 
 ## LOS coverage map
 

@@ -3,36 +3,31 @@
 # الجزء الأول · القسم F: التقنية والتحليلات
 
 <!--PDF-->
-## 📥 التحميل كملفات PDF
+[الجزء الأول](..) · [الصفحة الرئيسية](../../../README.md) · [English version](../../../English/Part-1/F-Technology-and-Analytics)
 
-| الملف | PDF |
-|---|---|
-| القسم كاملًا (كل الملفات في ملف واحد) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/F-Technology-and-Analytics/PDF/00-Complete-Section-AR.pdf) |
-| 1. نظم المعلومات (Information Systems) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/F-Technology-and-Analytics/PDF/01-Information-Systems-AR.pdf) |
-| 2. حوكمة البيانات (Data Governance) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/F-Technology-and-Analytics/PDF/02-Data-Governance-AR.pdf) |
-| 3. التحول المالي المدعوم بالتقنية (Technology-Enabled Finance Transformation) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/F-Technology-and-Analytics/PDF/03-Technology-Enabled-Finance-Transformation-AR.pdf) |
-| 4. تحليل البيانات وذكاء الأعمال (Data Analytics and Business Intelligence) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/F-Technology-and-Analytics/PDF/04-Data-Analytics-AR.pdf) |
-| 5. النماذج التحليلية والمحاكاة وتصوير البيانات (Analytic Models, Simulation, and Data Visualization) | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/F-Technology-and-Analytics/PDF/05-Analytic-Models-and-Visualization-AR.pdf) |
-| الأسئلة التدريبية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/F-Technology-and-Analytics/PDF/Questions-AR.pdf) |
-| الإجابات والشرح | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/F-Technology-and-Analytics/PDF/Answers-AR.pdf) |
-| الحالات العملية | [⬇ تحميل](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/F-Technology-and-Analytics/PDF/Case-Studies-AR.pdf) |
+## اختر طريقة المذاكرة
 
-النسخة الإنجليزية: [⬇ القسم كاملًا بالإنجليزية](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/F-Technology-and-Analytics/PDF/00-Complete-Section-EN.pdf)
+| | الطريقة | الرابط |
+|---|---|---|
+| 📘 | **حمّل القسم كاملًا** في ملف PDF واحد | [⬇ Full-Section-F-AR.pdf](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/F-Technology-and-Analytics/1-Download-PDF/Full-Section-F-AR.pdf) |
+| 📄 | **حمّل موضوعًا واحدًا** | الجدول أدناه |
+| 📖 | **اقرأ أونلاين** دون تحميل | [افتح الموضوعات](2-Read-Online) |
 
-الملفات أدناه للقراءة أونلاين. وللاحتفاظ بالمادة أو طباعتها استخدم ملفات PDF.
+تريد الجزء الأول كله في ملف واحد؟ [⬇ حمّل الجزء الأول كاملًا](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/CMA-Part-1-Complete-AR.pdf) (465 صفحة)
+
+### ملف لكل موضوع
+
+| # | الموضوع | تحميل | قراءة |
+|---|---|---|---|
+| 1 | نظم المعلومات (Information Systems) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/F-Technology-and-Analytics/1-Download-PDF/1-Topics/01-Information-Systems-AR.pdf) | [اقرأ](2-Read-Online/01-Information-Systems.md) |
+| 2 | حوكمة البيانات (Data Governance) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/F-Technology-and-Analytics/1-Download-PDF/1-Topics/02-Data-Governance-AR.pdf) | [اقرأ](2-Read-Online/02-Data-Governance.md) |
+| 3 | التحول المالي المدعوم بالتقنية (Technology-Enabled Finance Transformation) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/F-Technology-and-Analytics/1-Download-PDF/1-Topics/03-Technology-Enabled-Finance-Transformation-AR.pdf) | [اقرأ](2-Read-Online/03-Technology-Enabled-Finance-Transformation.md) |
+| 4 | تحليل البيانات وذكاء الأعمال (Data Analytics and Business Intelligence) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/F-Technology-and-Analytics/1-Download-PDF/1-Topics/04-Data-Analytics-AR.pdf) | [اقرأ](2-Read-Online/04-Data-Analytics.md) |
+| 5 | النماذج التحليلية والمحاكاة وتصوير البيانات (Analytic Models, Simulation, and Data Visualization) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/F-Technology-and-Analytics/1-Download-PDF/1-Topics/05-Analytic-Models-and-Visualization-AR.pdf) | [اقرأ](2-Read-Online/05-Analytic-Models-and-Visualization.md) |
+| — | الأسئلة التدريبية | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/F-Technology-and-Analytics/1-Download-PDF/2-Practice/1-Questions-AR.pdf) | [اقرأ](2-Read-Online/Practice/1-Questions.md) |
+| — | الإجابات والشرح | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/F-Technology-and-Analytics/1-Download-PDF/2-Practice/2-Answers-AR.pdf) | [اقرأ](2-Read-Online/Practice/2-Answers.md) |
+| — | الحالات العملية | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/F-Technology-and-Analytics/1-Download-PDF/2-Practice/3-Case-Studies-AR.pdf) | [اقرأ](2-Read-Online/Practice/3-Case-Studies.md) |
 <!--/PDF-->
-
-
-
-
-
-
-
-
-
-
-
-
 
 **الوزن في الامتحان: 15% من الجزء الأول** · مستويات التغطية A وB وC
 
@@ -44,14 +39,14 @@
 
 | # | الملف | الموضوعات | أهداف التعلم |
 |---|---|---|---|
-| 1 | [01-Information-Systems.md](01-Information-Systems.md) | نظام المعلومات المحاسبي في سلسلة القيمة، ودورات المعاملات ودفتر الأستاذ، والأنظمة المنفصلة مقابل ERP، وقواعد البيانات العلائقية ونظم إدارتها، ومستودعات البيانات وأسواقها وبحيراتها، وEPM | F.1.a–i |
-| 2 | [02-Data-Governance.md](02-Data-Governance.md) | حوكمة البيانات وإدارتها، وCOSO وCOBIT، ودورة حياة البيانات، والمعالجة المسبقة، والاحتفاظ بالسجلات، وأدوات الأمن السيبراني | F.2.a–f |
-| 3 | [03-Technology-Enabled-Finance-Transformation.md](03-Technology-Enabled-Finance-Transformation.md) | دورة حياة تطوير النظم، وتحليل عمليات الأعمال، وRPA، والذكاء الاصطناعي، والحوسبة السحابية، وSaaS، وسلسلة الكتل، وتقنية السجلات الموزعة، والعقود الذكية | F.3.a–g |
-| 4 | [04-Data-Analytics.md](04-Data-Analytics.md) | البيانات الضخمة، وأنواع البيانات، ومن البيانات إلى الإجراء، والبيانات كأصل، وذكاء الأعمال، والتنقيب في البيانات، وSQL، وCRISP-DM، وفرط التخصيص، وأنواع التحليلات، والعنقدة مقابل التصنيف | F.4.a–n |
-| 5 | [05-Analytic-Models-and-Visualization.md](05-Analytic-Models-and-Visualization.md) | الانحدار المتعدد واللوجستي، وR² والارتباط، والسلاسل الزمنية، والخطأ المعياري وفترات الثقة، والتحليل الاستكشافي، والحساسية، ومحاكاة مونت كارلو، وتحليل "ماذا لو" والبحث عن الهدف، وحدود النماذج، وتصوير البيانات، والعرض | F.4.o–ee |
-| — | [Questions.md](Questions.md) | 50 سؤال اختيار من متعدد | الكل |
-| — | [Answers.md](Answers.md) | الإجابات مع الشرح | الكل |
-| — | [Case-Studies.md](Case-Studies.md) | 3 حالات عملية بحلول كاملة | الكل |
+| 1 | [01-Information-Systems.md](2-Read-Online/01-Information-Systems.md) | نظام المعلومات المحاسبي في سلسلة القيمة، ودورات المعاملات ودفتر الأستاذ، والأنظمة المنفصلة مقابل ERP، وقواعد البيانات العلائقية ونظم إدارتها، ومستودعات البيانات وأسواقها وبحيراتها، وEPM | F.1.a–i |
+| 2 | [02-Data-Governance.md](2-Read-Online/02-Data-Governance.md) | حوكمة البيانات وإدارتها، وCOSO وCOBIT، ودورة حياة البيانات، والمعالجة المسبقة، والاحتفاظ بالسجلات، وأدوات الأمن السيبراني | F.2.a–f |
+| 3 | [03-Technology-Enabled-Finance-Transformation.md](2-Read-Online/03-Technology-Enabled-Finance-Transformation.md) | دورة حياة تطوير النظم، وتحليل عمليات الأعمال، وRPA، والذكاء الاصطناعي، والحوسبة السحابية، وSaaS، وسلسلة الكتل، وتقنية السجلات الموزعة، والعقود الذكية | F.3.a–g |
+| 4 | [04-Data-Analytics.md](2-Read-Online/04-Data-Analytics.md) | البيانات الضخمة، وأنواع البيانات، ومن البيانات إلى الإجراء، والبيانات كأصل، وذكاء الأعمال، والتنقيب في البيانات، وSQL، وCRISP-DM، وفرط التخصيص، وأنواع التحليلات، والعنقدة مقابل التصنيف | F.4.a–n |
+| 5 | [05-Analytic-Models-and-Visualization.md](2-Read-Online/05-Analytic-Models-and-Visualization.md) | الانحدار المتعدد واللوجستي، وR² والارتباط، والسلاسل الزمنية، والخطأ المعياري وفترات الثقة، والتحليل الاستكشافي، والحساسية، ومحاكاة مونت كارلو، وتحليل "ماذا لو" والبحث عن الهدف، وحدود النماذج، وتصوير البيانات، والعرض | F.4.o–ee |
+| — | [1-Questions.md](2-Read-Online/Practice/1-Questions.md) | 50 سؤال اختيار من متعدد | الكل |
+| — | [2-Answers.md](2-Read-Online/Practice/2-Answers.md) | الإجابات مع الشرح | الكل |
+| — | [3-Case-Studies.md](2-Read-Online/Practice/3-Case-Studies.md) | 3 حالات عملية بحلول كاملة | الكل |
 
 ## جدول تغطية أهداف التعلم
 
