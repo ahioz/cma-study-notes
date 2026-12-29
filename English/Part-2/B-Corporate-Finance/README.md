@@ -19,8 +19,11 @@
 | Answers and explanations | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/PDF/Answers-EN.pdf) |
 | Case studies | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/PDF/Case-Studies-EN.pdf) |
 
+Arabic version: [⬇ complete section in Arabic](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/B-Corporate-Finance/PDF/00-Complete-Section-AR.pdf)
+
 The Markdown files below are for reading online. To keep or print the material, use the PDFs.
 <!--/PDF-->
+
 
 **Exam weight: 20% of Part 2** · Coverage levels A, B, and C
 
@@ -61,7 +64,7 @@ This section tests corporate finance: risk and return, CAPM, the valuation of bo
 | B.2.b | Common and preferred | Topic 2, §2.2 |
 | B.2.c | Bond features (maturity, par, coupon, redemption, conversion, covenants, options, indentures, restrictions) | Topic 2, §2.3 |
 | B.2.d | Debt issuance and refinancing | Topic 2, §2.4 |
-| B.2.e | Value bonds and stocks by DCF | Topic 2, §2.5, Topic 2, §2.6 |
+| B.2.e | Value bonds and stocks by DCF | Topic 2, §2.5–2.6 |
 | B.2.f | Duration | Topic 2, §2.8 |
 | B.2.g | Taxes and financing | Topic 2, §2.9 |
 | B.2.h | Derivatives and uses | Topic 3, §3.1 |
@@ -133,7 +136,7 @@ This section tests corporate finance: risk and return, CAPM, the valuation of bo
 | B.5.d | Shareholder benefit | Topic 8, §8.1 |
 | B.5.e | Synergies | Topic 8, §8.3 |
 | B.5.f | DCF valuation | Topic 8, §8.4 |
-| B.5.g | Quant and qual evaluation | Topic 8, §8.3, Topic 8, §8.5 |
+| B.5.g | Quant and qual evaluation | Topic 8, §8.3 and §8.5 |
 | B.6.a | Currency and prices | Topic 9, §9.1 |
 | B.6.b | Factors that influence exchange rates | Topic 9, §9.2 |
 | B.6.c | Appreciation/depreciation calculation | Topic 9, §9.3 |
