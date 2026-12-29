@@ -62,7 +62,7 @@ Higher turnover means more sales generated per dollar of assets. Turnover is inf
 |---|---|---|---|
 | **Gross profit margin** | Gross profit ÷ Net sales | 35.0% | **33.0%** |
 | **Operating profit margin** | Operating income (EBIT) ÷ Net sales | 11.7% | **11.0%** |
-| **Net profit margin** | Net income ÷ Net sales | 7.6% | **7.0%** |
+| **Net profit margin** | Net income ÷ Net sales | 7.55% | **7.0%** |
 | **EBITDA margin** | (EBIT + Depreciation and amortization) ÷ Net sales | 950 ÷ 6,000 = 15.8% | 1,080 ÷ 7,200 = **15.0%** |
 | **Return on assets (ROA)** | Net income ÷ Average total assets | — | 504 ÷ 4,150 = **12.1%** |
 | **Return on equity (ROE)** | Net income ÷ Average common equity | — | 504 ÷ 2,075 = **24.3%** |
@@ -174,7 +174,7 @@ No single ratio tells the whole story. Analysts combine ratios from all categori
 > | Debt-to-equity | 0.95 | 1.05 | 0.90 |
 > | Times interest earned | 7.3 | 6.7 | 6.0 |
 > | Gross margin | 35.0% | 33.0% | 34.0% |
-> | Net margin | 7.6% | 7.0% | 6.5% |
+> | Net margin | 7.55% | 7.0% | 6.5% |
 > | ROE (year-end equity) | 23.2% | 22.9% | 18.0% |
 >
 > **Assessment:**
