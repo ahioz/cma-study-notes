@@ -39,7 +39,7 @@ Free, complete study material for the **CMA (Certified Management Accountant)** 
 | Section | Weight | Download (English) | Download (Arabic) | Read online |
 |---|---|---|---|---|
 | A. Financial Statement Analysis | 20% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/A-Financial-Statement-Analysis/PDF/00-Complete-Section-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/A-Financial-Statement-Analysis/PDF/00-Complete-Section-AR.pdf) | [English](English/Part-2/A-Financial-Statement-Analysis) · [عربي](Arabic/Part-2/A-Financial-Statement-Analysis) |
-| B. Corporate Finance | 20% | Coming soon | قريبًا | [English](English/Part-2/B-Corporate-Finance) · [عربي](Arabic/Part-2/B-Corporate-Finance) |
+| B. Corporate Finance | 20% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/B-Corporate-Finance/PDF/00-Complete-Section-EN.pdf) | قريبًا | [English](English/Part-2/B-Corporate-Finance) · [عربي](Arabic/Part-2/B-Corporate-Finance) |
 | C. Business Decision Analysis | 25% | Coming soon | قريبًا | [English](English/Part-2/C-Business-Decision-Analysis) · [عربي](Arabic/Part-2/C-Business-Decision-Analysis) |
 | D. Enterprise Risk Management | 10% | Coming soon | قريبًا | [English](English/Part-2/D-Enterprise-Risk-Management) · [عربي](Arabic/Part-2/D-Enterprise-Risk-Management) |
 | E. Capital Investment Decisions | 10% | Coming soon | قريبًا | [English](English/Part-2/E-Capital-Investment-Decisions) · [عربي](Arabic/Part-2/E-Capital-Investment-Decisions) |
