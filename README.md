@@ -32,7 +32,7 @@ Free, complete study material for the **CMA (Certified Management Accountant)** 
 | C. Performance Management | 20% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/C-Performance-Management/PDF/00-Complete-Section-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/C-Performance-Management/PDF/00-Complete-Section-AR.pdf) | [English](English/Part-1/C-Performance-Management) · [عربي](Arabic/Part-1/C-Performance-Management) |
 | D. Cost Management | 15% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/D-Cost-Management/PDF/00-Complete-Section-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/D-Cost-Management/PDF/00-Complete-Section-AR.pdf) | [English](English/Part-1/D-Cost-Management) · [عربي](Arabic/Part-1/D-Cost-Management) |
 | E. Internal Controls | 15% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/E-Internal-Controls/PDF/00-Complete-Section-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/E-Internal-Controls/PDF/00-Complete-Section-AR.pdf) | [English](English/Part-1/E-Internal-Controls) · [عربي](Arabic/Part-1/E-Internal-Controls) |
-| F. Technology and Analytics | 15% | Coming soon | قريبًا | [English](English/Part-1/F-Technology-and-Analytics) · [عربي](Arabic/Part-1/F-Technology-and-Analytics) |
+| F. Technology and Analytics | 15% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/F-Technology-and-Analytics/PDF/00-Complete-Section-EN.pdf) | قريبًا | [English](English/Part-1/F-Technology-and-Analytics) · [عربي](Arabic/Part-1/F-Technology-and-Analytics) |
 
 ### Part 2: Strategic Financial Management
 
