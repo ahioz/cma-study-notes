@@ -34,7 +34,7 @@ NPV = Σ [CFt ÷ (1 + k)^t] – Initial investment
 > | Year | Cash flow | PV factor at 12% | Present value |
 > |---|---|---|---|
 > | 0 | (1,075,000) | 1.0000 | (1,075,000) |
-> | 1–4 | 350,000 | 3.0373 (annuity) | 1,063,058 |
+> | 1–4 | 350,000 | 3.0373 (annuity) | 1,063,072 |
 > | 5 | 530,000 | 0.5674 | 300,736 |
 > | **NPV** | | | **288,809** (rounded; PV of inflows $1,363,809) |
 >
@@ -84,7 +84,7 @@ For a single, conventional, **independent** project, NPV, IRR, and PI always giv
 
 > **Example 2.3: Multiple IRRs**
 > Cash flows: Year 0: –$100,000; Year 1: +$230,000; Year 2: –$132,000.
-> NPV = 0 at both **10% and 20%**; NPV is positive between these rates and negative outside them. With a 12% cost of capital, NPV is positive (about $76), so the project is (marginally) acceptable, but the IRR rule cannot be applied.
+> NPV = 0 at both **10% and 20%**; NPV is positive between these rates and negative outside them. With a 12% cost of capital, NPV is positive (about $128), so the project is (marginally) acceptable, but the IRR rule cannot be applied.
 
 ## 2.5 Ranking conflicts between NPV and IRR (LOS E.2.e)
 
