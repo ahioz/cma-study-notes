@@ -23,24 +23,27 @@ Free, complete study material for the **CMA (Certified Management Accountant)** 
 | Duration | 4 hours | 4 hours |
 
 ### Part 1: Financial Planning, Performance, and Analytics
-| Section | Weight | English | Arabic |
-|---|---|---|---|
-| A. External Financial Reporting Decisions | 15% | [Open](English/Part-1/A-External-Financial-Reporting) | [فتح](Arabic/Part-1/A-External-Financial-Reporting) |
-| B. Planning, Budgeting, and Forecasting | 20% | [Open](English/Part-1/B-Planning-Budgeting-Forecasting) | [فتح](Arabic/Part-1/B-Planning-Budgeting-Forecasting) |
-| C. Performance Management | 20% | [Open](English/Part-1/C-Performance-Management) | [فتح](Arabic/Part-1/C-Performance-Management) |
-| D. Cost Management | 15% | [Open](English/Part-1/D-Cost-Management) | [فتح](Arabic/Part-1/D-Cost-Management) |
-| E. Internal Controls | 15% | [Open](English/Part-1/E-Internal-Controls) | [فتح](Arabic/Part-1/E-Internal-Controls) |
-| F. Technology and Analytics | 15% | [Open](English/Part-1/F-Technology-and-Analytics) | [فتح](Arabic/Part-1/F-Technology-and-Analytics) |
+| Section | Weight | English | Arabic | PDF (English) | PDF (Arabic) |
+|---|---|---|---|---|---|
+| A. External Financial Reporting Decisions | 15% | [Open](English/Part-1/A-External-Financial-Reporting) | [فتح](Arabic/Part-1/A-External-Financial-Reporting) | [⬇ PDF](https://github.com/ahioz/cma-study-notes/raw/main/PDF/English/CMA-Part1-A-External-Financial-Reporting-EN.pdf) | Soon |
+| B. Planning, Budgeting, and Forecasting | 20% | [Open](English/Part-1/B-Planning-Budgeting-Forecasting) | [فتح](Arabic/Part-1/B-Planning-Budgeting-Forecasting) | Soon | Soon |
+| C. Performance Management | 20% | [Open](English/Part-1/C-Performance-Management) | [فتح](Arabic/Part-1/C-Performance-Management) | Soon | Soon |
+| D. Cost Management | 15% | [Open](English/Part-1/D-Cost-Management) | [فتح](Arabic/Part-1/D-Cost-Management) | Soon | Soon |
+| E. Internal Controls | 15% | [Open](English/Part-1/E-Internal-Controls) | [فتح](Arabic/Part-1/E-Internal-Controls) | Soon | Soon |
+| F. Technology and Analytics | 15% | [Open](English/Part-1/F-Technology-and-Analytics) | [فتح](Arabic/Part-1/F-Technology-and-Analytics) | Soon | Soon |
 
 ### Part 2: Strategic Financial Management
-| Section | Weight | English | Arabic |
-|---|---|---|---|
-| A. Financial Statement Analysis | 20% | [Open](English/Part-2/A-Financial-Statement-Analysis) | [فتح](Arabic/Part-2/A-Financial-Statement-Analysis) |
-| B. Corporate Finance | 20% | [Open](English/Part-2/B-Corporate-Finance) | [فتح](Arabic/Part-2/B-Corporate-Finance) |
-| C. Business Decision Analysis | 25% | [Open](English/Part-2/C-Business-Decision-Analysis) | [فتح](Arabic/Part-2/C-Business-Decision-Analysis) |
-| D. Enterprise Risk Management | 10% | [Open](English/Part-2/D-Enterprise-Risk-Management) | [فتح](Arabic/Part-2/D-Enterprise-Risk-Management) |
-| E. Capital Investment Decisions | 10% | [Open](English/Part-2/E-Capital-Investment-Decisions) | [فتح](Arabic/Part-2/E-Capital-Investment-Decisions) |
-| F. Professional Ethics | 15% | [Open](English/Part-2/F-Professional-Ethics) | [فتح](Arabic/Part-2/F-Professional-Ethics) |
+| Section | Weight | English | Arabic | PDF (English) | PDF (Arabic) |
+|---|---|---|---|---|---|
+| A. Financial Statement Analysis | 20% | [Open](English/Part-2/A-Financial-Statement-Analysis) | [فتح](Arabic/Part-2/A-Financial-Statement-Analysis) | Soon | Soon |
+| B. Corporate Finance | 20% | [Open](English/Part-2/B-Corporate-Finance) | [فتح](Arabic/Part-2/B-Corporate-Finance) | Soon | Soon |
+| C. Business Decision Analysis | 25% | [Open](English/Part-2/C-Business-Decision-Analysis) | [فتح](Arabic/Part-2/C-Business-Decision-Analysis) | Soon | Soon |
+| D. Enterprise Risk Management | 10% | [Open](English/Part-2/D-Enterprise-Risk-Management) | [فتح](Arabic/Part-2/D-Enterprise-Risk-Management) | Soon | Soon |
+| E. Capital Investment Decisions | 10% | [Open](English/Part-2/E-Capital-Investment-Decisions) | [فتح](Arabic/Part-2/E-Capital-Investment-Decisions) | Soon | Soon |
+| F. Professional Ethics | 15% | [Open](English/Part-2/F-Professional-Ethics) | [فتح](Arabic/Part-2/F-Professional-Ethics) | Soon | Soon |
+
+### Download as PDF
+Every section is also available as a formatted PDF (English and Arabic) that you can read offline or print. Use the **PDF** columns in the tables above. A PDF is added as soon as its section is complete.
 
 ### What is inside each section
 | File | Content |
@@ -75,6 +78,9 @@ Prepared by **Ahmed Hamdy**, Finance Manager · [LinkedIn](https://www.linkedin.
 - **شرح كامل وليس ملخص نقاط:** كل موضوع يشرح الفكرة وسببها والمعادلات، مع مثال محلول والأخطاء التي يتعمد الامتحان أن يوقع فيها الممتحن.
 - **جاهزة لشكل امتحان 2026:** منذ 2026 حلّت أسئلة الحالات العملية (Case-Based Questions) محل أسئلة المقال، بينما لم يتغير المنهج نفسه. ويحتوي كل قسم على حالات عملية بالشكل الجديد مع حلول كاملة.
 - **بلغتين:** نسخة إنجليزية كاملة، ونسخة عربية كاملة لمن يفهم بالعربية أفضل. وتبقى المصطلحات الإنجليزية بجوار العربية، لأن الامتحان باللغة الإنجليزية.
+
+### التحميل كملف PDF
+كل قسم متاح أيضًا كملف PDF منسق (بالإنجليزية والعربية) للقراءة دون إنترنت أو للطباعة. استخدم أعمدة **PDF** في الجداول بالجزء الإنجليزي أعلاه. ويُضاف ملف PDF لكل قسم بمجرد اكتماله.
 
 ### محتوى كل قسم
 | الملف | المحتوى |
