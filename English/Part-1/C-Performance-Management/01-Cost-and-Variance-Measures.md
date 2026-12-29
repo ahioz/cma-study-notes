@@ -161,6 +161,7 @@ Labor efficiency (usage) variance = (AH – SH allowed) × SR
 > - Responsibility: the **purchasing manager** usually owns the materials price variance; the **production manager** usually owns quantity and efficiency variances, and the labor rate variance if he or she chose the workers or overtime.
 
 **Common causes:**
+
 | Variance | Favorable causes | Unfavorable causes |
 |---|---|---|
 | Materials price | Quantity discounts, cheaper supplier, lower-quality material, falling market prices | Rush orders, higher market prices, higher-quality material, small orders |
@@ -203,6 +204,7 @@ Production-volume (denominator-level) variance = Budgeted fixed overhead – Fix
 > The production-volume variance is favorable because output (64,000 cases = 32,000 standard hours) exceeded the denominator level (60,000 cases = 30,000 hours), so the plant's capacity was used more than planned.
 
 ### Two-way, three-way, and four-way analysis (terminology)
+
 | Analysis | Variances |
 |---|---|
 | **Four-way** | VOH spending, VOH efficiency, FOH spending, production-volume |

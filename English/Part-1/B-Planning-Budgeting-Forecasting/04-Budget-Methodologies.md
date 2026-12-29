@@ -52,6 +52,7 @@ Topic 5 shows how to prepare each schedule with a full worked example.
 6. The board approves the final master budget.
 
 ### Benefits and limitations
+
 | Benefits | Limitations |
 |---|---|
 | Comprehensive: covers all areas and links them | Time-consuming and costly to prepare |
@@ -77,6 +78,7 @@ A **project budget** plans the costs (and sometimes revenues) of a **specific pr
 Estimate the resources for each task in the WBS (bottom-up), schedule them on the project timeline, add overhead allocations and contingency, and compare the total with the funds approved (often through the capital budgeting process).
 
 ### Benefits and limitations
+
 | Benefits | Limitations |
 |---|---|
 | Focuses on all costs of one project, regardless of the fiscal year | Shared resources (people working on several projects) are hard to allocate |
@@ -120,6 +122,7 @@ Budgeted output (products, services, customers)
 > If a new online ordering system is expected to reduce calls by 20%, the budget falls by 3,000 calls × $8 = **$24,000**, and management can see exactly which activity changes and why. A traditional budget ("salaries + 3%") would not reveal this.
 
 ### Benefits and limitations
+
 | Benefits | Limitations |
 |---|---|
 | Links costs to **what causes them** (activities and drivers), giving a better understanding of costs | Requires an activity-based costing system and detailed data; costly to set up and maintain |
@@ -161,6 +164,7 @@ Budgeted output (products, services, customers)
 > Packages 1–3 ($450,000) are funded. Package 4 does not fit within the limit and is rejected (or partly funded if divisible). Last year the department spent $580,000, but under ZBB that figure is not the starting point.
 
 ### Benefits and limitations
+
 | Benefits | Limitations |
 |---|---|
 | Challenges every expense; removes outdated or inefficient activities | Very **time-consuming** and costly; heavy paperwork |
@@ -191,6 +195,7 @@ The same components as the master budget (sales, production, costs, cash, etc.),
 At the end of each period, managers review actual results and new information, update the remaining months, and add a new month at the end. Many companies combine an annual budget (for targets and evaluation) with **rolling forecasts** (for planning and resource decisions).
 
 ### Benefits and limitations
+
 | Benefits | Limitations |
 |---|---|
 | Always provides a **12-month planning horizon**; no "year-end cliff" | Time-consuming: budgeting becomes a continuous process |
@@ -228,6 +233,7 @@ A **flexible budget** is prepared for a **range of activity levels**, rather tha
 > **Using it for control:** actual sales were 22,000 units, and actual variable costs were $630,000. Compared with the static budget ($560,000), costs look $70,000 over budget (unfavorable). But at the actual volume, costs **should** have been $616,000, so the real overspending is only **$14,000 unfavorable**. The other $56,000 is simply the result of selling more units, which is good news. Section C covers these variances in detail (sales-volume variance and flexible-budget variance).
 
 ### Benefits and limitations
+
 | Benefits | Limitations |
 |---|---|
 | Fair performance evaluation: compares actual costs with costs allowed for **actual** activity | Requires reliable separation of fixed and variable costs |

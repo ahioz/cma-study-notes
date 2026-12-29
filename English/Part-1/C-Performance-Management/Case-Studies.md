@@ -11,6 +11,7 @@ Allow about **25 to 30 minutes per case**. Try all tasks before reading the solu
 Madinah Bakeries supplies trays of bread rolls to hotels and supermarkets. The operations director wants an explanation of last month's results.
 
 **Exhibit 1: Standard cost per tray**
+
 | Input | Standard | Cost per tray |
 |---|---|---|
 | Flour | 2 kg at $1.50 per kg | $3.00 |
@@ -19,6 +20,7 @@ Madinah Bakeries supplies trays of bread rolls to hotels and supermarkets. The o
 | Fixed overhead | Budget $30,000 per month; denominator 4,000 direct labor hours (16,000 trays) → $7.50 per DLH | $1.875 |
 
 **Exhibit 2: Budget and actual results for the month**
+
 | | Master budget | Actual |
 |---|---|---|
 | Trays produced and sold | 16,000 | 15,000 |
@@ -84,6 +86,7 @@ Arabian Petrochem has two divisions. The **Chemicals Division** (in Country A, t
 Levant Logistics evaluates its division managers on ROI and pays bonuses when ROI exceeds last year's level. The CFO is considering a switch to residual income and a balanced scorecard. The required rate of return is 12%.
 
 **Exhibit 1: Division data for 2025**
+
 | | Freight Division | Warehousing Division |
 |---|---|---|
 | Operating income | $2,400,000 | $900,000 |
@@ -94,6 +97,7 @@ Levant Logistics evaluates its division managers on ROI and pays bonuses when RO
 New cold-storage facility: investment $2,000,000; expected annual operating income $300,000.
 
 **Exhibit 3: Selected Freight Division measures**
+
 | Measure | 2024 | 2025 |
 |---|---|---|
 | On-time delivery rate | 94% | 88% |
@@ -127,6 +131,7 @@ New cold-storage facility: investment $2,000,000; expected annual operating inco
 ## Case 1 solutions
 
 **1.1** Standard variable cost per tray = 3.00 + 4.00 + 2.50 = $9.50; budgeted CM = 15.00 – 9.50 = $5.50.
+
 | | Actual (15,000) | Flexible budget (15,000) | Static budget (16,000) |
 |---|---|---|---|
 | Revenue | 232,500 | 225,000 | 240,000 |
@@ -142,6 +147,7 @@ New cold-storage facility: investment $2,000,000; expected annual operating inco
 - Flexible-budget variance = 54,590 – 52,500 = **2,090 F**.
 
 **1.2** Standard quantity allowed = 15,000 × 2 = 30,000 kg; standard hours allowed = 15,000 × 0.25 = 3,750 hours.
+
 | Variance | Calculation | Amount |
 |---|---|---|
 | Sales price | (15.50 – 15.00) × 15,000 | **7,500 F** |
@@ -151,6 +157,7 @@ New cold-storage facility: investment $2,000,000; expected annual operating inco
 | Labor efficiency | (3,900 – 3,750) × 16 | **2,400 U** |
 
 **1.3**
+
 | Variance | Calculation | Amount |
 |---|---|---|
 | VOH spending | 38,000 – 3,900 × 10 | **1,000 F** |
@@ -184,6 +191,7 @@ Constraint: transfer prices between related parties in different countries must 
 ## Case 3 solutions
 
 **3.1**
+
 | | Freight | Warehousing |
 |---|---|---|
 | ROI | 2,400,000 ÷ 16,000,000 = **15.0%** | 900,000 ÷ 5,000,000 = **18.0%** |
@@ -200,6 +208,7 @@ Under the ROI-based bonus, the manager would **reject** the project because ROI 
 **3.4 A and C.** Maintenance was cut by about 41% while breakdowns rose by 74% and on-time delivery fell; this suggests ROI was supported by cutting maintenance at the expense of service. Driver turnover is a leading indicator of future service and financial problems. B is contradicted by the data. D is contradicted by the pattern. E is wrong: complaints belong to the customer perspective.
 
 **3.5** Possible measures:
+
 | Perspective | Measure |
 |---|---|
 | Financial | Residual income; operating cost per km; revenue growth |

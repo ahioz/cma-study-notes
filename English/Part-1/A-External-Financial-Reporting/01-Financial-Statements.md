@@ -89,6 +89,7 @@ The income statement reports **financial performance over a period**: revenues e
 - Assess the risk and uncertainty of future cash flows (how volatile earnings are).
 
 ### Elements (LOS A.1.c)
+
 | Element | Meaning |
 |---|---|
 | Revenues | Inflows from delivering goods or services that are the entity's ongoing major operations |
@@ -146,6 +147,7 @@ Comprehensive income can be shown in one continuous statement or in two consecut
 It reconciles the opening and closing balance of **each component of equity**, showing transactions with owners (share issues, buybacks, dividends) separately from comprehensive income. It answers: "Did equity grow because the business earned money, or because owners put in more money?"
 
 ### Typical columns and rows (LOS A.1.c)
+
 | | Common stock | APIC | Retained earnings | AOCI | Treasury stock | Total |
 |---|---|---|---|---|---|---|
 | Opening balance | | | | | | |
@@ -174,6 +176,7 @@ It reports **cash receipts and payments** during the period, classified into thr
 - See **investing and financing** activities, including noncash ones (through supplemental disclosure).
 
 ### The three activities (LOS A.1.c)
+
 | Activity | Inflows | Outflows |
 |---|---|---|
 | **Operating** (day-to-day business; mainly income statement items and working capital) | Cash from customers; interest and dividends received (U.S. GAAP) | Payments to suppliers and employees; interest paid (U.S. GAAP); income taxes paid |

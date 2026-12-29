@@ -11,6 +11,7 @@ Each case gives a scenario with exhibits, followed by tasks of different types. 
 Nile Medical Distributors buys and resells medical consumables to clinics. The treasurer is preparing the cash budget for the second quarter to agree a credit line with the bank.
 
 **Exhibit 1: Sales**
+
 | Month | Feb (actual) | Mar (actual) | Apr | May | Jun | Jul |
 |---|---|---|---|---|---|---|
 | Sales | 280,000 | 300,000 | 320,000 | 380,000 | 400,000 | 360,000 |
@@ -45,6 +46,7 @@ Nile Medical Distributors buys and resells medical consumables to clinics. The t
 Al Safa Hotels operates three hotels on the Red Sea coast. Occupancy varies strongly by season. The housekeeping manager of the main hotel is upset: the monthly report for August shows her department as "on budget", but the general manager says costs are out of control.
 
 **Exhibit 1: Housekeeping department, August**
+
 | | Static budget | Actual |
 |---|---|---|
 | Occupied room nights | 10,000 | 8,500 |
@@ -89,6 +91,7 @@ Gulf Marine Works builds small boats. It is preparing a bid to supply **8 patrol
 
 **Exhibit 2: Bid strategy**
 The sales director estimates the probability of winning the contract at different total bid prices:
+
 | Total bid price for 8 boats | Probability of winning |
 |---|---|
 | $2,000,000 | 70% |
@@ -115,6 +118,7 @@ The sales director estimates the probability of winning the contract at differen
 ## Case 1 solutions
 
 **1.1 Collections**
+
 | | April | May | June |
 |---|---|---|---|
 | Cash sales (20% of current month) | 64,000 | 76,000 | 80,000 |
@@ -124,6 +128,7 @@ The sales director estimates the probability of winning the contract at differen
 
 **1.2 Purchases and payments**
 Purchases = COGS + ending inventory (30% of next month's COGS) – beginning inventory (30% of this month's COGS).
+
 | | March | April | May |
 |---|---|---|---|
 | COGS (65% of sales) | 195,000 | 208,000 | 247,000 |
@@ -134,6 +139,7 @@ Purchases = COGS + ending inventory (30% of next month's COGS) – beginning inv
 Payments (one month later): April **198,900**; May **219,700**; June **250,900**.
 
 **1.3 Cash budget**
+
 | | April | May | June |
 |---|---|---|---|
 | Beginning cash | 45,000 | 63,420 | 44,820 |
@@ -176,6 +182,7 @@ Flexible-budget variance = 285,000 – 273,000 = **$12,000 unfavorable**.
 Total hours = 1,228.25 × 8 = **9,826 hours**.
 
 **3.2**
+
 | | $ |
 |---|---|
 | Direct labor (9,826 × $40) | 393,040 |
@@ -190,6 +197,7 @@ Additional hours for boats 9 to 16 = 16,704.2 – 9,826 = **6,878.2 hours** (30%
 Variable cost of the follow-on order = 6,878.2 × ($40 + $12) + 8 × 150,000 = 357,666 + 1,200,000 = **$1,557,666**.
 
 **3.4**
+
 | Bid price | Contribution if won (price – 1,710,952) | Probability | Expected contribution |
 |---|---|---|---|
 | 2,000,000 | 289,048 | 0.70 | 202,334 |

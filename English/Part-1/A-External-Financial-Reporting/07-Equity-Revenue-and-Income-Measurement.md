@@ -44,6 +44,7 @@ Other components: **accumulated other comprehensive income (AOCI)**, **treasury 
 > The "loss" of $6,000 on the second reissue is absorbed by APIC from the earlier treasury stock transaction. If that APIC had been insufficient, the rest would reduce retained earnings. Net income is not affected at any stage.
 
 ### Cash dividend dates
+
 | Date | Meaning | Entry |
 |---|---|---|
 | **Declaration date** | The board declares the dividend; a legal liability is created | Dr Retained earnings / Cr Dividends payable |
@@ -173,6 +174,7 @@ Otherwise, revenue is recognized **at a point in time**, when control transfers.
 > **If a loss is expected:** if revised total costs exceeded $10,000,000, the **entire expected loss** on the contract is recognized **immediately**.
 
 ### Revenue from various types of transactions
+
 | Transaction | Treatment |
 |---|---|
 | **Right of return** | Recognize revenue for goods not expected to be returned; record a **refund liability** for expected returns and an **asset** (right to recover products) at the former carrying amount less recovery costs |

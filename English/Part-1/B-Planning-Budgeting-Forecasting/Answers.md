@@ -144,6 +144,7 @@
 ---
 
 ## How to use your score
+
 | Score | Meaning | Next step |
 |---|---|---|
 | 51–60 | Exam-ready for this section | Move to the case studies |

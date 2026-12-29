@@ -18,6 +18,7 @@ Planning happens at three levels, and each level feeds the one below it:
 | **Operational** | What must be done this year, month, or week? | Lower management and supervisors | Short term (up to 1 year) | Master budget, schedules, procedures |
 
 ### Vision vs. mission
+
 | | Vision statement | Mission statement |
 |---|---|---|
 | Focus | The **future**: what the organization aspires to **become** | The **present**: why the organization **exists** and what it does now |

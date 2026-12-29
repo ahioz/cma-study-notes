@@ -17,12 +17,14 @@ Free, complete study material for the **CMA (Certified Management Accountant)** 
 - **Two languages.** A complete English version, plus a complete Arabic version for candidates who understand better in Arabic. The English terms stay next to the Arabic, because the exam is in English.
 
 ### The exam at a glance
+
 | | Part 1: Financial Planning, Performance, and Analytics | Part 2: Strategic Financial Management |
 |---|---|---|
 | Format | 100 multiple-choice questions + case-based questions | 100 multiple-choice questions + case-based questions |
 | Duration | 4 hours | 4 hours |
 
 ### Part 1: Financial Planning, Performance, and Analytics
+
 | Section | Weight | Download (English) | Download (Arabic) | Read online |
 |---|---|---|---|---|
 | A. External Financial Reporting Decisions | 15% | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/A-External-Financial-Reporting/PDF/00-Complete-Section-EN.pdf) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/A-External-Financial-Reporting/PDF/00-Complete-Section-AR.pdf) | [English](English/Part-1/A-External-Financial-Reporting) · [عربي](Arabic/Part-1/A-External-Financial-Reporting) |
@@ -33,6 +35,7 @@ Free, complete study material for the **CMA (Certified Management Accountant)** 
 | F. Technology and Analytics | 15% | Coming soon | قريبًا | [English](English/Part-1/F-Technology-and-Analytics) · [عربي](Arabic/Part-1/F-Technology-and-Analytics) |
 
 ### Part 2: Strategic Financial Management
+
 | Section | Weight | Download (English) | Download (Arabic) | Read online |
 |---|---|---|---|---|
 | A. Financial Statement Analysis | 20% | Coming soon | قريبًا | [English](English/Part-2/A-Financial-Statement-Analysis) · [عربي](Arabic/Part-2/A-Financial-Statement-Analysis) |
@@ -46,6 +49,7 @@ Free, complete study material for the **CMA (Certified Management Accountant)** 
 Every section is also available as a formatted PDF (English and Arabic) that you can read offline or print. Use the **Download** columns in the tables above. A PDF is added as soon as its section is complete.
 
 ### What is inside each section
+
 | File | Content |
 |---|---|
 | `README.md` | Section overview, file index, and the LOS coverage map |
@@ -83,6 +87,7 @@ Prepared by **Ahmed Hamdy**, Finance Manager · [LinkedIn](https://www.linkedin.
 كل قسم متاح أيضًا كملف PDF منسق (بالإنجليزية والعربية) للقراءة دون إنترنت أو للطباعة. استخدم أعمدة **Download** في الجداول بالجزء الإنجليزي أعلاه. ويُضاف ملف PDF لكل قسم بمجرد اكتماله.
 
 ### محتوى كل قسم
+
 | الملف | المحتوى |
 |---|---|
 | `README.md` | نظرة عامة على القسم، وفهرس الملفات، وجدول تغطية أهداف التعلم |

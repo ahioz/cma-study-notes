@@ -126,6 +126,7 @@ The content elements are framed as **questions**. They are linked, not stand-alo
 ## 3.6 Benefits and challenges of adopting integrated reporting (LOS A.1.p)
 
 ### Benefits
+
 | For the organization | For investors and other stakeholders |
 |---|---|
 | Encourages **integrated thinking** and breaks down silos between finance, operations, sustainability, and HR | One concise picture of value creation instead of many separate reports |

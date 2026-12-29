@@ -30,6 +30,7 @@ The Markdown files below are for reading online. To keep or print the material, 
 
 
 
+
 **Exam weight: 15% of Part 1** · Coverage levels A, B, and C
 
 [← Back to the main page](../../../README.md)
@@ -57,6 +58,7 @@ This section tests whether you understand how external financial statements are 
 Every Learning Outcome Statement for this section and where it is explained.
 
 ### A.1 Financial statements
+
 | LOS | Short description | Where |
 |---|---|---|
 | A.1.a | Users of the financial statements and their needs | Topic 1, §1.2 |
@@ -77,6 +79,7 @@ Every Learning Outcome Statement for this section and where it is explained.
 | A.1.p | Benefits and challenges of integrated reporting | Topic 3, §3.6 |
 
 ### A.2 Recognition, measurement, valuation, and disclosure
+
 | LOS | Short description | Where |
 |---|---|---|
 | A.2.a | Timing of receivables recognition; allowance for credit losses | Topic 4, §4.1–4.2 |

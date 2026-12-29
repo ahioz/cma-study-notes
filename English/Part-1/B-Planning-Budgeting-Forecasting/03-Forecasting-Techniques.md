@@ -116,6 +116,7 @@ A **learning curve** describes how the time (and therefore labor cost) required 
 The learning curve is expressed as a **percentage (the learning rate)**: with an 80% learning curve, every time **cumulative output doubles**, the relevant time measure falls to 80% of its previous value (a 20% reduction).
 
 Two models exist:
+
 | Model | What falls to the learning rate at each doubling | Exam relevance |
 |---|---|---|
 | **Cumulative average-time model** | The **cumulative average time per unit** for all units produced so far | **Required** by the CMA LOS (B.3.e) |
@@ -213,6 +214,7 @@ Probabilities can be applied to **cash flow** estimates to produce expected cash
 > A budget for collections, or a capital budgeting analysis (Part 2), could use $290,000 as the expected year-1 inflow, while also reporting the range to show risk.
 
 ### Benefits and shortcomings of expected value (LOS B.3.h)
+
 | Benefits | Shortcomings |
 |---|---|
 | Combines all possible outcomes and their likelihoods into **one number** for comparing alternatives | **Probabilities are subjective** estimates and may be unreliable |

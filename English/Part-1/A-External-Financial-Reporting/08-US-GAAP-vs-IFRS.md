@@ -62,6 +62,7 @@ Other employee benefits (short-term absences, termination benefits) are broadly 
 ## 8.3 (ii) Intangible assets: development costs and revaluation
 
 ### Research and development
+
 | | U.S. GAAP (ASC 730) | IFRS (IAS 38) |
 |---|---|---|
 | **Research** costs | Expensed | Expensed |
@@ -85,6 +86,7 @@ Other employee benefits (short-term absences, termination benefits) are broadly 
 > IFRS reports higher 2025 profit and higher assets; U.S. GAAP reports higher amortization-free profits in later years.
 
 ### Revaluation of intangible assets
+
 | | U.S. GAAP | IFRS |
 |---|---|---|
 | Measurement after recognition | **Cost model only**: cost less amortization and impairment | **Cost model** or **revaluation model** |
@@ -129,6 +131,7 @@ Other employee benefits (short-term absences, termination benefits) are broadly 
 ## 8.6 (v) Long-lived assets: revaluation, depreciation, and capitalization of borrowing costs
 
 ### Revaluation
+
 | | U.S. GAAP (ASC 360) | IFRS (IAS 16) |
 |---|---|---|
 | Measurement model for PP&E | **Cost model only** (except impairment write-downs) | **Cost model or revaluation model**, chosen by **class** of assets (e.g., all land and buildings) |
@@ -149,6 +152,7 @@ Other employee benefits (short-term absences, termination benefits) are broadly 
 > Under U.S. GAAP, the land stays at $500,000 cost throughout unless it is impaired; an impairment would not be reversed.
 
 ### Depreciation
+
 | | U.S. GAAP | IFRS |
 |---|---|---|
 | **Component depreciation** | Permitted, rarely used | **Required**: each part of an item with a cost significant to the total and a different useful life is depreciated separately (e.g., an aircraft's engines, cabin, and frame) |

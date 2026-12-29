@@ -195,6 +195,7 @@ Methods to separate mixed costs:
 ## 5.6 The cost of goods sold budget and ending inventory (LOS B.5.m)
 
 ### Unit product cost (absorption costing)
+
 | Input | Quantity | Cost | Per unit |
 |---|---|---|---|
 | Direct materials | 3 kg | $4 per kg | $12 |
@@ -231,6 +232,7 @@ Contribution margin ratio = Unit CM ÷ Selling price
 ```
 
 For Hijaz:
+
 | Per unit | $ |
 |---|---|
 | Selling price | 60.00 |
@@ -372,6 +374,7 @@ Policies change the **timing** of cash flows (and sometimes the amounts):
 > Tax paid during the year was $120,000, so income tax payable at year-end is **$1,750**.
 
 **Contribution-format version (for internal decisions):**
+
 | | $ |
 |---|---|
 | Sales | 2,340,000 |

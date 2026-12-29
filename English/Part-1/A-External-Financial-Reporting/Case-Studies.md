@@ -11,6 +11,7 @@ From 2026, the CMA exam uses **case-based questions (CBQs)** instead of essays. 
 Ramla Foods produces packaged snacks. The CFO asks you to prepare the 2025 statement of cash flows for the board and to answer questions from a lender.
 
 **Exhibit 1: Income statement for 2025 ($000)**
+
 | | $000 |
 |---|---|
 | Sales | 4,000 |
@@ -25,6 +26,7 @@ Ramla Foods produces packaged snacks. The CFO asks you to prepare the 2025 state
 | **Net income** | **360** |
 
 **Exhibit 2: Changes in balance sheet accounts during 2025 ($000)**
+
 | Account | Change |
 |---|---|
 | Accounts receivable | +80 |
@@ -71,6 +73,7 @@ Horizon Diagnostics sells and services medical imaging equipment. It reports und
 
 **Exhibit 1: A contract signed on 1 October 2025**
 Horizon sold a hospital an imaging machine, installation, and 3 years of maintenance for a total of **$1,350,000**, paid on signing.
+
 | Item | Standalone selling price | Timing |
 |---|---|---|
 | Imaging machine | $1,200,000 | Delivered and control transferred on 1 October 2025 |
@@ -84,6 +87,7 @@ On 1 January 2025, Horizon leased an office building for 5 years with annual pay
 
 **Exhibit 3: Impairment indicator**
 New technology has reduced demand for Horizon's older rental scanner fleet (an asset group / cash-generating unit). At 31 December 2025:
+
 | | $ |
 |---|---|
 | Carrying amount | 900,000 |
@@ -163,6 +167,7 @@ Al Madina Group is a manufacturer that expanded through two investments on 1 Jan
 ## Case 1 solutions
 
 **1.1 Operating cash flow ($000)**
+
 | | |
 |---|---|
 | Net income | 360 |
@@ -198,6 +203,7 @@ Al Madina Group is a manufacturer that expanded through two investments on 1 Jan
 ## Case 2 solutions
 
 **2.1** Total standalone selling prices = 1,500,000. Ratio = 1,350,000 ÷ 1,500,000 = 0.9.
+
 | Performance obligation | Allocation |
 |---|---|
 | Machine | 1,200,000 × 0.9 = **$1,080,000** |
@@ -234,6 +240,7 @@ Goodwill = 1,860,000 + 600,000 – 2,360,000 = **$100,000**.
 The sale is **upstream** (subsidiary to parent), so the elimination is shared between the parent's shareholders (75%) and the NCI (25%).
 
 **3.3**
+
 | | $ |
 |---|---|
 | Fajr's net income in its own books | 400,000 |

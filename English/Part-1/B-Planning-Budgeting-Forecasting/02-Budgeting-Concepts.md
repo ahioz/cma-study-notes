@@ -77,6 +77,7 @@ Resources (money, people, capacity) are limited. The budget decides who gets the
 - Comparing alternative uses of funds (e.g., capital budgeting for long-term investments).
 
 ### Time frames for different budgets
+
 | Budget | Typical time frame |
 |---|---|
 | Strategic plan / long-range financial plan | 3 to 5 years or longer |
@@ -91,6 +92,7 @@ Shorter periods are needed for items that change quickly or need tight control (
 ## 2.7 Who should participate, and the role of top management (LOS B.2.j, B.2.k)
 
 ### Approaches to setting budgets
+
 | Approach | How it works | Advantages | Disadvantages |
 |---|---|---|---|
 | **Top-down (authoritative, imposed)** | Top management sets the budget and hands it down | Fast; consistent with strategy; less budgetary slack; uses top management's broader view | Low motivation and commitment; ignores local knowledge; may set unrealistic targets |
@@ -119,6 +121,7 @@ Standard cost per unit = Standard quantity of input per unit × Standard price p
 **Standard cost vs. budget:** a standard is a **per-unit** amount; a budget is a **total** amount for a period. Budgeted materials cost = standard materials cost per unit × budgeted units.
 
 ### Ideal vs. currently attainable standards (LOS B.2.m)
+
 | | Ideal (theoretical) standards | Currently attainable (practical) standards |
 |---|---|---|
 | Assumption | Perfect conditions: no waste, no machine breakdowns, no idle time, workers at peak efficiency at all times | Efficient but normal conditions: allow for normal waste, normal downtime, rest breaks, and setup time |
@@ -130,6 +133,7 @@ Standard cost per unit = Standard quantity of input per unit × Standard price p
 Most organizations use **currently attainable** standards for budgeting and control.
 
 ### Authoritative vs. participative standards (LOS B.2.n)
+
 | | Authoritative standards | Participative standards |
 |---|---|---|
 | Set by | Management or engineers, without input from workers | Developed jointly with the employees who must meet them |
@@ -162,6 +166,7 @@ Most organizations use **currently attainable** standards for budgeting and cont
 > **Standard labor cost per box:** 1.75 × 25 = **$43.75**.
 
 ### Techniques for setting standards (LOS B.2.p)
+
 | Technique | Description | Strengths | Weaknesses |
 |---|---|---|---|
 | **Activity analysis (engineering approach)** | Identify, describe, and evaluate every activity needed to complete a unit, using engineers, time-and-motion studies, and process mapping | Most thorough and accurate; does not build past inefficiencies into the standard | Expensive and time-consuming |

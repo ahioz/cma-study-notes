@@ -183,6 +183,7 @@ B ignores the surplus. C exceeds the surplus. D: the question is about IFRS, whi
 ---
 
 ## How to use your score
+
 | Score | Meaning | Next step |
 |---|---|---|
 | 46–54 | Exam-ready for this section | Move to the case studies |

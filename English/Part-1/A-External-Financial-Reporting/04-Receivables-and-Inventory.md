@@ -34,6 +34,7 @@ Receivables are reported at **net realizable value**: gross receivables minus an
 IFRS 9 also uses an **expected credit loss** model. For general financial assets it uses a three-stage approach (12-month expected losses until credit risk increases significantly, then lifetime losses). For **trade receivables without a significant financing component**, IFRS 9 requires the **simplified approach**: lifetime expected credit losses from initial recognition, which is similar in practice to CECL.
 
 ### Two classic estimation approaches
+
 | Approach | Basis | Focus | What you calculate |
 |---|---|---|---|
 | **Percentage-of-sales** (income statement approach) | A percentage of credit sales for the period | Matching bad debt expense with revenue | **Bad debt expense** directly; the allowance is whatever results |
@@ -60,6 +61,7 @@ Under CECL, the balance sheet approach (estimating the required allowance) is th
 > **Trap:** if the unadjusted allowance had a **debit** balance of $1,000 (more write-offs than expected), the expense would be 13,700 + 1,000 = $14,700.
 
 ### Write-offs and recoveries under the allowance method
+
 | Event | Entry | Effect on net receivables | Effect on income |
 |---|---|---|---|
 | Write off a specific customer's balance of $3,000 | Dr Allowance 3,000 / Cr Accounts receivable 3,000 | **None** (both gross receivables and the allowance fall by 3,000) | None |
@@ -88,6 +90,7 @@ A transfer of receivables is accounted for as a **sale** only if the transferor 
 If any condition fails, the transfer is a **secured borrowing**: the receivables stay on the books and a liability is recorded.
 
 ### With recourse vs. without recourse
+
 | | Without recourse | With recourse |
 |---|---|---|
 | Who bears the risk of customers not paying? | The factor | The seller (it must reimburse the factor for uncollectible accounts) |
