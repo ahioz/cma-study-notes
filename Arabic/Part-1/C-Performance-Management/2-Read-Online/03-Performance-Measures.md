@@ -215,15 +215,17 @@ RI = Operating income – (Required rate of return × Invested capital)
 
 > **مثال 3.6: خريطة استراتيجية لشركة طيران اقتصادي (مبسطة)**
 > ```
-> FINANCIAL            Higher profit  ◄──  Lower cost per seat  +  More revenue
->                                                ▲                      ▲
-> CUSTOMER             Low fares  ◄──────────────┘      On-time flights, more customers
->                                                              ▲
-> INTERNAL PROCESS     Fast aircraft turnaround (less ground time) ──────┘
->                                    ▲
+> FINANCIAL            More revenue     +     Lower cost per seat  ──►  Higher profit
+>                            ▲                         ▲
+> CUSTOMER             More customers                  │
+>                            ▲                         │
+>                      Low fares, on-time flights      │
+>                            ▲                         │
+> INTERNAL PROCESS     Fast aircraft turnaround (less ground time, fewer planes needed)
+>                            ▲
 > LEARNING & GROWTH    Trained, motivated ground crew; aligned incentives
 > ```
-> (المالي: تكلفة أقل للمقعد + إيراد أكثر ← ربح أعلى؛ العملاء: أسعار منخفضة، ورحلات في موعدها، وعملاء أكثر؛ العمليات الداخلية: سرعة تجهيز الطائرة بين الرحلات؛ التعلم والنمو: طاقم أرضي مدرب ومتحمس وحوافز متوافقة.)
+> (تُقرأ الخريطة من الأسفل إلى الأعلى: التعلم والنمو: طاقم أرضي مدرب ومتحمس وحوافز متوافقة ← العمليات الداخلية: سرعة تجهيز الطائرة بين الرحلات (وقت أقل على الأرض وطائرات أقل) ← تكلفة أقل للمقعد (المالي)، وكذلك ← العملاء: أسعار منخفضة ورحلات في موعدها ← عملاء أكثر ← إيراد أكثر (المالي)؛ والمالي: إيراد أكثر + تكلفة أقل للمقعد ← ربح أعلى.)
 > المقاييس: ساعات تدريب الطاقم الأرضي ← وقت تجهيز الطائرة (بالدقائق) ← نسبة الإقلاع في الموعد وعدد الركاب ← الإيراد وتكلفة المقعد ← هامش التشغيل.
 
 **دور خريطة الاستراتيجية:** توضح الاستراتيجية وتبلغها، وتضمن ارتباط مقاييس البطاقة، وتحدد المحركات الحرجة، وتساعد على اختبار صحة العلاقات المفترضة (إذا زاد التدريب ولم يتحسن وقت التجهيز، يجب مراجعة منطق الاستراتيجية).

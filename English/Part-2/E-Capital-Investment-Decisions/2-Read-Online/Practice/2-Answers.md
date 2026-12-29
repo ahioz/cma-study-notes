@@ -42,7 +42,7 @@
 
 **12. A.** Higher risk requires a higher required return. *Why not the others:* B appropriate only for average-risk projects; C for less risky projects; D irrelevant.
 
-**13. A.** 40,000 × 2.4869 – 100,000 = **–$526** → reject. *Why not the others:* B uses undiscounted cash flows; C is the PV of the inflows; D reverses the sign.
+**13. A.** 40,000 × 2.48685 – 100,000 = **–$526** → reject. *Why not the others:* B uses undiscounted cash flows; C is the PV of the inflows; D reverses the sign.
 
 **14. B.** 30,000 × 3.7908 – 100,000 = **$13,724**. *Why not the others:* A uses undiscounted cash flows; C is the PV of the inflows; D applies 10% to one year's cash flow.
 

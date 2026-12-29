@@ -26,7 +26,7 @@ The **Sarbanes-Oxley Act of 2002** was passed in the United States after major a
 | **409** | **Real-time disclosure** of material changes in financial condition or operations |
 | **802** | Criminal penalties (up to 20 years) for **destroying, altering, or falsifying records** to obstruct investigations; auditors must keep audit workpapers (seven years under the SEC rule) |
 | **806** | Protection for **whistleblowers** who report fraud |
-| **906** | **Criminal penalties** for knowingly certifying false financial reports (fines up to $5 million and prison up to 20 years for willful violations) |
+| **906** | **Criminal penalties** for certifying false financial reports: knowing violations up to $1 million and 10 years in prison; willful violations up to $5 million and 20 years |
 
 **Effects of SOX:** stronger internal control documentation and testing, more independent audit committees, greater accountability of executives, higher compliance costs (especially in the early years), and a model for similar rules in other countries.
 

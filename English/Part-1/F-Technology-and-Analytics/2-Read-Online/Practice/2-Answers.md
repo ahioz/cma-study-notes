@@ -57,7 +57,7 @@
 
 **18. A.** Penetration tests try to exploit weaknesses; vulnerability scans identify potential weaknesses (B, C).
 
-**19. C.** Feasibility is assessed in planning, before analysis and design.
+**19. C.** In the expanded SDLC used in the notes, feasibility is assessed in the planning and feasibility phase, before detailed requirements analysis and design. Under the IMA LOS wording, this work falls within **systems analysis**. If an exam option says 'systems analysis' and none says 'planning', choose systems analysis.
 
 **20. B.** Running old and new systems in parallel allows comparison and fallback; it is the safest and most expensive. A is the riskiest.
 

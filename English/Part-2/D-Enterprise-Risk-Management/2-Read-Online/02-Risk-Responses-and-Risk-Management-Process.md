@@ -10,7 +10,7 @@
 | Response | Meaning | Examples | When suitable |
 |---|---|---|---|
 | **Avoid** | Stop or do not start the activity that creates the risk | Exit a high-risk market, cancel a project, discontinue a dangerous product | Risk exceeds appetite and cannot be reduced at acceptable cost; benefits are small |
-| **Retain (accept)** | Keep the risk and bear any loss, consciously | Self-insurance, deductibles, budgeting for small expected losses | Low impact or low probability; cost of other responses exceeds benefit; company has capital to absorb losses |
+| **Retain (accept)** | Keep the risk and bear any loss, consciously | Self-insurance, deductibles, budgeting for small expected losses | Low impact (small, frequent losses), or low probability where the impact is affordable; cost of other responses exceeds benefit; company has capital to absorb losses. Not for low-probability, catastrophic risks (transfer those) |
 | **Reduce (mitigate)** | Lower the likelihood and/or impact | Internal controls, safety programs, maintenance, diversification, backup systems, training, hedging part of an exposure | Risk is significant but the activity is valuable |
 | **Transfer (share)** | Shift part or all of the financial consequences to another party | Insurance, derivatives hedges, outsourcing, contractual indemnities, joint ventures, non-recourse debt | Risk is significant and another party can bear it more efficiently |
 | **Exploit (pursue)** | Take on more of a risk to capture an opportunity | Enter a new market early, invest in a new technology, take a larger position where the company has a competitive advantage | The company has the capability and capacity to manage the risk and the expected reward is attractive |

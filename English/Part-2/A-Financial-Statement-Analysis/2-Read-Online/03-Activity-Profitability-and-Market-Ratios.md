@@ -13,11 +13,11 @@ Activity ratios measure how efficiently a company uses its assets and manages wo
 
 | Ratio | Formula |
 |---|---|
-| **Accounts receivable turnover** | Net credit sales ÷ Average accounts receivable |
+| **Accounts receivable turnover** | Credit sales ÷ Average **gross** accounts receivable (IMA definition: receivables before the allowance for doubtful accounts; use gross receivables when the question gives the allowance, and net receivables only if that is all you are given) |
 | **Days sales outstanding (DSO, average collection period)** | 365 ÷ Receivables turnover (or Average receivables ÷ Average daily credit sales) |
 | **Inventory turnover** | Cost of goods sold ÷ Average inventory |
 | **Days sales in inventory (DSI, days inventory)** | 365 ÷ Inventory turnover |
-| **Accounts payable turnover** | Purchases ÷ Average accounts payable (COGS is sometimes used when purchases are not available) |
+| **Accounts payable turnover** | **Credit** purchases ÷ Average accounts payable (IMA definition; some analysts use COGS when purchases are not available, but the exam formula uses credit purchases) |
 | **Days purchases in accounts payable (DPO)** | 365 ÷ Payables turnover |
 
 Purchases = COGS + Ending inventory – Beginning inventory.
@@ -26,6 +26,8 @@ Purchases = COGS + Ending inventory – Beginning inventory.
 > - Average receivables = (480 + 620) ÷ 2 = 550 → Receivables turnover = 7,200 ÷ 550 = **13.1 times**; DSO = 365 ÷ 13.09 = **27.9 days**
 > - Average inventory = (640 + 860) ÷ 2 = 750 → Inventory turnover = 4,824 ÷ 750 = **6.4 times**; DSI = 365 ÷ 6.43 = **56.7 days**
 > - Purchases = 4,824 + 860 – 640 = 5,044; average payables = (420 + 560) ÷ 2 = 490 → Payables turnover = 5,044 ÷ 490 = **10.3 times**; DPO = 365 ÷ 10.29 = **35.5 days**
+>
+> (Najd reports only net receivables and its purchases are assumed to be on credit, so net receivables and total purchases are used here.)
 >
 > Using year-end balances only, DSO would be 620 ÷ (7,200 ÷ 365) = 31.4 days, showing the deterioration at year end more clearly.
 
@@ -41,7 +43,7 @@ Purchases = COGS + Ending inventory – Beginning inventory.
 
 > **Example 3.2: Cycles (Najd Industrial, 2026)**
 > - Operating cycle = 56.7 + 27.9 = **84.6 days**
-> - Cash conversion cycle = 84.6 – 35.5 = **49.2 days**
+> - Cash conversion cycle = 84.6 – 35.5 ≈ **49.1 days** (49.2 using unrounded figures)
 >
 > Each day of the cash cycle ties up about 4,824 ÷ 365 ≈ $13,200 of cost (or 7,200 ÷ 365 ≈ $19,700 of sales). Cutting the cycle by 10 days, through faster collection, leaner inventory, or longer supplier terms, would free roughly $130,000 to $200,000 of cash.
 
@@ -65,9 +67,9 @@ Higher turnover means more sales generated per dollar of assets. Turnover is inf
 | **Net profit margin** | Net income ÷ Net sales | 7.55% | **7.0%** |
 | **EBITDA margin** | (EBIT + Depreciation and amortization) ÷ Net sales | 950 ÷ 6,000 = 15.8% | 1,080 ÷ 7,200 = **15.0%** |
 | **Return on assets (ROA)** | Net income ÷ Average total assets | — | 504 ÷ 4,150 = **12.1%** |
-| **Return on equity (ROE)** | Net income ÷ Average common equity | — | 504 ÷ 2,075 = **24.3%** |
+| **Return on equity (ROE)** | Net income ÷ Average equity (IMA definition) | — | 504 ÷ 2,075 = **24.3%** |
 
-(If there are preferred shares, ROE for common shareholders = (Net income – Preferred dividends) ÷ Average common equity. Some analysts compute ROA with net income + after-tax interest to measure the return on all capital regardless of financing; see Topic 4.)
+(Some analysts compute a **common-shareholder ROE** = (Net income – Preferred dividends) ÷ Average common equity; on the CMA exam, use net income ÷ average total equity unless the question asks for the return to common shareholders. Some analysts compute ROA with net income + after-tax interest to measure the return on all capital regardless of financing; see Topic 4.)
 
 **EBITDA** (earnings before interest, taxes, depreciation, and amortization) approximates operating cash generation and is used to compare companies with different capital structures, tax situations, and depreciation policies. It is **not** a GAAP measure and ignores the cost of replacing assets, working capital needs, interest, and taxes.
 
@@ -179,7 +181,7 @@ No single ratio tells the whole story. Analysts combine ratios from all categori
 > | ROE (year-end equity) | 23.2% | 22.9% | 18.0% |
 >
 > **Assessment:**
-> - **Profitability** remains above the industry, although margins are falling.
+> - **Profitability** (net margin and ROE) remains above the industry, but the gross margin has fallen below the industry median (33.0% vs. 34.0%).
 > - **Liquidity** has weakened below industry levels, mainly because of inventory build-up (DSI well above the industry) and short-term borrowing.
 > - **Leverage** is somewhat above the industry; coverage is still adequate.
 > - **Overall:** a profitable, growing company whose working capital management is lagging its growth. Recommendations: reduce inventory, enforce credit terms, refinance short-term notes with long-term debt or equity, and investigate the margin decline. A lender would likely lend but may require covenants on the current ratio and debt-to-equity.
@@ -190,10 +192,10 @@ No single ratio tells the whole story. Analysts combine ratios from all categori
 
 ## 3.11 Exam traps
 
-1. Receivables turnover uses **credit sales**; inventory turnover uses **cost of goods sold**; payables turnover uses **purchases**.
+1. Receivables turnover uses **credit sales** and average **gross** receivables; inventory turnover uses **cost of goods sold**; payables turnover uses **credit purchases**.
 2. Cash conversion cycle = DSI + DSO – **DPO**; operating cycle = DSI + DSO.
 3. Use **average** balances for turnover ratios when available; state your basis.
-4. **ROE = ROA × equity multiplier**; ROE for common shareholders subtracts preferred dividends.
+4. **ROE = net income ÷ average equity = ROA × equity multiplier** (IMA definition); a common-shareholder ROE, which subtracts preferred dividends, is an alternative.
 5. P/E = price ÷ EPS; earnings yield = EPS ÷ price (its inverse).
 6. Stock splits and stock dividends are applied **retroactively** in weighted-average shares.
 7. Diluted EPS: add back **after-tax** interest on convertible bonds; use the **treasury stock method** for options; exclude **antidilutive** securities.

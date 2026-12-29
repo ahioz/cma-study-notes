@@ -112,7 +112,7 @@ Generally considered stricter than the FCPA:
 - Covers bribery of **private parties** as well as public officials.
 - **No exception for facilitation payments.**
 - The only defense to the corporate offense is having **adequate procedures** to prevent bribery (risk assessment, top-level commitment, due diligence, communication and training, monitoring).
-- The failure-to-prevent offense applies to any organization that carries on business (or part of a business) in the UK, wherever the bribery occurs and whoever commits it; the other offenses apply to acts in the UK or by persons with a close connection to the UK (e.g., British citizens, UK residents, UK-incorporated bodies).
+- The failure-to-prevent offense applies to any organization incorporated or formed in the UK (wherever it does business), and to any other organization that carries on business (or part of a business) in the UK, wherever the bribery occurs and whoever commits it; the other offenses apply to acts in the UK or by persons with a close connection to the UK (e.g., British citizens, UK residents, UK-incorporated bodies).
 
 | | FCPA | UK Bribery Act |
 |---|---|---|

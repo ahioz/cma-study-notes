@@ -60,8 +60,8 @@ Users use it to assess:
 
 | Element | Definition (simplified) | Typical classification |
 |---|---|---|
-| Asset | A present economic resource controlled by the entity as a result of past events, expected to produce future economic benefits | **Current:** cash and equivalents, short-term investments, receivables, inventory, prepaid expenses. **Noncurrent:** long-term investments, property, plant and equipment (PP&E), intangible assets, goodwill, deferred tax assets, right-of-use assets |
-| Liability | A present obligation arising from past events, expected to result in an outflow of resources | **Current:** accounts payable, accrued expenses, short-term notes, current portion of long-term debt, income tax payable, unearned revenue. **Noncurrent:** bonds payable, long-term notes, lease liabilities, deferred tax liabilities, pension obligations |
+| Asset | A present economic resource (a right that has the potential to produce economic benefits) controlled by the entity as a result of past events | **Current:** cash and equivalents, short-term investments, receivables, inventory, prepaid expenses. **Noncurrent:** long-term investments, property, plant and equipment (PP&E), intangible assets, goodwill, deferred tax assets, right-of-use assets |
+| Liability | A present obligation of the entity to transfer an economic resource as a result of past events | **Current:** accounts payable, accrued expenses, short-term notes, current portion of long-term debt, income tax payable, unearned revenue. **Noncurrent:** bonds payable, long-term notes, lease liabilities, deferred tax liabilities, pension obligations |
 | Equity | The residual interest in assets after deducting liabilities | Common stock (par), additional paid-in capital, retained earnings, accumulated other comprehensive income (AOCI), treasury stock (deducted), noncontrolling interest |
 
 **Current vs. noncurrent.** An asset is current if it is expected to be converted to cash, sold, or consumed within **one year or the operating cycle, whichever is longer**. A liability is current if it is expected to be settled within that same period, normally using current assets.

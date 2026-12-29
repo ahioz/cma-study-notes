@@ -113,7 +113,7 @@
 
 **45. C.** CM lost 80,000 – fixed costs avoided 50,000 = **$30,000** decrease. *Why not the others:* A assumes allocated costs disappear; B ignores avoidable fixed costs; D counts only the $45,000 of allocated common costs as a saving and ignores the CM lost and the avoidable fixed costs.
 
-**46. A.** CM per machine hour: A $10, B $15, C **$18**. *Why not the others:* B has the highest CM per unit but the lowest CM per hour; C ranks second per hour; D CM per hour differs.
+**46. A.** CM per machine hour: A $10, B $15, C **$18**. *Why not the others:* B (product A) has the highest CM per unit ($40) but the lowest CM per hour ($10); C (product B) ranks second per hour ($15); D CM per hour differs.
 
 **47. C.** C: 300 h, $5,400; B: 400 h, $6,000; A: remaining 300 h ÷ 4 = 75 units, $3,000; total **$14,400**. *Why not the others:* A assumes all demand can be met, which needs 1,500 hours; B produces A before B; D uses all hours for C, beyond its demand.
 

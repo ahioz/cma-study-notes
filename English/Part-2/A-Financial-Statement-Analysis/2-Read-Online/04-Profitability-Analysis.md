@@ -18,6 +18,8 @@ ROA and ROE are among the most widely used measures, but sources compute them **
 | **Return for ROE** | Net income; net income available to common shareholders (after preferred dividends); income from continuing operations | Common-shareholder ROE subtracts preferred dividends |
 | **Equity** | Total equity; common equity only (excluding preferred stock and non-controlling interests); beginning, ending, or average equity | Must match the numerator: if preferred dividends are deducted, use common equity only |
 
+**The CMA exam's definitions (IMA ratio definitions):** ROA = Net income ÷ Average total assets; ROE = Net income ÷ Average equity. The other definitions above are alternatives you may meet in analysis; use them on the exam only when the question asks for them.
+
 > **Example 4.1: Different ROA figures for Najd Industrial (2026)**
 >
 > | Definition | Calculation | Result |
@@ -147,7 +149,9 @@ At Najd Industrial, the gross margin fell 2.0 points, the SG&A ratio improved ab
 
 ## 4.7 Variation analysis (LOS A.3.i)
 
-**Variation analysis** compares actual results with a benchmark (prior period, budget, forecast, competitor, or industry) and explains the **causes** of the difference:
+In the CMA LOS, **variation analysis** means measuring the **percentage change over time** in revenues, costs, margins, and income (percentage change = (current – prior) ÷ prior, as in Topic 1, Example 1.3) and explaining the causes.
+
+To explain the variation, analysts also compare actual results with other benchmarks (budget, forecast, competitor, or industry) and work through these steps:
 1. Identify the difference (amount and percentage) for revenue, costs, margins, and income.
 2. Break it into components: volume, price, cost, mix (as in Example 4.4), efficiency, and one-time items.
 3. Separate **controllable** from **uncontrollable** causes and **recurring** from **non-recurring** items.
@@ -161,14 +165,16 @@ The **sustainable equity growth rate** is the maximum rate at which a company ca
 
 **Sustainable growth rate (g) = ROE × Retention ratio**, where retention ratio (b) = 1 – Dividend payout ratio
 
-ROE in this formula is usually based on **beginning-of-year equity**.
+**On the CMA exam, use the IMA definition:** IMA's CMA ratio definitions give g = (1 – Dividend payout ratio) × ROE, with ROE = Net income ÷ **average** equity. Use ROE as the question gives it; if you must compute it yourself, use average equity unless the question says otherwise. (Some textbooks use beginning-of-year equity instead; that version makes g equal the actual growth of equity from retained earnings.)
 
 > **Example 4.5: Sustainable growth (Najd Industrial, 2026)**
-> ROE on beginning equity = 504 ÷ 1,950 = 25.85%
-> Retention ratio = (504 – 254) ÷ 504 = 49.6%
-> g = 25.85% × 49.6% = **12.8%**
+> ROE (IMA definition, average equity) = 504 ÷ ((1,950 + 2,200) ÷ 2) = 504 ÷ 2,075 = 24.29%
+> Retention ratio = (504 – 254) ÷ 504 = 49.60%
+> g = 24.29% × 49.60% = **12.05%**
 >
-> Check: equity grew by retained earnings of 250 ÷ 1,950 = 12.8%. But sales grew 20% in 2026. Growing faster than the sustainable rate requires **more leverage** (as Najd did, with debt-to-equity rising from 0.95 to 1.05), **new equity**, a **lower payout**, or **better margins or asset turnover**. Without changes, the company cannot keep growing at 20% without its leverage rising every year.
+> (Textbook alternative on beginning equity: ROE = 504 ÷ 1,950 = 25.85% → g = 25.85% × 49.6% = 12.8%, which equals the actual growth of equity from retained earnings: 250 ÷ 1,950 = 12.8%.)
+>
+> Either way, sales grew 20% in 2026, far above the sustainable rate. Growing faster than the sustainable rate requires **more leverage** (as Najd did, with debt-to-equity rising from 0.95 to 1.05), **new equity**, a **lower payout**, or **better margins or asset turnover**. Without changes, the company cannot keep growing at 20% without its leverage rising every year.
 
 The sustainable growth rate can be expressed with the DuPont factors: g = Net margin × Asset turnover × Equity multiplier × Retention ratio, showing the four levers management can pull.
 

@@ -13,7 +13,7 @@
 | 📄 | **حمّل موضوعًا واحدًا** | الجدول أدناه |
 | 📖 | **اقرأ أونلاين** دون تحميل | [افتح الموضوعات](2-Read-Online) |
 
-تريد الجزء الثاني كله في ملف واحد؟ [⬇ حمّل الجزء الثاني كاملًا](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/CMA-Part-2-Complete-AR.pdf) (382 صفحة)
+تريد الجزء الثاني كله في ملف واحد؟ [⬇ حمّل الجزء الثاني كاملًا](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/CMA-Part-2-Complete-AR.pdf) (385 صفحة)
 
 ### ملف لكل موضوع
 

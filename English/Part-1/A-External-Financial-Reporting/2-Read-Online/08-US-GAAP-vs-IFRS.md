@@ -8,7 +8,7 @@
 ## 8.1 Background
 
 - **U.S. GAAP** is issued by the **FASB** and codified in the Accounting Standards Codification (ASC). It is required for U.S. public companies (SEC registrants) and widely used by U.S. private companies.
-- **IFRS** is issued by the **IASB** (part of the IFRS Foundation) and is required or permitted in more than 140 jurisdictions, including the EU, the UK, Saudi Arabia (IFRS as endorsed by SOCPA), the UAE, and most of Asia, Africa, and Latin America. Some countries, such as Egypt, use national standards based on IFRS (Egyptian Accounting Standards). The SEC accepts IFRS statements from foreign private issuers without reconciliation to U.S. GAAP.
+- **IFRS** is issued by the **IASB** (part of the IFRS Foundation) and is required or permitted in more than 140 jurisdictions, including the EU, the UK, Saudi Arabia (IFRS as endorsed by SOCPA), the UAE, and most of Asia, Africa, and Latin America. Some countries, such as Egypt, use national standards based on IFRS (Egyptian Accounting Standards). The SEC accepts financial statements prepared under IFRS as issued by the IASB from foreign private issuers without reconciliation to U.S. GAAP.
 
 The two frameworks were partly converged (revenue recognition is almost identical, and leases and credit losses are similar in concept), but important differences remain. A common generalization: **U.S. GAAP is more rules-based**, with detailed guidance and bright lines, while **IFRS is more principles-based**, relying more on judgment. The CMA LOS list six specific areas.
 

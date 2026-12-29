@@ -156,7 +156,7 @@ When a supplier offers a discount for early payment, paying later (on the net da
 > **(c) Revolving credit with commitment fee:** a $2,000,000 revolving line at 7%, with a 0.5% commitment fee on the unused portion; average borrowing $1,200,000.
 > Interest = 1,200,000 × 7% = 84,000; fee = 800,000 × 0.5% = 4,000 → effective rate = 88,000 ÷ 1,200,000 = **7.33%**.
 
-**Commercial paper:** a company issues $10 million of 90-day commercial paper for proceeds of $9,850,000 and pays a dealer fee of $25,000. Effective annual cost = (150,000 + 25,000) ÷ 9,825,000 × 365/90 = **7.2%** (nominal).
+**Commercial paper:** a company issues $10 million of 90-day commercial paper for proceeds of $9,850,000 and pays a dealer fee of $25,000. Annual cost (nominal, on usable funds) = (150,000 + 25,000) ÷ 9,825,000 × 365/90 = **7.2%** (compounded effective annual rate ≈ 7.4%).
 
 ## 7.10 Factoring (LOS B.4.dd)
 

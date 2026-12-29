@@ -30,7 +30,7 @@ Normally, debt due within one year (or the operating cycle, if longer) is a **cu
 
 **IFRS comparison (IAS 1):** the right to defer settlement for at least 12 months must **exist at the end of the reporting period**. Refinancing agreed after the reporting date but before the statements are issued does **not** allow noncurrent classification (it is a non-adjusting event, disclosed in the notes). IFRS is therefore stricter.
 
-**Covenant violations:** if a company breaches a covenant and the debt becomes callable, it is classified as current unless (U.S. GAAP) the lender waives the right to demand repayment for more than one year from the balance sheet date, or the breach is cured within a grace period. Under IFRS, the waiver must be obtained **by the reporting date**.
+**Covenant violations:** if a company breaches a covenant and the debt becomes callable, it is classified as current unless (U.S. GAAP) the lender waives the right to demand repayment for more than one year from the balance sheet date, or, if the agreement provides a grace period, it is probable that the violation will be cured within that period. Under IFRS, the waiver must be obtained **by the reporting date**.
 
 ## 6.2 Warranties: assurance-type vs. service-type (LOS A.2.p)
 

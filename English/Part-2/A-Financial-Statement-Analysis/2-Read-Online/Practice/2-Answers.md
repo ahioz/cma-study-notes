@@ -75,7 +75,7 @@
 
 **27. B.** 60 + 35 – 40 = **55 days**. A is the operating cycle.
 
-**28. D.** Payables turnover = purchases ÷ average payables. B is inventory turnover.
+**28. D.** Payables turnover = credit purchases ÷ average payables (IMA definition). B is inventory turnover.
 
 **29. C.** Operating cycle = DSI + DSO = 60 + 35 = **95 days**.
 

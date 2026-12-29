@@ -65,7 +65,7 @@ Implications: longer-term projects and contracts carry more uncertainty; risk me
 **Capital adequacy** is the ability of an organization to absorb unexpected losses and still meet its obligations and continue operating.
 
 - **Solvency:** the ability to meet long-term obligations; total assets exceed total liabilities, and the company can pay its debts as they fall due over time. Measures: debt-to-equity, debt-to-assets, interest coverage (Section A, Topic 2).
-- **Liquidity:** the ability to meet short-term obligations; having enough cash, liquid assets, and committed credit lines. Measures: current ratio, quick ratio, cash flow forecasts (Section B, Topic 6).
+- **Liquidity:** the ability to meet short-term obligations; having enough cash, liquid assets, and committed credit lines. Measures: current ratio, quick ratio (Section A, Topic 2), cash flow forecasts (Section B, Topic 6).
 - **Reserves:** funds or capital set aside to absorb losses: equity capital, retained earnings, insurance reserves, self-insurance funds, contingency reserves, and unused borrowing capacity.
 
 The amount of capital and liquidity a company needs depends on its **risk profile**: companies with more volatile cash flows and larger potential losses need more equity and liquidity. Banks and insurers are subject to **regulatory capital requirements** (e.g., Basel III capital and liquidity ratios; insurance solvency regimes) that link required capital to measured risk. Non-financial companies use similar ideas: **economic capital** is the amount of capital needed to cover unexpected losses at a chosen confidence level (§1.8).
@@ -139,6 +139,8 @@ Example statement: "The one-day 95% VaR is $197,400" means that on 95% of days t
 - **Parametric (variance-covariance):** assumes normally distributed returns: VaR = z × σ × portfolio value (× √T for T periods).
 - **Historical simulation:** applies actual past changes in risk factors to the current portfolio.
 - **Monte Carlo simulation:** generates thousands of random scenarios from assumed distributions.
+
+> **LOS note:** LOS D.1.s says VaR calculations are not required. Focus on what VaR means, its three methods, and its limitations; the calculation below is shown only to make the concept concrete.
 
 > **Example 1.5: Parametric VaR**
 > A treasury portfolio is worth $10 million; its daily return standard deviation is 1.2%.

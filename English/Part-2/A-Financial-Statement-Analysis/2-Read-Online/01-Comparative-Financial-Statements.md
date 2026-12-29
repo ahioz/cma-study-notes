@@ -92,7 +92,7 @@ Common-size analysis removes the effect of size, so it allows comparison:
 >
 > | | 2025 | 2026 |
 > |---|---|---|
-> | Cash and marketable securities | 4.8% | 2.7% |
+> | Cash and marketable securities | 4.7% | 2.7% |
 > | Accounts receivable | 12.6% | 13.8% |
 > | Inventory | 16.8% | 19.1% |
 > | Total current assets | 35.5% | 36.9% |

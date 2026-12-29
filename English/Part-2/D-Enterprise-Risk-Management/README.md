@@ -11,7 +11,7 @@
 | 📄 | **Download one topic at a time** | table below |
 | 📖 | **Read online** without downloading | [Open the topics](2-Read-Online) |
 
-Want all of Part 2 in one file? [⬇ Download the whole Part 2](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/CMA-Part-2-Complete-EN.pdf) (345 pages)
+Want all of Part 2 in one file? [⬇ Download the whole Part 2](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/CMA-Part-2-Complete-EN.pdf) (347 pages)
 
 ### One file per topic
 
@@ -75,6 +75,6 @@ This section tests how organizations identify, measure, and manage risk: types o
 ## Study tips for this section
 - **Know the vocabulary precisely:** hazard vs. operational vs. strategic risk; inherent vs. residual; appetite vs. tolerance vs. capacity.
 - **Separate expected loss** (priced and budgeted) from **unexpected loss** (covered by capital).
-- **Practice VaR and CFaR calculations** and remember the square-root-of-time rule.
-- **Memorize the COSO 2017 components** and where key principles (risk appetite, portfolio view) belong.
+- **Understand VaR** (meaning, methods, and limitations; the LOS says VaR calculations are not required), **practice CFaR and expected-loss calculations**, and remember the square-root-of-time rule.
+- **Memorize the COSO 2017 components** and where key principles (risk appetite, portfolio view) belong, and **the eight 2004 components** (the LOS names the 2004 framework).
 - **In case questions,** combine numbers (expected loss, net benefit) with qualitative judgment (reputation, appetite).

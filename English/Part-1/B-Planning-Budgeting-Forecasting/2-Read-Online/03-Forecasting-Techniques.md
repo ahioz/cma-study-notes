@@ -233,7 +233,7 @@ To capture risk, analysts also calculate the **standard deviation** or **coeffic
 2. The intercept may lie **outside the relevant range**; do not interpret it as a real cost at zero activity.
 3. **High-low** points are chosen by the **activity level (x)**, not by cost.
 4. **R²** is the proportion of variation explained; **r** shows strength and direction.
-5. In the **cumulative average-time** model, the **average** time per unit for **all** units falls by the learning rate at each doubling. To find the time for **additional** units, subtract total cumulative times.
+5. In the **cumulative average-time** model, the **average** time per unit for **all** units falls **to** the learning rate (e.g., to 80% of its previous value) at each doubling. To find the time for **additional** units, subtract total cumulative times.
 6. Learning curves affect **labor-driven** costs only, not direct materials.
 7. Expected value **ignores risk** and is most useful for repeated decisions.
 8. Probabilities must sum to **1**.

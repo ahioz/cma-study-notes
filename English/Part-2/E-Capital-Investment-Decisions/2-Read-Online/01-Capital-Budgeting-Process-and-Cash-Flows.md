@@ -87,7 +87,7 @@ After-tax proceeds = Sale price – Tax on gain (or + Tax saving on loss)
 > | **Initial investment (Year 0)** | **(1,075,000)** |
 
 > **Example 1.2: Annual operating cash flows**
-> The new line will increase revenues by $800,000 a year and cash operating costs by $400,000 a year for 5 years. It is depreciated straight-line over 5 years for tax ($200,000 a year, zero salvage for tax purposes). (For simplicity, assume the old machine would generate no further tax depreciation and no salvage value if kept, so all depreciation on the new line is incremental.)
+> The new line will increase revenues by $800,000 a year and cash operating costs by $400,000 a year for 5 years. It is depreciated straight-line over 5 years for tax ($200,000 a year, zero salvage for tax purposes). (For simplicity, this example ignores the tax depreciation that the old machine's remaining $30,000 tax book value would have provided if it were kept, and assumes the old machine would have no salvage value. In a full replacement analysis, the annual tax shield is based on incremental depreciation = new-asset depreciation – old-asset depreciation (§1.2), as in Case 1 of the practice cases.)
 >
 > | Item | Amount ($) |
 > |---|---|

@@ -209,12 +209,14 @@ A **strategy map** is a diagram that shows the **cause-and-effect relationships*
 
 > **Example 3.6: Strategy map for a budget airline (simplified)**
 > ```
-> FINANCIAL            Higher profit  ◄──  Lower cost per seat  +  More revenue
->                                                ▲                      ▲
-> CUSTOMER             Low fares  ◄──────────────┘      On-time flights, more customers
->                                                              ▲
-> INTERNAL PROCESS     Fast aircraft turnaround (less ground time) ──────┘
->                                    ▲
+> FINANCIAL            More revenue     +     Lower cost per seat  ──►  Higher profit
+>                            ▲                         ▲
+> CUSTOMER             More customers                  │
+>                            ▲                         │
+>                      Low fares, on-time flights      │
+>                            ▲                         │
+> INTERNAL PROCESS     Fast aircraft turnaround (less ground time, fewer planes needed)
+>                            ▲
 > LEARNING & GROWTH    Trained, motivated ground crew; aligned incentives
 > ```
 > Measures: ground crew training hours → turnaround time (minutes) → on-time departure % and number of passengers → revenue and cost per seat → operating margin.

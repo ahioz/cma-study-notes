@@ -29,7 +29,7 @@ Other components: **accumulated other comprehensive income (AOCI)**, **treasury 
 | Purchase of treasury stock (cost method) | — | — | ↓ (treasury stock is a contra-equity account) |
 | Reissue treasury stock above cost | ↑ APIC (treasury stock) | — | ↑ |
 | Reissue treasury stock below cost | ↓ APIC (treasury stock) up to its balance, then ↓ RE | ↓ if APIC (treasury) is exhausted | ↑ (by cash received) |
-| Retire shares | ↓ | possibly ↓ | — |
+| Retire shares | ↓ | possibly ↓ | No change if retiring treasury shares already held (equity was reduced when they were bought); ↓ by the cash paid if shares are bought back and retired directly |
 | Prior period adjustment (correction of an error) | — | ↑ or ↓ opening balance | ↑ or ↓ |
 | Retrospective effect of a change in accounting principle | — | ↑ or ↓ opening balance | ↑ or ↓ |
 

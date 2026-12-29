@@ -122,9 +122,9 @@ A company can be **solvent but illiquid** (valuable long-term assets but no cash
 | Ratio | Formula | Najd 2025 | Najd 2026 |
 |---|---|---|---|
 | **Debt-to-equity** | Total liabilities ÷ Total equity | 1,850 ÷ 1,950 = **0.95** | 2,300 ÷ 2,200 = **1.05** |
-| **Long-term debt-to-equity** | Long-term debt ÷ Total equity | 1,200 ÷ 1,950 = **0.62** | 1,350 ÷ 2,200 = **0.61** |
+| **Long-term debt-to-equity** | (Total liabilities – Current liabilities) ÷ Total equity (IMA definition; equals long-term debt ÷ equity when long-term debt is the only noncurrent liability) | (1,850 – 650) ÷ 1,950 = **0.62** | (2,300 – 950) ÷ 2,200 = **0.61** |
 | **Debt-to-total-assets (debt ratio)** | Total liabilities ÷ Total assets | 1,850 ÷ 3,800 = **48.7%** | 2,300 ÷ 4,500 = **51.1%** |
-| **Equity multiplier** | Total assets ÷ Total equity | 3,800 ÷ 1,950 = **1.95** | 4,500 ÷ 2,200 = **2.05** |
+| **Equity multiplier** (IMA name: **financial leverage ratio**) | Total assets ÷ Total equity | 3,800 ÷ 1,950 = **1.95** | 4,500 ÷ 2,200 = **2.05** |
 
 (Some analysts define "debt" as **interest-bearing debt only**, excluding payables and accruals. Definitions must be consistent when comparing companies.)
 
@@ -182,7 +182,7 @@ At Najd Industrial, debt-to-equity rose from 0.95 to 1.05, coverage fell, and sh
 2. When a ratio exceeds 1.0, paying a current liability with cash **raises** it; buying inventory on credit **lowers** it.
 3. Buying inventory for cash leaves the current ratio unchanged but **lowers the quick ratio**.
 4. **DOL** = contribution margin ÷ EBIT; **DFL** = EBIT ÷ EBT (without preferred stock); **DTL** = DOL × DFL.
-5. Equity multiplier = total assets ÷ equity = 1 + D/E.
+5. Equity multiplier (called the **financial leverage ratio** in IMA's ratio definitions; do not confuse it with the *degree* of financial leverage) = total assets ÷ equity = 1 + D/E.
 6. Leverage raises ROE only when the return on assets **before interest and after tax** (EBIT × (1 – t) ÷ total assets) exceeds the after-tax cost of debt (interest rate × (1 – t)).
 7. **Times interest earned** uses EBIT (before interest and taxes), not net income.
 8. **Solvency** is long-term; **liquidity** is short-term.

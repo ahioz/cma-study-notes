@@ -147,8 +147,8 @@ NPV assumes intermediate cash flows are reinvested at the **cost of capital** (1
 
 **1. NPV, IRR, and risk-adjusted rate**
 
-- NPV at 10% = 260,000 × 3.7908 – 800,000 = **$185,605**
-- NPV at 14% = 260,000 × 3.4331 – 800,000 = **$92,601**
+- NPV at 10% = 260,000 × 3.79079 – 800,000 = **$185,605**
+- NPV at 14% = 260,000 × 3.43308 – 800,000 = **$92,601**
 - IRR ≈ **18.7%**
 
 The project is acceptable even at the risk-adjusted rate. **Advantages** of a risk-adjusted rate: simple, intuitive, consistent with the principle that higher risk requires higher return. **Disadvantages:** the premium (4% here) is subjective; a constant higher rate penalizes distant cash flows more heavily, implying that risk grows over time; it does not show the range of possible outcomes.

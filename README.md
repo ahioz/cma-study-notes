@@ -7,8 +7,8 @@ Free, complete study material for the **CMA (Certified Management Accountant)** 
 
 | Part | English | العربية |
 |---|---|---|
-| **Part 1**: Financial Planning, Performance, and Analytics | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/CMA-Part-1-Complete-EN.pdf) (430 pages) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/CMA-Part-1-Complete-AR.pdf) (466 صفحة) |
-| **Part 2**: Strategic Financial Management | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/CMA-Part-2-Complete-EN.pdf) (345 pages) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/CMA-Part-2-Complete-AR.pdf) (382 صفحة) |
+| **Part 1**: Financial Planning, Performance, and Analytics | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/CMA-Part-1-Complete-EN.pdf) (431 pages) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/CMA-Part-1-Complete-AR.pdf) (467 صفحة) |
+| **Part 2**: Strategic Financial Management | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/CMA-Part-2-Complete-EN.pdf) (347 pages) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/CMA-Part-2-Complete-AR.pdf) (385 صفحة) |
 
 Prefer one section or one topic, or reading online? Use the section tables below, or open the [English](English) or [العربية](Arabic) folder.
 <!--/QUICK-->

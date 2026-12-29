@@ -33,7 +33,7 @@ Nile Medical Distributors buys and resells medical consumables to clinics. The t
 
 **1.4 (Multiple choice).** The sales manager proposes extending credit so that credit customers pay 30% in the month after sale and 68% in the second month (bad debts unchanged). The most likely effect on the second-quarter cash budget is:
 - A. Higher collections in April and less borrowing
-- B. Lower collections in April to June and more borrowing
+- B. Lower collections in the quarter (May and June) and more borrowing
 - C. No effect, because total sales are unchanged
 - D. Lower cash payments to suppliers
 
@@ -159,7 +159,7 @@ Payments (one month later): April **198,900**; May **219,700**; June **250,900**
 
 Workings: May needs 15,120 + B – 1% × B ≥ 40,000, so B ≥ 25,131; in multiples of $5,000, borrow **$30,000**. In June, after interest of $300, cash is 69,500; repaying $25,000 leaves 44,500 (repaying $30,000 would leave 39,500, below the minimum). Depreciation is excluded because it is not a cash flow.
 
-**1.4 B.** Slower credit terms reduce collections in the quarter (more cash stays in receivables), so borrowing increases. A is the opposite. C is wrong: timing matters for cash. D is unrelated.
+**1.4 B.** Slower credit terms delay collections of April and later sales, reducing May and June collections (more cash stays in receivables; April collections come from February and March sales and are unchanged), so borrowing increases. A is the opposite. C is wrong: timing matters for cash. D is unrelated.
 
 **1.5** Possible actions: delay the equipment payment to June or arrange supplier financing for it; negotiate longer payment terms with suppliers; reduce the inventory target below 30% of next month's COGS; offer a small discount for early payment by customers; lease the racking instead of buying it.
 

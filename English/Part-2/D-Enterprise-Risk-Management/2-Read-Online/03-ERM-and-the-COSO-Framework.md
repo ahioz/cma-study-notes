@@ -123,7 +123,9 @@ Considerations in cost-benefit analysis: benefits are often uncertain and hard t
 
 COSO links ERM to **strategy**: risk is considered when (1) choosing strategies (the risk that the strategy does not align with mission and values), (2) assessing the implications of the chosen strategy, and (3) executing the strategy (performance risks). Risk appetite is set in the context of strategy and communicated through **tolerances** for key performance measures.
 
-## 3.7 The COSO ERM framework (2017) (LOS D.y)
+## 3.7 The COSO ERM frameworks (2017 and 2004) (LOS D.y)
+
+> **LOS note:** The IMA LOS (D.1.y) names the framework "Enterprise Risk Management—Integrated Framework", which is the title of COSO's **2004** framework. COSO updated it in 2017 (*Enterprise Risk Management: Integrating with Strategy and Performance*). This section covers both versions; be ready for questions on either.
 
 The 2017 framework has **5 components and 20 principles**:
 
@@ -143,6 +145,18 @@ The 2017 framework has **5 components and 20 principles**:
 - Focus on **value creation**, preservation, and realization.
 
 **The 2004 framework (ERM: Integrated Framework)**, still referred to, was represented as a **cube** with four objective categories (**strategic, operations, reporting, compliance**), **eight components** (internal environment, objective setting, event identification, risk assessment, risk response, control activities, information and communication, monitoring), and the organization's levels (entity, division, business unit, subsidiary).
+
+**2004 definition of ERM:** "a process, effected by an entity's board of directors, management and other personnel, applied in strategy setting and across the enterprise, designed to identify potential events that may affect the entity, and manage risk to be within its risk appetite, to provide reasonable assurance regarding the achievement of entity objectives."
+
+**What each 2004 component covers:**
+- **Internal environment:** the tone of the organization, including risk management philosophy, risk appetite, and integrity and ethical values.
+- **Objective setting:** objectives must exist before events that affect them can be identified, and they must align with the risk appetite.
+- **Event identification:** internal and external events that affect objectives, distinguishing risks from opportunities.
+- **Risk assessment:** likelihood and impact, on both an inherent and a residual basis.
+- **Risk response:** avoid, accept, reduce, or share.
+- **Control activities:** policies and procedures that ensure the risk responses are carried out.
+- **Information and communication:** relevant information is captured and communicated in a form and time frame that let people carry out their responsibilities.
+- **Monitoring:** ongoing management activities, separate evaluations, or both.
 
 **ISO 31000 (Risk Management Guidelines)** is another widely used international standard, with principles, a framework, and a process (communication and consultation, scope and context, risk assessment, risk treatment, monitoring and review, recording and reporting).
 

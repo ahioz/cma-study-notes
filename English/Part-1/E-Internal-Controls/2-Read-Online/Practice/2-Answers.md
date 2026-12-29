@@ -47,7 +47,7 @@
 
 **13. A.** This is the definition of control risk. B is detection risk. C is inherent risk.
 
-**14. C.** DR = 0.04 ÷ (0.80 × 0.25) = 0.04 ÷ 0.20 = **20%**. B multiplies instead of dividing. A divides 4% by 80% only.
+**14. C.** DR = 0.04 ÷ (0.80 × 0.25) = 0.04 ÷ 0.20 = **20%**. B divides 4% by control risk (25%) only. A divides 4% by inherent risk (80%) only.
 
 **15. D.** The auditor sets detection risk through the nature, timing, and extent of substantive procedures; inherent and control risk are assessed, not controlled.
 

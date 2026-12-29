@@ -178,7 +178,7 @@ Answer all questions before checking [Answers.md](2-Answers.md). Allow about 1.5
 - A. Sales ÷ Average accounts payable
 - B. Cost of goods sold ÷ Average inventory
 - C. Average accounts payable ÷ Purchases
-- D. Purchases ÷ Average accounts payable
+- D. Credit purchases ÷ Average accounts payable
 
 **29.** Using the data in Question 27, the operating cycle is:
 - A. 55 days

@@ -82,7 +82,7 @@ Answer all questions before checking [Answers.md](2-Answers.md). Allow about 1.5
 
 ### NPV, IRR, and profitability index (Topic 2)
 
-**13.** A project costs $100,000 and produces $40,000 a year for 3 years. At a 10% required return (annuity factor 2.4869), its NPV is about:
+**13.** A project costs $100,000 and produces $40,000 a year for 3 years. At a 10% required return (annuity factor 2.48685), its NPV is about:
 - A. –$526
 - B. $20,000
 - C. $99,474

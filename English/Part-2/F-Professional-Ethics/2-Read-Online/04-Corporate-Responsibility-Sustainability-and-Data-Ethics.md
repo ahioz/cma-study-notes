@@ -44,7 +44,7 @@ Archie Carroll described four levels of corporate social responsibility:
 
 All four responsibilities apply at the same time; the pyramid shows that economic performance is the foundation, but a responsible company fulfills all levels.
 
-> **Example 4.1:** A Saudi construction company is profitable (economic), complies with labor and safety regulations (legal), pays subcontractors on time and provides worker housing above legal minimums (ethical), and funds scholarships for local engineering students (philanthropic).
+> **Example 4.1:** A Saudi construction company is profitable (economic), complies with labor and safety regulations (legal), pays small subcontractors faster than the contract requires and provides worker housing above legal minimums (ethical), and funds scholarships for local engineering students (philanthropic).
 
 ## 4.4 The three spheres of sustainability (LOS F.3.s)
 
