@@ -15,15 +15,15 @@ Running example for this section: **Hafr Plastics** is considering a new extrusi
 - **Replacement** (maintain or reduce cost of existing operations), **expansion** of existing products or markets, **new products or markets**, **mandatory** projects (safety, environmental, legal requirements), and **strategic** investments.
 - **Independent projects:** accepting one does not affect the others; each is accepted if it meets the criteria.
 - **Mutually exclusive projects:** accepting one rules out the others (e.g., two alternative machines for the same job).
-- **Capital rationing:** when funds are limited, the company must choose the combination of projects that maximizes value (Topic 3).
+- **Capital rationing:** when funds are limited, the company must choose the combination of projects that maximizes value (Topic 2).
 
 **Steps in the capital budgeting process:**
 1. **Identify** investment opportunities and needs consistent with the company's strategy.
 2. **Search and screen** alternatives; perform preliminary analysis.
 3. **Gather information and estimate cash flows**: amounts, timing, and risks (this topic).
-4. **Evaluate and select** projects using techniques such as NPV, IRR, and payback (Topics 3 and 4), risk analysis, and qualitative factors (Topic 2).
+4. **Evaluate and select** projects using techniques such as NPV, IRR, and profitability index (Topic 2), payback (Topic 3), risk analysis, and qualitative factors (Topic 4).
 5. **Obtain funding** and authorize the investment.
-6. **Implement** the project and **monitor** performance; perform a **post-audit (post-completion review)** comparing actual with expected results (Topic 2).
+6. **Implement** the project and **monitor** performance; perform a **post-audit (post-completion review)** comparing actual with expected results (Topic 4).
 
 ## 1.2 Relevant cash flows: pre-tax and after-tax (LOS E.1.b, E.1.d)
 
@@ -105,7 +105,7 @@ After-tax proceeds = Sale price – Tax on gain (or + Tax saving on loss)
 > - Recovery of net working capital = **$120,000**
 > - Total terminal cash flow = **$180,000**; Year 5 total cash flow = 350,000 + 180,000 = **$530,000**
 >
-> **Summary of Hafr Plastics' cash flows:** Year 0: –$1,075,000; Years 1 to 4: +$350,000; Year 5: +$530,000. (Evaluated in Topics 3 and 4.)
+> **Summary of Hafr Plastics' cash flows:** Year 0: –$1,075,000; Years 1 to 4: +$350,000; Year 5: +$530,000. (Evaluated in Topics 2 and 3.)
 
 **Pre-tax vs. after-tax analysis:** a pre-tax analysis would ignore the tax on operating income, the depreciation tax shield, and taxes on disposal. Because taxes are real cash flows, decisions should be based on after-tax cash flows discounted at an after-tax cost of capital (WACC).
 
@@ -143,7 +143,7 @@ Inflation affects revenues, costs, and the discount rate. The key rule is **cons
 
 The **hurdle rate** (required rate of return, cost of capital, discount rate) is the minimum return a project must earn to be acceptable. It reflects the **time value of money** and the **risk** of the project.
 - For projects of average risk, the company's **weighted average cost of capital (WACC)** is used (Section B, Topic 4).
-- Riskier projects need a higher hurdle rate; less risky ones a lower rate (**risk-adjusted discount rates**, Topic 2).
+- Riskier projects need a higher hurdle rate; less risky ones a lower rate (**risk-adjusted discount rates**, Topic 4).
 - Divisions in different businesses should use **divisional costs of capital** based on comparable (pure-play) companies.
 - The hurdle rate should be the **marginal** cost of capital for the new funds, not the historical cost.
 - Managers sometimes set a hurdle rate above the WACC to allow for optimistic estimates or capital rationing; this can lead to rejecting value-adding projects.
