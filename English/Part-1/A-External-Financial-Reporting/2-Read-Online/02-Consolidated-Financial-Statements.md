@@ -66,6 +66,8 @@ Is the investee a VIE?
 
 These are three ways of reporting an interest in another entity. They give the **same net income attributable to the investor** and the **same equity attributable to the investor**, but very different line items.
 
+The LOS calls the third type **equity consolidation**; it is the **equity method** (sometimes called one-line consolidation).
+
 | | Full consolidation | Proportionate consolidation | Equity method |
 |---|---|---|---|
 | Used for (U.S. GAAP) | Subsidiaries (control) | Limited cases: undivided interests in certain industries (e.g., oil and gas, construction) | Investments with significant influence (generally 20%–50% of votes) and corporate joint ventures |

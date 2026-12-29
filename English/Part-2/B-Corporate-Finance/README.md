@@ -11,7 +11,7 @@
 | 📄 | **Download one topic at a time** | table below |
 | 📖 | **Read online** without downloading | [Open the topics](2-Read-Online) |
 
-Want all of Part 2 in one file? [⬇ Download the whole Part 2](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/CMA-Part-2-Complete-EN.pdf) (347 pages)
+Want all of Part 2 in one file? [⬇ Download the whole Part 2](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/CMA-Part-2-Complete-EN.pdf) (348 pages)
 
 ### One file per topic
 
@@ -129,7 +129,7 @@ This section tests corporate finance: risk and return, CAPM, the valuation of bo
 | B.4.x | High turnover vs. high GM (no calculation) | Topic 7, §7.4 |
 | B.4.y | EOQ concept (no calculation) | Topic 7, §7.5 |
 | B.4.z | Risk and current asset financing | Topic 7, §7.6 |
-| B.4.aa | short-term credit types | Topic 7, §7.7 |
+| B.4.aa | short-term credit types | Topic 7, §7.7; Topic 9, §9.8 |
 | B.4.bb | Cost of not taking discount (annual and effective) | Topic 7, §7.8 |
 | B.4.cc | Effective rate with compensating balance and commitment fee | Topic 7, §7.9 |
 | B.4.dd | Factoring cost | Topic 7, §7.10 |

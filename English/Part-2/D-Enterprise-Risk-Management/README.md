@@ -11,7 +11,7 @@
 | 📄 | **Download one topic at a time** | table below |
 | 📖 | **Read online** without downloading | [Open the topics](2-Read-Online) |
 
-Want all of Part 2 in one file? [⬇ Download the whole Part 2](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/CMA-Part-2-Complete-EN.pdf) (347 pages)
+Want all of Part 2 in one file? [⬇ Download the whole Part 2](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/CMA-Part-2-Complete-EN.pdf) (348 pages)
 
 ### One file per topic
 
@@ -65,7 +65,7 @@ This section tests how organizations identify, measure, and manage risk: types o
 | D.q | Risk identification, ranking, and risk maps | Topic 2, §2.9 |
 | D.r | Cash flow at risk, earnings at risk, earnings and EPS distributions | Topic 1, §1.9 |
 | D.s | Value at risk | Topic 1, §1.10 |
-| D.t | ERM objectives, components, and benefits | Topic 3, §3.1 |
+| D.t | ERM objectives, components, and benefits | Topic 3, §3.1 and §3.7 |
 | D.u | Event identification | Topic 3, §3.2 |
 | D.v | ERM in governance, analytics, portfolio and performance management, internal control | Topic 3, §3.3 |
 | D.w | Scenario analysis and mitigation strategies | Topic 3, §3.4 |

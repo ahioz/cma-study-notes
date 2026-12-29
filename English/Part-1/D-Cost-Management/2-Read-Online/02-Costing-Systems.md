@@ -53,6 +53,10 @@ Each job is a cost object. A **job cost record (job cost sheet)** accumulates:
 >
 > If the shop prices jobs at cost plus 40%, the price for Job 417 is 5,900 × 1.40 = **$8,260**.
 
+**Benefits and limitations of job order costing (LOS D.2.e):**
+- **Benefits:** gives the cost and profitability of each job; supports cost-based pricing and bidding; lets managers compare actual job costs with estimates and improve future estimates.
+- **Limitations:** needs detailed records for every job (materials requisitions, labor time records), so it costs more to run than process costing; usually applies overhead with one volume-based predetermined rate, which can distort job costs when jobs use support activities differently; and produces over- or underapplied overhead that must be disposed of at period end.
+
 **Job costing in service firms:** the same logic applies to consulting engagements, audits, and repair jobs. The main direct cost is professional labor; overhead (office rent, support staff, technology) is applied per professional hour.
 
 ## 2.3 Spoilage, rework, and scrap (LOS D.2.c)
@@ -84,6 +88,8 @@ Each job is a cost object. A **job cost record (job cost sheet)** accumulates:
 > | Abnormal (operator error) | Spoiled inventory 50; Loss from abnormal spoilage 200; Job 418 credited 250 | 4,750 ($5.00 each) |
 
 **Rework** follows the same logic: normal rework specific to a job is charged to the job; normal rework common to all jobs goes to MOH control; abnormal rework is a loss. **Scrap** is usually recognized when sold, as a reduction of the specific job's cost or of MOH control (or as other revenue if immaterial).
+
+Under ABC the same rules apply: normal spoilage is part of the cost of good output (often through the cost of the activities that cause it, such as setups or inspection), and abnormal spoilage is a period loss.
 
 ## 2.4 Process costing and equivalent units (LOS D.2.f, conceptual)
 

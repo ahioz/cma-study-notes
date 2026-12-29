@@ -11,7 +11,7 @@
 | 📄 | **Download one topic at a time** | table below |
 | 📖 | **Read online** without downloading | [Open the topics](2-Read-Online) |
 
-Want all of Part 1 in one file? [⬇ Download the whole Part 1](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/CMA-Part-1-Complete-EN.pdf) (431 pages)
+Want all of Part 1 in one file? [⬇ Download the whole Part 1](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/CMA-Part-1-Complete-EN.pdf) (432 pages)
 
 ### One file per topic
 
@@ -51,7 +51,7 @@ This section tests governance, risk, and compliance: internal control principles
 | E.1.c | Control environment | Topic 1, §1.2 |
 | E.1.d | Board of directors' responsibilities | Topic 1, §1.2 |
 | E.1.e | Hierarchy of governance documents | Topic 1, §1.3 |
-| E.1.f | Roles of the board, audit committee, CEO, CFO, managers, and stakeholders | Topic 1, §1.4 |
+| E.1.f | Roles of the board, audit committee, CEO, CFO, managers, and stakeholders; procedures for corporate decisions | Topic 1, §1.4 |
 | E.1.g | Reasonable assurance | Topic 1, §1.5 |
 | E.1.h | Personnel policies | Topic 1, §1.6 |
 | E.1.i | Segregation of duties | Topic 1, §1.6 |
@@ -78,8 +78,8 @@ This section tests governance, risk, and compliance: internal control principles
 | E.2.e | Logical access controls | Topic 3, §3.5 |
 | E.2.f | Input, processing, and output controls | Topic 3, §3.6 |
 | E.2.g | Storage controls | Topic 3, §3.7 |
-| E.2.h | Internet risks | Topic 3, §3.8 |
-| E.2.i | Encryption | Topic 3, §3.9 |
+| E.2.h | Internet risks vs. secured transmission lines | Topic 3, §3.8 |
+| E.2.i | Encryption, and why the internet needs it more | Topic 3, §3.8, §3.9 |
 | E.2.j | Firewalls | Topic 3, §3.10 |
 | E.2.k | Flowcharts | Topic 3, §3.11 |
 | E.2.l | Offsite backups | Topic 3, §3.12 |

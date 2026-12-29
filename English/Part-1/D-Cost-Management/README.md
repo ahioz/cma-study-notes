@@ -11,7 +11,7 @@
 | 📄 | **Download one topic at a time** | table below |
 | 📖 | **Read online** without downloading | [Open the topics](2-Read-Online) |
 
-Want all of Part 1 in one file? [⬇ Download the whole Part 1](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/CMA-Part-1-Complete-EN.pdf) (431 pages)
+Want all of Part 1 in one file? [⬇ Download the whole Part 1](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/CMA-Part-1-Complete-EN.pdf) (432 pages)
 
 ### One file per topic
 
@@ -62,11 +62,11 @@ This section tests how costs are measured, accumulated, and managed: cost behavi
 | D.1.j | Joint products and by-products | Topic 1, §1.6 |
 | D.1.k | Split-off point and separable costs | Topic 1, §1.6 |
 | D.1.l | Physical, sales value at split-off, constant gross margin, and NRV methods | Topic 1, §1.6 |
-| D.2.a | Job order costing and ABC cost flows | Topic 2, §2.2 |
-| D.2.b | Calculating inventory and COGS | Topic 2, §2.2 |
+| D.2.a | Job order costing and ABC: nature, cost flows, appropriate use | Topic 2, §2.1, §2.2, §2.5, §2.6 |
+| D.2.b | Calculating inventory and COGS | Topic 2, §2.2, §2.6; Topic 1, §1.3 |
 | D.2.c | Normal and abnormal spoilage | Topic 2, §2.3 |
 | D.2.d | Strategic value of costing systems | Topic 2, §2.1 |
-| D.2.e | Advantages and disadvantages of each system | Topic 2, §2.1, §2.6 |
+| D.2.e | Advantages and disadvantages of each system | Topic 2, §2.1, §2.2, §2.6 |
 | D.2.f | Process costing and equivalent units (conceptual) | Topic 2, §2.4 |
 | D.2.g | Elements of ABC | Topic 2, §2.5 |
 | D.2.h | ABC vs. traditional costing calculation | Topic 2, §2.6 |

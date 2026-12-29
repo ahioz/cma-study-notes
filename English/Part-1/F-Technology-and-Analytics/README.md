@@ -11,7 +11,7 @@
 | 📄 | **Download one topic at a time** | table below |
 | 📖 | **Read online** without downloading | [Open the topics](2-Read-Online) |
 
-Want all of Part 1 in one file? [⬇ Download the whole Part 1](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/CMA-Part-1-Complete-EN.pdf) (431 pages)
+Want all of Part 1 in one file? [⬇ Download the whole Part 1](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/CMA-Part-1-Complete-EN.pdf) (432 pages)
 
 ### One file per topic
 
@@ -96,7 +96,7 @@ This section tests information systems (AIS cycles, ERP, databases, data warehou
 | F.4.v | Exploratory data analysis | Topic 5, §5.7 |
 | F.4.w | Sensitivity analysis | Topic 5, §5.8 |
 | F.4.x | Simulation and Monte Carlo | Topic 5, §5.9 |
-| F.4.y | Benefits and limitations of simulation | Topic 5, §5.9 |
+| F.4.y | Benefits and limitations of sensitivity analysis and simulation | Topic 5, §5.8, §5.9 |
 | F.4.z | What-if analysis and goal seek | Topic 5, §5.10 |
 | F.4.aa | Limitations of analytic models | Topic 5, §5.11 |
 | F.4.bb | Presenting data without distortion | Topic 5, §5.12 |

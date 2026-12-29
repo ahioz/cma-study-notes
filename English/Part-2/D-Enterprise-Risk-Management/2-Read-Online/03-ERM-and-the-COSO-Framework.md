@@ -28,7 +28,7 @@
 - Improve the **resilience** and the deployment of resources.
 
 ### Components
-In the 2017 COSO framework, ERM consists of five interrelated components (§3.7): **Governance and Culture; Strategy and Objective-Setting; Performance; Review and Revision; Information, Communication, and Reporting**.
+In the 2017 COSO framework, ERM consists of five interrelated components (§3.7): **Governance and Culture; Strategy and Objective-Setting; Performance; Review and Revision; Information, Communication, and Reporting**. The 2004 framework (named in the LOS) defined ERM differently and had eight components (§3.7).
 
 ### Benefits
 - Increases the range of opportunities and the ability to pursue them with confidence.

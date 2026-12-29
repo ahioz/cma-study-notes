@@ -168,7 +168,7 @@ Sensitivity analysis tests how NPV (or IRR) changes when one input changes, hold
 > **Example 2.7: Sensitivity of Hafr Plastics' NPV**
 > - Discount rate: NPV = $363,541 at 10%; $288,809 at 12%; $187,746 at 15%.
 > - **Annual revenue −10%** ($80,000 a year): after-tax cash flow falls by 80,000 × 0.75 = $60,000 a year → PV at 12% = 60,000 × 3.60478 = $216,287 → NPV = 288,809 – 216,287 = **$72,522**.
-> - **Break-even annual revenue decline:** NPV becomes zero if after-tax cash flows fall by 288,809 ÷ 3.6048 = $80,118 a year, i.e., revenues fall by 80,118 ÷ 0.75 = $106,824 (**13.4%**).
+> - **Break-even annual revenue decline:** NPV becomes zero if after-tax cash flows fall by 288,809 ÷ 3.60478 = $80,118 a year, i.e., revenues fall by 80,118 ÷ 0.75 = $106,824 (**13.4%**).
 > NPV is highly sensitive to revenue: a 13% shortfall would eliminate the project's value. Management should test the sales forecast carefully.
 
 Sensitivity analysis is simple and highlights key assumptions, but it changes one variable at a time and ignores probabilities and correlations; **scenario analysis** and **Monte Carlo simulation** (Topic 4) address these weaknesses.

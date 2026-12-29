@@ -124,6 +124,7 @@ Current assets have two components:
 | **Secured loans** | Loans backed by receivables (pledging) or inventory (floating lien, trust receipts, warehouse receipts) |
 | **Factoring** | Selling receivables to a factor (§7.10) |
 | **Banker's acceptances** | Time drafts accepted by a bank in international trade (Topic 9) |
+| **Letters of credit** | A bank's guarantee to pay a seller (usually an exporter) when the required documents are presented; supports trade credit in international trade (Topic 9, §9.8) |
 
 ## 7.8 Cost of not taking a cash discount (LOS B.4.bb)
 

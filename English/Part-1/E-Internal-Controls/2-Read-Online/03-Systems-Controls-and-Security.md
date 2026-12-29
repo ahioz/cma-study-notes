@@ -160,6 +160,8 @@ Connecting to the internet exposes the organization to:
 - **Password attacks** (brute force, credential stuffing with stolen passwords).
 - **Risks from remote work, mobile devices, and cloud services.**
 
+**Internet vs. secured transmission lines.** A secured (leased, private, or dedicated) line or a value-added network (VAN) links known parties over a channel that the organization or a trusted carrier controls, so outsiders cannot easily reach or read the traffic. The internet is a public network: data pass through many computers and networks that the organization does not control, any connected party can try to reach the organization's systems, and the sender cannot be sure who is at the other end. Interception, alteration, spoofing, and unauthorized access are therefore far more likely. Because the channel itself cannot be trusted, protection must travel with the data: this is why **encryption** (and authentication through digital signatures and certificates, §3.9) is much more necessary on the internet than on a secured line. A **VPN** gives the internet some of the protection of a private line by encrypting traffic through a "tunnel".
+
 Responses include firewalls, encryption, antivirus and endpoint protection, patch management, MFA, intrusion detection and prevention systems, virtual private networks (VPNs), security awareness training, and penetration testing (Section F).
 
 ## 3.9 Encryption (LOS E.2.i)

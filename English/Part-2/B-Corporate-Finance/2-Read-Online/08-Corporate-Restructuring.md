@@ -188,7 +188,7 @@ Steps:
 2. **Spin-off:** shares to existing shareholders, **no cash** to the parent; **carve-out:** IPO of a minority stake, **cash** to the parent.
 3. **Tracking stock** tracks a division that remains legally part of the parent.
 4. LBOs are financed mainly with **debt**; good candidates have stable cash flows and low debt.
-5. Poison pills, staggered boards, and golden parachutes are **pre-offer** defenses; white knights, Pac-Man, and crown jewels are **post-offer**.
+5. Poison pills, staggered boards, and golden parachutes are usually **pre-offer** defenses; white knights, Pac-Man, and crown jewels are **post-offer**.
 6. NPV to acquirer = **synergy – premium**.
 7. Diversification and EPS bootstrapping are **not** valid reasons by themselves.
 8. In DCF, discount the target's cash flows at the **target's** risk-adjusted WACC; subtract debt to get equity value.

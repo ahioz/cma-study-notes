@@ -11,7 +11,7 @@
 | 📄 | **Download one topic at a time** | table below |
 | 📖 | **Read online** without downloading | [Open the topics](2-Read-Online) |
 
-Want all of Part 1 in one file? [⬇ Download the whole Part 1](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/CMA-Part-1-Complete-EN.pdf) (431 pages)
+Want all of Part 1 in one file? [⬇ Download the whole Part 1](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/CMA-Part-1-Complete-EN.pdf) (432 pages)
 
 ### One file per topic
 
@@ -79,7 +79,7 @@ This section tests how organizations measure and evaluate performance: variance 
 | C.2.l | Multinational factors | Topic 2, §2.10 |
 | C.3.a | Linking measures to strategy | Topic 3, §3.1 |
 | C.3.b | Issues in product, unit, and customer profitability | Topic 3, §3.2 |
-| C.3.c | Calculating product, unit, and customer profitability | Topic 3, §3.2 |
+| C.3.c | Calculating product, unit, and customer profitability | Topic 3, §3.2; Topic 2, §2.3 (Example 2.2) |
 | C.3.d | Controllable margin for customers and products | Topic 3, §3.2 |
 | C.3.e | Defining and calculating ROI | Topic 3, §3.3 |
 | C.3.f | Interpreting ROI | Topic 3, §3.3 |

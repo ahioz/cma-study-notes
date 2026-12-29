@@ -75,6 +75,8 @@ Lower-level documents must be consistent with higher-level ones: a procedure can
 | **External auditors** | Express an opinion on the financial statements and, for many public companies, on internal control over financial reporting |
 | **Other stakeholders** | Employees, creditors, regulators, customers, and communities; they rely on the company's reporting and conduct |
 
+**How corporate decisions are made.** Authority flows from the governance documents (§1.3). **Shareholders** decide the most fundamental matters at annual or special meetings (electing directors, amending the articles, approving mergers, the sale of substantially all assets, or dissolution), by vote with usually one vote per voting share; the majority required is set by law and the governance documents. The **board** acts as a body, by majority vote at a meeting with a quorum (or by unanimous written consent), on matters such as strategy, major transactions, dividends, officer appointments, and approval of policies; decisions are recorded in minutes. The board **delegates** specific oversight to committees (audit, compensation, nominating) and day-to-day decisions to the **CEO and other officers**, who delegate further through approval limits (a delegation-of-authority matrix). Managers make operating decisions within those limits and the company's policies and procedures.
+
 ## 1.5 Reasonable assurance (LOS E.1.g)
 
 Internal control provides **reasonable assurance, not absolute assurance**, that objectives will be achieved, because:

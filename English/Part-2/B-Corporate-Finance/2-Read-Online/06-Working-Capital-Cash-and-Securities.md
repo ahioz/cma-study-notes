@@ -136,7 +136,7 @@ Companies try to keep cash as long as possible **without damaging supplier relat
 | **Banker's acceptances** | Time drafts guaranteed (accepted) by a bank, used in trade finance; sold at a discount |
 | **Repurchase agreements (repos)** | Purchase of securities with an agreement that the seller will buy them back at a set price on a set date (often overnight); a short-term secured loan |
 | **Money market mutual funds** | Funds investing in short-term instruments; liquidity and diversification |
-| **Eurodollar deposits** | Dollar deposits in banks outside the US |
+| **Eurodollar deposits and Eurodollar CDs** | Dollar-denominated time deposits or certificates of deposit issued by banks outside the US (Eurodollar CDs are negotiable); usually yield slightly more than domestic CDs |
 | **Short-term municipal securities** | Interest exempt from federal income tax in the US |
 | **Preferred stock (adjustable-rate)** | Dividends reset periodically; corporate holders may receive a dividends-received deduction |
 

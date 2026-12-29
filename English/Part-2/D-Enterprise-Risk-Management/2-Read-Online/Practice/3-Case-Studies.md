@@ -90,6 +90,8 @@ Cumulative probabilities: $0 → 70%; $500,000 → 90%; $2,000,000 → 98%; $10,
 - One-day 95% VaR = 1.645 × 0.025 × 8,000,000 = **$329,000**
 - Five-day 95% VaR = 329,000 × √5 = **$735,666**
 
+(The LOS says VaR calculations are not required; this practises the concept.)
+
 Limitations: VaR does not show the size of losses beyond the 95% level (5% of days will be worse); it assumes normal distributions and stable volatility, which often fail in crises; results depend on the method and historical period; and it can create false confidence. It should be supplemented by stress tests and expected shortfall.
 
 **4. Cash flow at risk**

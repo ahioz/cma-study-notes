@@ -112,7 +112,7 @@ To be useful, predictions must be **interpreted** in business terms, with their 
 
 **Purposes:** detect errors, missing values, and **outliers**; check distributions (skewness); identify relationships and possible drivers; check assumptions (e.g., linearity); and decide which variables and techniques to use.
 
-## 5.8 Sensitivity analysis (LOS F.4.w)
+## 5.8 Sensitivity analysis (LOS F.4.w, F.4.y)
 
 **Sensitivity analysis** measures how much an output (profit, NPV, cash flow) changes when **one input** changes, holding the others constant. It identifies the **critical variables** that most affect the result, so management can focus on estimating and monitoring them.
 
@@ -127,6 +127,8 @@ To be useful, predictions must be **interpreted** in business terms, with their 
 > | Fixed costs +5% ($630,000) | 120,000 | –20% |
 >
 > Profit is most sensitive to **price**, then variable cost. The breakeven volume is 600,000 ÷ 15 = 40,000 boxes, so volume could fall 20% before a loss occurs.
+
+**Benefits:** simple and inexpensive; identifies the critical variables that deserve the most estimation effort and monitoring; shows how far an input can move before a decision changes (e.g., the margin of safety); easy to explain.
 
 **Limitations:** changes one variable at a time, although variables often move together; does not give probabilities. Scenario analysis (changing several variables together: best, base, worst case) and simulation address these limitations.
 
@@ -207,6 +209,8 @@ To be useful, predictions must be **interpreted** in business terms, with their 
 | Show parts of a whole | **Stacked bar**, or pie chart for a few categories (use with care) |
 | Show the distribution of one variable | **Histogram**, box plot |
 | Show the relationship between two variables | **Scatter plot** (with trend line) |
+| Show the distribution of a small data set, or compare values across categories with less ink than bars | **Dot plot** (one dot per observation or per category value) |
+| Show the relationship among three variables (x, y, and a third shown by bubble size) | **Bubble chart** (e.g., products by margin, growth, and revenue) |
 | Show how a starting value changes to an ending value | **Waterfall chart** (e.g., budget to actual profit bridge) |
 | Show values across two dimensions | **Heat map** (e.g., risk maps, sales by region and month) |
 | Show geographic data | **Map** (choropleth) |

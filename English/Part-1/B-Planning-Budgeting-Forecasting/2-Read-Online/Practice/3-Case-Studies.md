@@ -31,7 +31,7 @@ Nile Medical Distributors buys and resells medical consumables to clinics. The t
 
 **1.3 (Numeric entry).** Prepare the cash budget for April to June, showing any borrowing, interest, and repayment, and the ending cash balance each month.
 
-**1.4 (Multiple choice).** The sales manager proposes extending credit so that credit customers pay 30% in the month after sale and 68% in the second month (bad debts unchanged). The most likely effect on the second-quarter cash budget is:
+**1.4 (Multiple choice).** The sales manager proposes extending credit so that credit customers pay 30% in the month after sale and 68% in the second month, starting with April sales (bad debts unchanged). The most likely effect on the second-quarter cash budget is:
 - A. Higher collections in April and less borrowing
 - B. Lower collections in the quarter (May and June) and more borrowing
 - C. No effect, because total sales are unchanged

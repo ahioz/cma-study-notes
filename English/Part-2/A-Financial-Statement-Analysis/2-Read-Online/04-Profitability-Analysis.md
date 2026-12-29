@@ -197,5 +197,5 @@ The sustainable growth rate can be expressed with the DuPont factors: g = Net ma
 - DuPont analysis decomposes ROE into margin, turnover, and leverage (or five factors including tax and interest burdens).
 - Reported income is shaped by estimates, accounting methods, and management incentives.
 - Revenue should be analyzed for source, stability, trend, quality, and changes in recognition; compare its growth with receivables and inventory.
-- Gross margin changes can be explained by price, volume, cost, and mix; variation analysis explains differences from benchmarks.
+- Gross margin changes can be explained by price, volume, cost, and mix; variation analysis measures the percentage change over time in revenues, costs, margins, and income and explains its causes.
 - The sustainable growth rate shows how fast a company can grow without new equity or changes in policy.

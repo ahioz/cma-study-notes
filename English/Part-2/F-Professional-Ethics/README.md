@@ -11,7 +11,7 @@
 | 📄 | **Download one topic at a time** | table below |
 | 📖 | **Read online** without downloading | [Open the topics](2-Read-Online) |
 
-Want all of Part 2 in one file? [⬇ Download the whole Part 2](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/CMA-Part-2-Complete-EN.pdf) (347 pages)
+Want all of Part 2 in one file? [⬇ Download the whole Part 2](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/CMA-Part-2-Complete-EN.pdf) (348 pages)
 
 ### One file per topic
 
@@ -69,7 +69,7 @@ This section tests ethical behavior for individuals and organizations: business 
 | F.3.g | Diversity of thought | Topic 3, §3.6 |
 | F.3.h | Tone at the top | Topic 3, §3.7 |
 | F.3.i | Traits of ethical leaders | Topic 3, §3.7 |
-| F.3.j | Ethical climate | Topic 3, §3.8 |
+| F.3.j | Climate where doing the right thing is expected (hiring, training, values-based leadership) | Topic 3, §3.8 |
 | F.3.k | Core values | Topic 3, §3.8 |
 | F.3.l | Ethics training | Topic 3, §3.8 |
 | F.3.m | Whistleblowing | Topic 3, §3.9 |

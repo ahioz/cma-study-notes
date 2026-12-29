@@ -36,7 +36,7 @@
 
 **9. C.** It is the worst case, regardless of likelihood. *Why not the others:* A is expected loss; B is a VaR-type measure; D is not the worst case.
 
-**10. D.** 1.645 × 0.015 × 5,000,000 = **$123,375**. *Why not the others:* A omits the z-value; B uses the 99% z-value (2.326); C is the 10-day VaR.
+**10. D.** 1.645 × 0.015 × 5,000,000 = **$123,375**. *Why not the others:* A omits the z-value; B uses the 99% z-value (2.326); C is the 10-day VaR. (The LOS says VaR calculations are not required; this practises the concept.)
 
 **11. C.** VaR states a loss threshold at a confidence level over a period. *Why not the others:* A losses beyond VaR can be larger; B VaR is not an average; D misreads the confidence level.
 
