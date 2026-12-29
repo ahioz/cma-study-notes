@@ -13,8 +13,11 @@
 | Answers and explanations | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/D-Enterprise-Risk-Management/PDF/Answers-EN.pdf) |
 | Case studies | [⬇ Download](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/D-Enterprise-Risk-Management/PDF/Case-Studies-EN.pdf) |
 
+Arabic version: [⬇ complete section in Arabic](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/D-Enterprise-Risk-Management/PDF/00-Complete-Section-AR.pdf)
+
 The Markdown files below are for reading online. To keep or print the material, use the PDFs.
 <!--/PDF-->
+
 
 **Exam weight: 10% of Part 2** · Coverage levels A, B, and C
 
