@@ -16,6 +16,7 @@ Hijr Dairy separates raw milk into cream and skim milk in a joint process. The p
 - A by-product, whey, is sold to a feed company. Its net realizable value is **$7,500** per month. Hijr uses the **production method** for by-products.
 
 **Exhibit 2: Product data (current practice: both products are processed further)**
+
 | | Cream | Skim milk |
 |---|---|---|
 | Sales value at split-off | $120,000 | $180,000 |
@@ -55,6 +56,7 @@ Before overhead is applied to products, the costs of two service departments are
 | Engineering services used | 10% | — | 54% | 36% |
 
 **Exhibit 2: Product data for the year**
+
 | | Basic monitor | Advanced monitor |
 |---|---|---|
 | Units produced and sold | 8,000 | 2,000 |
@@ -68,6 +70,7 @@ Before overhead is applied to products, the costs of two service departments are
 Total manufacturing overhead (including allocated service department costs) is **$1,200,000**. The current system applies it with a plantwide rate based on direct labor hours.
 
 **Exhibit 3: Activity analysis**
+
 | Activity | Cost | Driver |
 |---|---|---|
 | Machine setups | 360,000 | Number of setups |
@@ -97,6 +100,7 @@ Total manufacturing overhead (including allocated service department costs) is *
 Asir Auto Parts makes brake discs and gears. All products pass through a heat-treatment furnace, which is the plant's bottleneck.
 
 **Exhibit 1: Monthly data**
+
 | | Brake disc | Gear |
 |---|---|---|
 | Selling price | $90 | $150 |
@@ -112,6 +116,7 @@ Asir Auto Parts makes brake discs and gears. All products pass through a heat-tr
 2. Outsource heat treatment for any gears beyond in-house capacity, at an additional cost of **$40 per gear**.
 
 **Exhibit 3: Annual quality-related costs**
+
 | Item | Amount |
 |---|---|
 | Supplier quality audits | 12,000 |
@@ -165,6 +170,7 @@ Asir Auto Parts makes brake discs and gears. All products pass through a heat-tr
 | **Joint cost allocated** | **110,000** | **122,500** | **232,500** |
 
 **1.3**
+
 | | Cream → butter | Skim → yogurt |
 |---|---|---|
 | Incremental revenue | 200,000 – 120,000 = 80,000 | 250,000 – 180,000 = 70,000 |
@@ -225,6 +231,7 @@ All three methods allocate the full 329,000.
 | **Total** | **200.00** | **151.25** | **440** | **635** |
 
 **2.3**
+
 | Gross margin per unit | Plantwide | ABC |
 |---|---|---|
 | Basic ($250) | 50.00 | **98.75** |
@@ -242,6 +249,7 @@ All three methods allocate the full 329,000.
 ## Case 3 solutions
 
 **3.1**
+
 | | Brake disc | Gear |
 |---|---|---|
 | Throughput per unit | 90 – 35 = 55 | 150 – 60 = 90 |
@@ -265,6 +273,7 @@ Hours needed for all demand: 4,000 × 0.5 + 1,500 × 1.25 = 2,000 + 1,875 = 3,87
 **Recommend outsourcing** (Option 2): it adds $35,000 per month and satisfies all demand. Before deciding, check the outside provider's quality, delivery reliability, and confidentiality, and whether outsourcing is needed on a long-term basis. (Both options could be combined: renting the furnace and outsourcing the rest would give 320 × 90 – 20,000 + 380 × 50 = 27,800, less than outsourcing all 700 gears.)
 
 **3.3**
+
 | Category | Items | Amount |
 |---|---|---|
 | Prevention | Supplier audits 12,000; training 8,000 | 20,000 |

@@ -10,6 +10,7 @@
 **Internal control** is a process, carried out by an organization's board of directors, management, and other personnel, designed to provide **reasonable assurance** that the organization's objectives will be achieved (COSO definition). Internal control is a process, not a single event; it is carried out by **people**; it provides reasonable, not absolute, assurance; and it is geared to the achievement of objectives.
 
 **The three categories of objectives (COSO)**
+
 | Category | Concern | Examples |
 |---|---|---|
 | **Operations** | Effectiveness and efficiency of operations, including safeguarding assets against loss | Meeting production targets, controlling costs, protecting inventory from theft |

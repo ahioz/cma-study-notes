@@ -66,6 +66,7 @@ Each job is a cost object. A **job cost record (job cost sheet)** accumulates:
 **Normal spoilage** is inherent in an efficient production process: it cannot be avoided in the short run and is part of the cost of good units. **Abnormal spoilage** is spoilage above the normal level, caused by inefficiency, machine breakdowns, or poor materials; it is controllable and is **recognized as a loss** in the period, not inventoried.
 
 **Treatment in job order costing**
+
 | Type | Accounting |
 |---|---|
 | Normal spoilage **specific to a job** (caused by that job's special requirements) | Net cost (cost – disposal value) **stays in that job** |

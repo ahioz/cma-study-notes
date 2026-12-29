@@ -10,6 +10,7 @@
 The **value chain** (Michael Porter) describes a company as a sequence of activities that add value to its products and services. Margin is the difference between the value customers pay for and the cost of performing all activities.
 
 **Primary activities** (directly create and deliver the product)
+
 | Activity | Examples |
 |---|---|
 | **Inbound logistics** | Receiving, storing, and handling materials; supplier management |
@@ -19,6 +20,7 @@ The **value chain** (Michael Porter) describes a company as a sequence of activi
 | **Service** | Installation, repair, training, customer support, warranty |
 
 **Support activities** (enable the primary activities)
+
 | Activity | Examples |
 |---|---|
 | **Firm infrastructure** | General management, finance, accounting, legal, planning |
@@ -141,6 +143,7 @@ Some non-value-added activities are currently **necessary** (for example, inspec
 **Ideal standards and kaizen (LOS D.5.j):** **ideal (theoretical) standards** assume perfect conditions and are unattainable in practice; they are consistent with a continuous improvement philosophy because they show the perfect goal toward which the company keeps moving. **Currently attainable (practical) standards** allow for normal waste and downtime and are better for budgeting and motivation. Kaizen companies often track progress toward ideal standards while budgeting on attainable ones.
 
 **Quality management approaches**
+
 | Approach | Key ideas |
 |---|---|
 | **Total quality management (TQM)** | Quality is everyone's responsibility; customer focus; continuous improvement; decisions based on data; prevention rather than inspection |

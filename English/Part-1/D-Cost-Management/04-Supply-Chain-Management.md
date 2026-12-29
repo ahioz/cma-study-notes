@@ -34,6 +34,7 @@ A **supply chain** is the flow of goods, services, information, and money from t
 5. **Seek perfection:** continuous improvement (kaizen).
 
 **The eight wastes** (often remembered as DOWNTIME)
+
 | Waste | Example |
 |---|---|
 | **D**efects | Scrap, rework, warranty returns |
@@ -192,6 +193,7 @@ The choice of **denominator level** for the fixed overhead rate affects:
 The **theory of constraints** holds that every system has at least one **constraint (bottleneck)**, a resource whose capacity is lower than the demand placed on it, and the output of the whole system is limited by that constraint. Increasing efficiency at non-bottleneck resources only builds inventory.
 
 **TOC measures**
+
 | Measure | Definition |
 |---|---|
 | **Throughput contribution (throughput margin)** | Sales revenue – **direct materials** (the only truly variable cost in the short run, under TOC) |

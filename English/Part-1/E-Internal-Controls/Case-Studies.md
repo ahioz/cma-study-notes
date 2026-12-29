@@ -19,6 +19,7 @@ Najran Building Supplies is a growing distributor with annual purchases of about
 6. The clerk had not taken a vacation in three years and was known to be under financial pressure.
 
 **Exhibit 2: Proposed controls**
+
 | Control | Annual cost |
 |---|---|
 | (a) Vendor master file changes require independent approval by the procurement manager; AP clerks lose access to the vendor master file | 18,000 |
@@ -50,6 +51,7 @@ Management estimates that, without changes, there is a **30%** annual probabilit
 Gulf Pharma Holdings is listed in the United States and is an accelerated filer. Overall materiality for the financial statements is **$2,000,000**. The year-end assessment of internal control over financial reporting (ICFR) found four issues.
 
 **Exhibit 1: Findings**
+
 | # | Finding |
 |---|---|
 | 1 | The control over revenue cutoff (review of shipments in the last five days of the year) was not performed in two of the last three months. The external auditor found sales of **$3,100,000** recorded in the wrong year; management corrected them. |
@@ -96,6 +98,7 @@ Qassim Online Market runs an e-commerce platform that handles about **400 custom
 4. An order for 500 units of an item normally bought in ones and twos went through.
 
 **Exhibit 3: Disaster recovery options**
+
 | Option | Annual cost | Recovery time |
 |---|---|---|
 | Cloud hot site (DR as a service) | 150,000 | 2 hours |
@@ -135,6 +138,7 @@ Lost contribution during downtime: **$25,000 per hour**. Probability of a disast
 5. **No mandatory vacation or job rotation**, and red flags (financial pressure) were ignored.
 
 **1.2**
+
 | Control | Type |
 |---|---|
 | (a) Independent approval of vendor master file changes | **Preventive** |
@@ -150,6 +154,7 @@ Lost contribution during downtime: **$25,000 per hour**. Probability of a disast
 **1.4 C.** Removing the clerk's ability to create vendors removes the opportunity to commit and conceal the fraud.
 
 **1.5** Suggested division of duties:
+
 | Function | Responsible party |
 |---|---|
 | Approve new vendors and changes to bank details (with call-back verification) | Procurement manager (no access to payments) |
@@ -164,6 +169,7 @@ Also: mandatory vacations and job rotation for AP staff, and positive pay or pay
 ## Case 2 solutions
 
 **2.1**
+
 | # | Classification | Reason |
 |---|---|---|
 | 1 | **Material weakness** | The control failed, and the auditor found a misstatement of $3.1 million, above materiality ($2 million), that the company's controls did not detect: a reasonable possibility of material misstatement |
@@ -202,6 +208,7 @@ The lower acceptable detection risk means the auditor must obtain more persuasiv
 The immutable cloud store protects the logs from the ransomware; lost orders must be re-created from emails, payment processor records, or customers.
 
 **3.2**
+
 | Problem | Input control |
 |---|---|
 | 1. Negative quantity | **Sign check** (quantity must be positive) |
@@ -210,6 +217,7 @@ The immutable cloud store protects the logs from the ransomware; lost orders mus
 | 4. Unusually large quantity | **Limit (reasonableness) check**, with orders above the limit held for review |
 
 **3.3**
+
 | Option | Annual cost | Expected downtime cost (4% × hours × $25,000) | Total expected annual cost | Meets 8-hour RTO? |
 |---|---|---|---|---|
 | Cloud hot site | 150,000 | 2,000 | 152,000 | Yes |

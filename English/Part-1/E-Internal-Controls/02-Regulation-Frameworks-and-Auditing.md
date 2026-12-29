@@ -10,6 +10,7 @@
 The **Sarbanes-Oxley Act of 2002** was passed in the United States after major accounting scandals (Enron, WorldCom). It applies to companies registered with the SEC (issuers) and their auditors. Its aims are to improve the reliability of financial reporting, strengthen auditor independence, and increase the accountability of executives and boards.
 
 **Key sections**
+
 | Section | Requirement |
 |---|---|
 | **101** | Creates the **Public Company Accounting Oversight Board (PCAOB)** |
@@ -92,6 +93,7 @@ For a system of internal control to be **effective**, each of the five component
 The framework is often shown as a **cube**: the three categories of objectives (operations, reporting, compliance) across the top, the five components on the front, and the organizational structure (entity, division, operating unit, function) on the side.
 
 **Fraud risk (principle 8): the fraud triangle**
+
 | Element | Meaning | Example |
 |---|---|---|
 | **Pressure (incentive)** | A financial or emotional reason to commit fraud | Personal debts, aggressive targets, bonus tied to earnings |
@@ -107,6 +109,7 @@ Organizations can reduce **opportunity** most directly through internal control.
 Risk assessment identifies events that could prevent the achievement of objectives and evaluates them by **likelihood** (probability) and **impact** (severity). A **risk map (heat map)** plots risks on these two dimensions to set priorities.
 
 **Risk responses**
+
 | Response | Meaning | Example |
 |---|---|---|
 | **Avoid** | Exit the activity that creates the risk | Stop selling in a high-corruption market |
@@ -138,6 +141,7 @@ Risk assessment identifies events that could prevent the achievement of objectiv
 Management, not the auditor, is responsible for preparing the financial statements and maintaining internal control.
 
 **Opinions on the financial statements**
+
 | Opinion | When issued |
 |---|---|
 | **Unmodified (unqualified)** | The statements are presented fairly, in all material respects, in accordance with the applicable framework |
@@ -148,6 +152,7 @@ Management, not the auditor, is responsible for preparing the financial statemen
 Additional paragraphs may be added without modifying the opinion: emphasis of a matter, substantial doubt about going concern, and, in PCAOB audits, **critical audit matters (CAMs)**: matters communicated to the audit committee that relate to material accounts and involved especially challenging auditor judgment.
 
 **Classifying control deficiencies (ICFR)**
+
 | Level | Definition |
 |---|---|
 | **Control deficiency** | The design or operation of a control does not allow management or employees, in the normal course of their functions, to prevent or detect misstatements on a timely basis |

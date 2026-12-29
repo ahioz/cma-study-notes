@@ -177,6 +177,7 @@ With normal or standard costing, overhead is applied with a predetermined rate. 
 - **Overapplied overhead:** actual overhead < applied overhead (credit balance).
 
 **Disposal methods**
+
 | Method | When used | Effect |
 |---|---|---|
 | **Write off to COGS** | The amount is immaterial (most common in practice) | Underapplied increases COGS; overapplied decreases COGS |

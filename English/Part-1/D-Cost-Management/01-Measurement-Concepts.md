@@ -42,6 +42,7 @@ Cost management starts with knowing **how a cost responds to activity**.
 **Allocation rate = Total cost in pool ÷ Total quantity of the cost driver**
 
 **Other cost classifications used in Section D**
+
 | Classification | Meaning |
 |---|---|
 | **Product (inventoriable) costs** | Costs of making or buying goods: direct materials, direct labor, manufacturing overhead. They sit in inventory until the goods are sold, then become cost of goods sold. |
@@ -59,6 +60,7 @@ In a manufacturer, costs flow through three inventory accounts:
 3. **Finished goods inventory:** cost of completed units not yet sold.
 
 **Cost of goods manufactured and sold schedule**
+
 | Step | Formula |
 |---|---|
 | Direct materials used | Beginning raw materials + Purchases – Ending raw materials |
@@ -97,6 +99,7 @@ The three measurement systems differ in how they cost **inputs** (direct materia
 - **Standard costing** uses predetermined standards for all inputs. It supports budgeting, pricing, and **variance analysis** (Section C), and simplifies bookkeeping because inventory is carried at standard cost.
 
 **Advantages and disadvantages**
+
 | | Advantages | Disadvantages |
 |---|---|---|
 | Actual | Reflects actual costs; no variances to dispose of | Late information; volatile unit costs; poor for pricing and control |
