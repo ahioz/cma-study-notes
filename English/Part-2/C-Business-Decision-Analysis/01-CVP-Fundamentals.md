@@ -56,7 +56,7 @@ When these assumptions do not hold (e.g., volume discounts, overtime premiums, s
 > | Fixed costs +$50,000 | 100 × 7,000 – 450,000 | 250,000 | –50,000 |
 > | Volume +10% (7,700 chairs) | 100 × 7,700 – 400,000 | 370,000 | +70,000 |
 >
-> A 10% price cut has the largest effect because it reduces the CM on every unit: to keep income at $300,000 after the price cut, Asir would need to sell (400,000 + 300,000) ÷ 75 = 9,333 chairs, a 33% increase in volume.
+> A 10% price cut has the largest effect because it reduces the CM on every unit: to keep income at $300,000 after the price cut, Asir would need to sell (400,000 + 300,000) ÷ 75 = 9,333.3, or 9,334 chairs, a 33% increase in volume.
 
 ## 1.3 Operating income at different levels of activity (LOS C.1.b)
 
