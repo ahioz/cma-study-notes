@@ -34,8 +34,8 @@ NPV = Σ [CFt ÷ (1 + k)^t] – Initial investment
 > | Year | Cash flow | PV factor at 12% | Present value |
 > |---|---|---|---|
 > | 0 | (1,075,000) | 1.0000 | (1,075,000) |
-> | 1–4 | 350,000 | 3.0373 (annuity) | 1,063,072 |
-> | 5 | 530,000 | 0.5674 | 300,736 |
+> | 1–4 | 350,000 | 3.03735 (annuity) | 1,063,072 |
+> | 5 | 530,000 | 0.567427 | 300,736 |
 > | **NPV** | | | **288,809** (rounded; PV of inflows $1,363,809) |
 >
 > NPV is positive → accept the extrusion line; it is expected to add about $289,000 to the company's value.
@@ -80,7 +80,7 @@ For a single, conventional, **independent** project, NPV, IRR, and PI always giv
 
 **Mutually exclusive projects:** choose the project with the **highest NPV**, even if another has a higher IRR.
 
-**Multiple IRRs:** a project with **non-conventional cash flows** (sign changes more than once, e.g., –, +, – for a mine with large closing costs) can have more than one IRR (as many as the number of sign changes) or no real IRR. IRR is then meaningless; use NPV (or the modified IRR).
+**Multiple IRRs:** a project with **non-conventional cash flows** (sign changes more than once, e.g., –, +, – for a mine with large closing costs) can have more than one IRR (up to the number of sign changes in the cash flow stream) or no real IRR. IRR is then meaningless; use NPV (or the modified IRR).
 
 > **Example 2.3: Multiple IRRs**
 > Cash flows: Year 0: –$100,000; Year 1: +$230,000; Year 2: –$132,000.
@@ -127,7 +127,7 @@ The **crossover rate** is the discount rate at which the NPVs of the two project
 
 - **NPV** assumes that intermediate cash flows are reinvested at the **required rate of return (cost of capital)**.
 - **IRR** assumes reinvestment at the **IRR** itself; for high-IRR projects this is usually unrealistic, overstating the true return.
-- Both methods assume cash flow estimates are known (certainty equivalents) and the discount rate is constant.
+- Both methods treat the cash flow estimates as given point estimates (expected values) and normally apply a single discount rate (constant over the project's life) that reflects the project's risk. Risk is handled separately (sensitivity, scenario, simulation, risk-adjusted rates, or certainty equivalents discounted at the risk-free rate; see Topic 4).
 
 **Modified IRR (MIRR)** corrects the reinvestment problem: it compounds inflows to the end of the project at the cost of capital (terminal value) and finds the rate that equates the PV of outflows with this terminal value:
 

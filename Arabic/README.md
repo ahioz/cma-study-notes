@@ -8,8 +8,8 @@
 
 | الجزء | ملف واحد للجزء كله | الأقسام والموضوعات والقراءة أونلاين |
 |---|---|---|
-| الجزء الأول: التخطيط المالي والأداء والتحليلات | [⬇ تحميل الجزء كاملًا](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/CMA-Part-1-Complete-AR.pdf) (465 صفحة، 4.5 ميجابايت) | [افتح الجزء الأول](Part-1) |
-| الجزء الثاني: الإدارة المالية الاستراتيجية | [⬇ تحميل الجزء كاملًا](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/CMA-Part-2-Complete-AR.pdf) (380 صفحة، 3.8 ميجابايت) | [افتح الجزء الثاني](Part-2) |
+| الجزء الأول: التخطيط المالي والأداء والتحليلات | [⬇ تحميل الجزء كاملًا](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/CMA-Part-1-Complete-AR.pdf) (466 صفحة، 4.6 ميجابايت) | [افتح الجزء الأول](Part-1) |
+| الجزء الثاني: الإدارة المالية الاستراتيجية | [⬇ تحميل الجزء كاملًا](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/CMA-Part-2-Complete-AR.pdf) (382 صفحة، 3.9 ميجابايت) | [افتح الجزء الثاني](Part-2) |
 
 داخل كل جزء تجد: تحميل الجزء كاملًا، أو تحميل قسم واحد، أو تحميل موضوع واحد، أو القراءة أونلاين دون تحميل.
 

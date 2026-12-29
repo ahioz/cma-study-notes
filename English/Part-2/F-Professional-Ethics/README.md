@@ -11,7 +11,7 @@
 | 📄 | **Download one topic at a time** | table below |
 | 📖 | **Read online** without downloading | [Open the topics](2-Read-Online) |
 
-Want all of Part 2 in one file? [⬇ Download the whole Part 2](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/CMA-Part-2-Complete-EN.pdf) (340 pages)
+Want all of Part 2 in one file? [⬇ Download the whole Part 2](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/CMA-Part-2-Complete-EN.pdf) (344 pages)
 
 ### One file per topic
 
@@ -84,7 +84,7 @@ This section tests ethical behavior for individuals and organizations: business 
 
 ## Study tips for this section
 - **Memorize the four principles (H-F-O-R) and four standards (C-C-I-C)**, and practice matching situations to standards.
-- **Know the resolution sequence:** policies → supervisor (unless involved) → higher levels and audit committee → confidential advice → own attorney → resignation; outside parties only for clear legal violations.
+- **Know the resolution guidance (current Statement):** do not ignore the issue; weigh risks and protections against retaliation → follow the organization's policies (including anonymous reporting) → if there are no policies: immediate supervisor (or next level if the supervisor is involved), IMA anonymous helpline, own attorney → if unsuccessful, disassociate. The audit-committee escalation and the "outside parties only for clear legal violations" rule come from the pre-2017 version.
 - **Use the fraud triangle** to analyze cases and recommend controls (opportunity is what organizations control most directly).
 - **Compare the FCPA and UK Bribery Act** (facilitation payments, private bribery, failure to prevent).
 - **Case answers** should name the standards, explain why, and recommend concrete actions.

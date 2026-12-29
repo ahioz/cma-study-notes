@@ -141,7 +141,7 @@ At 7,000 chairs: DOL = 700,000 ÷ 300,000 = **2.33** → a 10% increase in sales
 > - **Indifference point** (same OI): 100Q – 400,000 = 140Q – 600,000 → Q = 200,000 ÷ 40 = **5,000 chairs**
 > - At 7,000 chairs: current OI $300,000; automated OI = 140 × 7,000 – 600,000 = **$380,000**; DOL rises from 2.33 to 2.58.
 >
-> Above 5,000 chairs, automation earns more; below it, the current structure is better. With uncertain demand, automation increases both expected profit and risk (higher breakeven, higher DOL).
+> Above 5,000 chairs, automation earns more; below it, the current structure is better. If expected demand is above 5,000 chairs (as at the planned 7,000), automation raises expected profit, but it always raises risk (higher breakeven and DOL). If demand may fall below 5,000, the current cost structure is safer.
 
 Other uses of sensitivity analysis: spreadsheet "what-if" tables, **expected value** analysis when probabilities of different volumes are known, and **probabilistic** estimates of reaching breakeven.
 

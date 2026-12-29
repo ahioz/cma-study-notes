@@ -68,7 +68,7 @@ Sales
 > **Evaluation:**
 > - The Electronics manager's controllable margin ($210,000) shows reasonable management performance.
 > - But the Electronics **segment** margin is only $40,000, because of heavy traceable fixed costs decided by head office (e.g., expensive store fit-outs). Head office should review that investment.
-> - Should Electronics be dropped? It still covers its own traceable costs ($40,000 positive segment margin), so dropping it would reduce company operating income by $40,000 (unless the traceable costs can be avoided and resources used better). If $125,000 of head office costs were allocated to it, it would show a loss of $85,000, which would be misleading (Section 2.5).
+> - Should Electronics be dropped? It still covers its own traceable costs ($40,000 positive segment margin). If all of its traceable fixed costs would disappear with it, dropping it would reduce company operating income by $40,000. If some traceable costs could not be avoided (for example, depreciation on store fit-outs already made), the drop in income would be even larger. Dropping it would make sense only if the avoidable costs exceed the contribution margin lost, or the freed resources could earn more elsewhere. If $125,000 of head office costs were allocated to it, it would show a loss of $85,000, which would be misleading (Section 2.5).
 
 ## 2.4 Identifying segments (LOS C.2.e)
 
@@ -100,7 +100,7 @@ When a common cost must be allocated (for pricing, cost reimbursement contracts,
 | Method | How it works | Effect |
 |---|---|---|
 | **Stand-alone cost allocation** | Allocate in proportion to the cost each user would incur on its **own** (stand-alone cost) | Treats users as equals; each shares the savings from sharing |
-| **Incremental cost allocation** | Rank users; the **primary** user bears its stand-alone cost; the next user bears only the **incremental** cost of adding it, and so on | Favors the incremental users; the primary user bears most of the cost. Users may argue about who is "primary" |
+| **Incremental cost allocation** | Rank users; the **primary** user bears its stand-alone cost; the next user bears only the **incremental** cost of adding it, and so on | The primary user bears its full stand-alone cost (none of the savings from sharing). The incremental user(s) bear only the additional cost and so capture all of the savings. Users may argue about who is "primary" |
 
 > **Example 2.3: Allocating a shared IT system**
 > Two divisions share a cloud platform that costs **$300,000** a year. If each bought its own system: Division A would pay **$240,000**, Division B **$120,000** (total stand-alone cost $360,000; sharing saves $60,000).
@@ -155,7 +155,7 @@ A transfer should take place (from the company's point of view) if the minimum �
 >
 > **Case A: the Components Division has excess capacity** (it cannot sell more valves outside).
 > - Opportunity cost = 0. Minimum transfer price = **$30**.
-> - Maximum = **$55**. Any price from $30 to $55 benefits the company (it saves $55 – $30 = $25 per valve compared with buying outside).
+> - Maximum = **$55**. Any transfer price from $30 to $55 is acceptable to both divisions, so the transfer will happen. The company saves $55 – $30 = $25 per valve whatever price in that range is chosen. The price only decides how that $25 is split between the two divisions.
 > - A **full-cost** transfer price of $42 still works here; but if the buyer were offered the valve outside at $40, it would buy outside, even though the company would be $10 per valve worse off ($40 – $30). This is a classic suboptimal decision caused by full-cost transfer pricing.
 >
 > **Case B: the Components Division is at full capacity** (every internal sale replaces an outside sale).

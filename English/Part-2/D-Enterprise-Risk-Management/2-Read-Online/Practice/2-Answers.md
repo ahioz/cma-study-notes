@@ -62,7 +62,7 @@
 
 **22. D.** (100,000 – 20,000) – 50,000 = **$30,000**. *Why not the others:* A ignores the cost of controls; B is the cost of controls; C reverses the sign.
 
-**23. C.** Risk appetite is set by the board in the context of strategy. *Why not the others:* A is the maximum risk it can bear; B is the acceptable variation around objectives; D is risk after responses.
+**23. C.** Risk appetite is set by management and approved/overseen by the board, in the context of strategy. *Why not the others:* A is the maximum risk it can bear; B is the acceptable variation around objectives; D is risk after responses.
 
 **24. A.** Capacity depends on capital, liquidity, and obligations; appetite should be within it. *Why not the others:* B is what it is willing to accept; C is risk before responses; D is acceptable variation.
 
@@ -74,7 +74,7 @@
 
 **28. B.** Matching currency of liabilities and revenues offsets exposure without derivatives. *Why not the others:* A is a derivative hedge; C is risk transfer through insurance; D reduces operational risk.
 
-**29. A.** Scores: A 10, B **16**, C 10, D 9. *Why not the others:* B has the highest impact but a lower score; C has the highest likelihood but a lower score; D has the lowest score.
+**29. A.** Scores: Risk A 2 × 5 = 10, Risk B 4 × 4 = **16**, Risk C 5 × 2 = 10, Risk D 3 × 3 = 9. *Why not the others:* B (Risk A) has the highest impact but a score of only 10; C (Risk C) has the highest likelihood but a score of only 10; D (Risk D) has the lowest score, 9.
 
 **30. C.** Traditional approaches manage risks separately by function. *Why not the others:* A describes traditional risk management; B ERM involves the board and all managers; D no approach can.
 

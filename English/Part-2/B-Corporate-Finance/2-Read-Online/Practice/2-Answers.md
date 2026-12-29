@@ -71,9 +71,9 @@
 
 **25. D.** 8% × (1 – 0.20) = **6.4%**. *Why not the others:* A ignores the tax deduction for interest; B is only the tax saving; C adds the tax effect instead of subtracting it.
 
-**26. C.** 6 ÷ (80 × 0.96) = 6 ÷ 76.80 = **7.81%**. *Why not the others:* A ignores flotation costs; B multiplies the dividend by (1 – flotation); D deducts 4% × 7.5% incorrectly.
+**26. C.** 6 ÷ (80 × 0.96) = 6 ÷ 76.80 = **7.81%**. *Why not the others:* A ignores flotation costs (6 ÷ 80); B is the dividend net of 4% (6 × 0.96 = $5.76) misread as a percentage; D applies the flotation cost to the dividend instead of the price ((6 × 0.96) ÷ 80 = 7.20%), which lowers the cost instead of raising it.
 
-**27. A.** 0.40 × 5% + 0.60 × 12% = 2.0% + 7.2% = **9.2%**. *Why not the others:* B is a simple average; C swaps the weights; D adds the two costs.
+**27. A.** 0.40 × 5% + 0.60 × 12% = 2.0% + 7.2% = **9.2%**. *Why not the others:* B is a simple average; C swaps the weights: 0.60 × 5% + 0.40 × 12% = 7.8%; D adds the two costs.
 
 **28. B.** 2.00 ÷ (40 × 0.90) + 5% = 5.56% + 5% = **10.56%**. *Why not the others:* A is the cost of retained earnings (no flotation); C subtracts flotation from the cost; D omits growth.
 

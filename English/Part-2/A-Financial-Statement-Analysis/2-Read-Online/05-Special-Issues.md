@@ -98,7 +98,7 @@ Financial statements based on **historical cost** do not adjust for changes in t
 > **Example 5.3: Effect of a change in estimate on ratios**
 > At the start of 2026, Jizan Plastics owns equipment costing $800,000, depreciated straight-line over 5 years with no residual value; after 2 years its book value is $480,000. The company revises the total useful life to 8 years (6 years remaining).
 > - Old annual depreciation: $160,000; new annual depreciation: 480,000 ÷ 6 = **$80,000**.
-> - Pre-tax income rises by $80,000 in 2026 (and each of the next 5 years); with a 25% tax rate, net income rises by $60,000.
+> - Pre-tax income is $80,000 higher than under the old estimate in 2026, 2027 and 2028 (after tax at 25%, $60,000 a year). In 2029–2031 it is $80,000 lower, because depreciation continues after the asset would have been fully depreciated under the old life. Total depreciation is unchanged at $480,000. The change shifts expense into later years. It does not eliminate expense.
 > - Net margin, ROA, ROE, and EPS all increase, with no change in operations. An analyst comparing 2026 with 2025 should adjust for this change to assess underlying performance, and consider whether the new estimate is reasonable.
 
 ## 5.6 Book value vs. market value; accounting profit vs. economic profit (LOS A.4.d)
@@ -117,6 +117,7 @@ Financial statements based on **historical cost** do not adjust for changes in t
 > - Net income (accounting profit) = $504,000.
 > - NOPAT = 790 × (1 – 0.25) = $592,500.
 > - Invested capital at the beginning of 2026 = interest-bearing debt (100 + 0 + 1,200 = 1,300) + equity 1,950 = $3,250,000.
+> - On the CMA exam, invested capital is commonly measured as total assets – current liabilities (long-term debt + equity). For Najd: 3,800 – 650 = 3,150; capital charge 315; EVA = 592.5 – 315 = 277.5 (all in $000). Some analysts use interest-bearing debt + equity (3,250 here). Use the definition the question gives. The worked figures below use the 3,250 base.
 > - Weighted average cost of capital (WACC) = 10% → capital charge = $325,000.
 > - **EVA = 592,500 – 325,000 = $267,500.**
 >

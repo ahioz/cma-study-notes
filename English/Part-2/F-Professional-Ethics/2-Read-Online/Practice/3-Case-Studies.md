@@ -39,7 +39,7 @@ Gulf Medical Supplies, a mid-sized distributor, has one accounts payable clerk, 
 
 ## Case 3: Red Sea Data Services (bribery, data ethics, and culture)
 
-Red Sea Data Services, a Saudi technology company listed in London and with a subsidiary in the United States, is bidding for a government contract in another country. A local agent proposes a "success fee" of 8% of the contract value, part of which he says will go to "officials who can speed up the evaluation." The company also plans to use an AI model trained on customer data to set personalized prices for its cloud services; the data were collected for billing purposes. The sales director tells the team: "We need this contract at any cost; legal can sort out the details later."
+Red Sea Data Services, a Saudi technology company listed in London with a sales office and staff in the UK, American depositary receipts (ADRs) listed on a US stock exchange, and a subsidiary in the United States, is bidding for a government contract in another country. A local agent proposes a "success fee" of 8% of the contract value, part of which he says will go to "officials who can speed up the evaluation." The company also plans to use an AI model trained on customer data to set personalized prices for its cloud services; the data were collected for billing purposes. The sales director tells the team: "We need this contract at any cost; legal can sort out the details later."
 
 **Required:**
 1. Evaluate the agent's proposal under the US FCPA and the UK Bribery Act.
@@ -71,22 +71,23 @@ Red Sea Data Services, a Saudi technology company listed in London and with a su
 
 **3. Resolution steps**
 
-1. Refuse to make unsupported entries; document the request, the facts, and her analysis.
-2. Follow Najd's policies on ethical issues (code of conduct, ethics or compliance office, hotline).
-3. Because the CFO (her supervisor's level) is involved, raise the matter with the **next higher level**, e.g., the CEO, and, if unresolved or if senior management is involved, the **audit committee** or board.
-4. Seek confidential advice from an **IMA Ethics Counselor** or another impartial advisor.
-5. **Consult her own attorney** about her legal obligations and rights (including whistleblower protections).
-6. If the issue cannot be resolved internally, consider **resigning**.
+1. **Do not ignore the request**: refuse to make unsupported entries. Keeping a record of the request, the facts, and her analysis is good practice.
+2. Consider **all the risks involved** and whether **protections against retaliation** exist.
+3. **Follow Najd's established policies** on ethical issues (code of conduct, ethics or compliance office), including an **anonymous reporting system** if one is available. (A listed company's policies often route accounting concerns to the audit committee; that comes from the company's own policies and governance rules, not from the IMA Statement.)
+4. **If Najd had no established policies**, Layla should consider discussing the matter with her immediate supervisor; because the CFO is involved, she would present it to the **next level of management**, e.g., the CEO. Steps 5 to 7 below are the other courses of action the Statement lists for that situation; even where policies exist, nothing prevents Layla from calling the helpline or consulting her own attorney.
+5. Call **IMA's anonymous helpline** for guidance on how the Statement applies.
+6. **Consult her own attorney** about her legal obligations, rights, and risks (including whistleblower protections).
+7. If resolution efforts are not successful, consider **disassociating** from the company (e.g., resigning).
 
 **4. Outside parties**
 
-Under the IMA guidance, communicating with outside authorities is generally not appropriate unless Layla believes there is a **clear violation of the law** or a legal requirement to report. If the misstatements were recorded and management and the audit committee refused to correct them, the matter could become a clear legal violation (securities fraud), and Layla, after taking legal advice, might report to the regulator; laws such as SOX and the Dodd-Frank Act protect whistleblowers in the US context.
+The current IMA Statement does not contain a separate rule on contacting outside parties. Layla should use the organization's policies first, and the **Confidentiality** standard allows disclosure of confidential information only when she is **authorized or legally required** to disclose it; her own attorney can advise her on any legal obligations, rights, and risks. (Earlier, pre-2017 versions of the Statement said that outside communication was not appropriate unless there was a clear violation of law; many textbooks still cite this.) If the misstatements were recorded and management and the audit committee refused to correct them, the matter could become a clear legal violation (securities fraud), and Layla, after taking legal advice, might report to the regulator; laws such as SOX and the Dodd-Frank Act protect whistleblowers in the US context.
 
 ## Case 2 solution: Gulf Medical Supplies
 
 **1. Type of scheme**
 
-A **fictitious (shell) vendor billing scheme**, a form of **asset misappropriation** (fraudulent disbursements). Because a relative is involved, it may also involve a **conflict of interest** (corruption).
+A **fictitious (shell) vendor billing scheme**, a form of **asset misappropriation** (fraudulent disbursements). The relative's bank account indicates that Hassan controls the vendor. Because no goods or services appear to have been provided, the ACFE classifies this as a **shell-company billing scheme**, not a conflict of interest. It would be a **conflict-of-interest (corruption)** scheme only if Al Noor were a real business that actually performed services while Hassan concealed his interest.
 
 **2. Red flags and fraud triangle**
 
@@ -112,8 +113,8 @@ The auditor should document the evidence, follow the company's investigation pol
 
 **1. FCPA and UK Bribery Act**
 
-- **FCPA:** the company has a US subsidiary (and may be an issuer if it has US-listed securities); payments to foreign officials through an agent to influence a contract award or "speed up" a discretionary evaluation are prohibited bribery. This is not a facilitating payment for a routine non-discretionary action. Knowledge or reasonable suspicion of the agent's intent is enough for liability. Accounting provisions would also be violated if the payment were disguised as a "success fee."
-- **UK Bribery Act:** as a company carrying on business in the UK (listed in London), Red Sea can be liable for bribing a foreign public official and for **failing to prevent bribery** by its agent; there is **no facilitation payment exception**. Its only defense would be **adequate procedures**.
+- **FCPA:** Red Sea itself is covered as an **issuer**, because its ADRs are listed on a US exchange. (Owning a US subsidiary would not by itself bring the Saudi parent under the FCPA; without the US listing, the parent would be covered only if it or its agent took an act in furtherance of the bribe within US territory, or on agency or conspiracy grounds, e.g., if it directed the subsidiary's involvement.) The **US subsidiary** is a domestic concern and would be liable if it or its employees took part. Payments to foreign officials through an agent to influence a contract award or "speed up" a discretionary evaluation are prohibited bribery. This is not a facilitating payment for a routine non-discretionary action. Knowledge of the agent's intent, awareness of a high probability that part of the fee will go to officials, or deliberately ignoring the red flags (willful blindness) is enough for liability; here the agent has said so openly. Because Red Sea is an issuer, disguising the payment as a "success fee" would also violate the **accounting provisions** (books and records, internal controls), which apply only to issuers.
+- **UK Bribery Act:** because Red Sea carries on part of its business in the UK (its UK sales office and staff; a London listing alone would not be enough), it can be liable under section 7 for **failing to prevent bribery** by an associated person such as its agent, wherever in the world the bribery occurs. Liability for the separate offense of bribing a foreign public official (section 6) would require an act in the UK or a close connection to the UK (e.g., if a UK-incorporated entity or a British employee were involved). There is **no facilitation payment exception**, and the only defense to the section 7 offense is **adequate procedures**.
 - **Conclusion:** reject the proposal; investigate the agent; consider reporting obligations with legal counsel.
 
 **2. Anti-bribery procedures**

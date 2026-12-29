@@ -173,7 +173,7 @@ Answer all questions before checking [Answers.md](2-Answers.md). Allow about 1.5
 **27.** A company's target structure is 40% debt and 60% equity. The after-tax cost of debt is 5% and the cost of equity is 12%. The WACC is:
 - A. 9.2%
 - B. 8.5%
-- C. 9.8%
+- C. 7.8%
 - D. 17.0%
 
 **28.** Next year's dividend is $2.00, the share price is $40, growth is 5%, and flotation costs are 10%. The cost of new common equity is closest to:

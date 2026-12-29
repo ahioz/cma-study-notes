@@ -93,7 +93,7 @@ where k is the market (required) yield per period and n the number of periods. F
 
 **Key relationships**
 - Bond prices move **inversely** to interest rates.
-- Longer maturity and lower coupons → greater price sensitivity to rate changes (§2.7).
+- Longer maturity and lower coupons → greater price sensitivity to rate changes (§2.8).
 - As maturity approaches, a bond's price moves toward par.
 - **Current yield** = annual coupon ÷ price (70 ÷ 932.90 = 7.5%); **yield to maturity (YTM)** = the discount rate that equates the price with the PV of all cash flows (the bond's internal rate of return; 8% here); **yield to call** assumes the bond is called at the first call date.
 
@@ -199,7 +199,7 @@ Relative valuation estimates value by applying a **multiple** from comparable co
 - Advantages to the issuer: lower coupon than straight debt; a way to issue equity at a price above today's (deferred equity); fewer covenants. Disadvantages: dilution if converted; if the share price does not rise, the company is left with debt.
 
 > **Example 2.7: Convertible bond**
-> Jizan Telecom issues $1,000 convertible bonds with a conversion price of $40 → conversion ratio = 1,000 ÷ 40 = **25 shares**. The share price is $36, so the conversion value = 25 × 36 = **$900**. The straight bond value is $950, and the convertible trades at $1,020: conversion premium = 1,020 – 900 = $120 (13.3% over conversion value). Conversion is attractive only if the share price rises above $40.80 (1,020 ÷ 25).
+> Jizan Telecom issues $1,000 convertible bonds with a conversion price of $40 → conversion ratio = 1,000 ÷ 40 = **25 shares**. The share price is $36, so the conversion value = 25 × 36 = **$900**. The straight bond value is $950, and the convertible trades at $1,020: conversion premium = 1,020 – 900 = $120 (13.3% over conversion value). Conversion value exceeds par once the share price is above the $40 conversion price; it would exceed today's market price of the bond ($1,020) only above $40.80 (1,020 ÷ 25). While the bond trades at a premium over conversion value, holders normally keep (or sell) the bond rather than convert; conversion is usually triggered by a call or happens at maturity.
 
 **Warrants** give the holder the right to buy shares from the **company** at a fixed **exercise price** for a set period (often several years). They are usually attached to bonds or preferred stock as a "sweetener" to lower the interest rate.
 - Intrinsic value of a warrant = (Share price – Exercise price) × shares per warrant (if positive).

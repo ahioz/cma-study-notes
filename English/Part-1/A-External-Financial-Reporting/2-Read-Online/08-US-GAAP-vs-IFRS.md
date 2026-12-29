@@ -67,7 +67,7 @@ Other employee benefits (short-term absences, termination benefits) are broadly 
 | | U.S. GAAP (ASC 730) | IFRS (IAS 38) |
 |---|---|---|
 | **Research** costs | Expensed | Expensed |
-| **Development** costs | **Expensed** as incurred (with exceptions: software to be sold after **technological feasibility** is established; internal-use software costs in the **application development stage**; certain costs in specific industries) | **Capitalized** as an intangible asset when **all six criteria** are met; expensed before that |
+| **Development** costs | **Expensed** as incurred (with exceptions: software to be sold after **technological feasibility** is established; internal-use software costs in the **application development stage** (ASU 2025-06 replaces the stage model with a "probable-to-complete" threshold, effective for annual periods beginning after 15 December 2027; early adoption permitted); certain costs in specific industries) | **Capitalized** as an intangible asset when **all six criteria** are met; expensed before that |
 
 **IFRS capitalization criteria for development costs** (the entity must demonstrate all of them):
 1. **Technical feasibility** of completing the asset so it will be available for use or sale.
@@ -222,13 +222,13 @@ Both frameworks require capitalization of borrowing costs directly attributable 
 6. U.S. GAAP impairment uses an **undiscounted** cash flow screen; IFRS compares carrying amount with **recoverable amount** (the higher of fair value less costs of disposal and value in use).
 7. IFRS 16 has **one** lessee model with a **low-value** exemption; ASC 842 has **two** lessee models and no low-value exemption.
 8. IFRS **requires component depreciation** and annual reviews of useful lives.
-9. Under IFRS, pension **remeasurements stay in OCI** forever; under U.S. GAAP, they are amortized into net income.
+9. Under IFRS, pension **remeasurements stay in OCI** forever; under U.S. GAAP, net actuarial gains and losses in AOCI are amortized into net income to the extent they exceed the corridor (or recognized immediately if that policy is elected); prior service cost is amortized.
 
 ---
 
 ## Key takeaways
 - Share-based payments: IFRS requires graded attribution and estimated forfeitures; U.S. GAAP allows policy choices.
-- Pensions: U.S. GAAP uses expected returns and amortizes OCI items into net income; IFRS uses net interest and never recycles remeasurements.
+- Pensions: U.S. GAAP uses expected returns and amortizes OCI items into net income (actuarial gains and losses only above the corridor); IFRS uses net interest and never recycles remeasurements.
 - Intangibles: IFRS capitalizes development costs (six criteria) and allows revaluation with an active market; U.S. GAAP does neither.
 - Inventory: IFRS bans LIFO, uses lower of cost and NRV, and reverses write-downs.
 - Leases: U.S. GAAP has a dual model; IFRS a single model.

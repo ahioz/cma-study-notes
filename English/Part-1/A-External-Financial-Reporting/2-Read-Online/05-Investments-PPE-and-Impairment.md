@@ -213,7 +213,7 @@ An asset (or disposal group) is **held for sale** when management commits to a p
 | **Indefinite life** | Trademarks and broadcast licenses expected to be renewed indefinitely at little cost | **Not amortized** | Tested **at least annually** (and when indicators arise). Optional qualitative assessment first; then **one step**: loss = carrying amount – fair value (no recoverability test) |
 | **Goodwill** | Arises only in a business combination | **Not amortized** (public companies) | At least annually at the **reporting unit** level (see below) |
 
-**Internally developed intangibles:** under U.S. GAAP, research and development costs are generally **expensed** (exceptions: certain software development costs after technological feasibility, and internal-use software in the application development stage). IFRS requires **development** costs to be capitalized once specific criteria are met (Topic 8).
+**Internally developed intangibles:** under U.S. GAAP, research and development costs are generally **expensed** (exceptions: certain software development costs after technological feasibility, and internal-use software in the application development stage (ASU 2025-06 replaces the stage model with a "probable-to-complete" threshold, effective for annual periods beginning after 15 December 2027; early adoption permitted)). IFRS requires **development** costs to be capitalized once specific criteria are met (Topic 8).
 
 ## 5.9 Goodwill impairment (U.S. GAAP, ASC 350, after ASU 2017-04)
 

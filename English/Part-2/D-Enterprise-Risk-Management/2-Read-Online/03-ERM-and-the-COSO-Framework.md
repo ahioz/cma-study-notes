@@ -42,7 +42,7 @@ In the 2017 COSO framework, ERM consists of five interrelated components (§3.7)
 
 ## 3.2 Event identification (LOS D.u)
 
-An **event** is an occurrence (internal or external) that affects the achievement of objectives. Events with negative effects are **risks**; those with positive effects are **opportunities**.
+An **event** is an occurrence (internal or external) that affects the achievement of objectives. COSO 2004 called events with negative effects *risks* and events with positive effects *opportunities*. COSO 2017 defines **risk** as the possibility that events will occur and affect the achievement of strategy and business objectives, so risk can include both negative effects and positive ones (upside and opportunities).
 
 **Factors that give rise to events:**
 - **External:** economic (prices, interest rates, demand), natural environment (climate, disasters), political (laws, regulation, elections), social (demographics, consumer behavior), technological (disruption, cyber threats).
@@ -113,9 +113,9 @@ Net benefit = Reduction in expected loss (and other benefits) – Cost of the re
 > | Do nothing (retain) | 0 | 400,000 | 400,000 | — |
 > | A: Keep a backup supplier on standby | 90,000 | 250,000 | 340,000 | 60,000 |
 > | B: Dual sourcing (split purchases) | 220,000 | 60,000 | 280,000 | 120,000 |
-> | C: Business interruption insurance | 150,000 | 120,000 | 270,000 | **130,000** |
+> | C: Contingent business interruption insurance (covers lost profits when a named key supplier's operations are stopped by insured physical damage at its premises) | 150,000 | 120,000 | 270,000 | **130,000** |
 >
-> On expected cost alone, insurance (C) is cheapest. But insurance only **compensates** for the loss; it does not keep products flowing to customers. Dual sourcing (B) protects customer relationships and market share, which are hard to quantify. A risk-averse company that values supply continuity might choose B (or B plus a smaller insurance policy). The recommendation should explain both quantitative and qualitative considerations.
+> On expected cost alone, insurance (C) is cheapest. But insurance only **compensates** for the loss; it does not keep products flowing to customers. Dual sourcing (B) protects customer relationships and market share, which are hard to quantify. A risk-averse company that values supply continuity might choose B (or B plus a smaller insurance policy). The recommendation should explain both quantitative and qualitative considerations. Note that standard business interruption insurance covers only interruptions caused by damage to the company's own property; supplier disruptions need contingent business interruption cover.
 
 Considerations in cost-benefit analysis: benefits are often uncertain and hard to quantify (reputation, customer loyalty); some responses are legally required regardless of cost; and residual risk must fit within risk appetite.
 

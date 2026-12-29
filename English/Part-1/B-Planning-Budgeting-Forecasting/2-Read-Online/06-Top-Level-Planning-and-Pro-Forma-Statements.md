@@ -79,7 +79,7 @@ If the pro forma results do not meet the objectives, management revises the plan
 > | Item | Source / working | 31 Dec 2026 |
 > |---|---|---|
 > | Cash | Cash budget (Schedule 9) | 190,150 |
-> | Accounts receivable | 150,000 + sales 2,340,000 – collections 2,238,000 – bad debts written off 46,800 (= 38% × Q4 sales) | 205,200 |
+> | Accounts receivable | 150,000 + sales 2,340,000 – collections 2,238,000 – bad debts written off 46,800 (2% × 2,340,000) = 205,200 (check: 38% × Q4 sales of 540,000) | 205,200 |
 > | Raw materials | 6,600 kg × $4 (Schedule 6) | 26,400 |
 > | Finished goods | 1,700 units × $37 (Schedule 6) | 62,900 |
 > | PP&E at cost | 1,200,000 + capital expenditure 250,000 | 1,450,000 |

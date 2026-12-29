@@ -17,7 +17,7 @@ The **Sarbanes-Oxley Act of 2002** was passed in the United States after major a
 | **201** | Prohibits auditors from providing certain **non-audit services** to audit clients (bookkeeping, financial information systems design, appraisal, internal audit outsourcing, legal and expert services unrelated to the audit, among others); other services, such as tax work, require audit committee pre-approval |
 | **203** | **Rotation** of the lead and reviewing audit partner every **5 years** |
 | **301** | The **audit committee** must be made up of **independent** directors; it is directly responsible for appointing, compensating, and overseeing the external auditor, and must set up procedures for receiving complaints (including anonymous employee submissions) |
-| **302** | The **CEO and CFO certify** each annual and quarterly report: they have reviewed it; it contains no untrue statement or omission of a material fact; the financial statements fairly present the financial condition and results; they are responsible for internal controls and have evaluated them within 90 days; and they have disclosed to the auditors and audit committee all significant deficiencies, material weaknesses, and any fraud involving management or employees with a significant role in internal control |
+| **302** | The **CEO and CFO certify** each annual and quarterly report: they have reviewed it; it contains no untrue statement or omission of a material fact; the financial statements fairly present the financial condition and results; they are responsible for establishing and maintaining disclosure controls and ICFR, and have evaluated the effectiveness of disclosure controls as of the end of the period covered by the report (the original statute said within 90 days before the report); and they have disclosed to the auditors and audit committee all significant deficiencies, material weaknesses, and any fraud involving management or employees with a significant role in internal control |
 | **401** | Disclosure of material **off-balance-sheet** arrangements; pro forma figures must be reconciled to GAAP |
 | **404(a)** | **Management's report on internal control over financial reporting (ICFR):** management's responsibility for ICFR, the framework used (usually COSO), and management's assessment of its effectiveness at year end |
 | **404(b)** | The **external auditor attests** to (gives an opinion on) the effectiveness of ICFR. Non-accelerated filers (smaller public companies) are exempt from 404(b) |
@@ -64,7 +64,7 @@ AS 2201 also requires the audit of ICFR to be **integrated** with the financial 
 
 The **FCPA (1977)** is a US law with two parts:
 
-1. **Anti-bribery provisions:** prohibit US companies, issuers, their officers, employees, and agents (and foreign persons acting in the US) from paying or offering anything of value to **foreign officials** to obtain or keep business. Limited exceptions include **facilitating ("grease") payments** for routine government actions (such as processing visas), payments lawful under the written laws of the foreign country, and reasonable bona fide expenses (such as product demonstrations).
+1. **Anti-bribery provisions:** prohibit US companies, issuers, their officers, employees, and agents (and foreign persons acting in the US) from paying or offering anything of value to **foreign officials** to obtain or keep business. There is one **exception**, for **facilitating ("grease") payments** for routine government actions (such as processing visas), and two **affirmative defenses**: the payment was lawful under the written laws of the foreign country, or it was a reasonable, bona fide expenditure (such as travel for a product demonstration).
 
 2. **Accounting provisions** (apply to **issuers**, companies registered with the SEC, whether or not they operate abroad):
    - **Books and records provision:** keep books, records, and accounts that, in reasonable detail, **accurately and fairly reflect** transactions and dispositions of assets.
@@ -102,7 +102,7 @@ The framework is often shown as a **cube**: the three categories of objectives (
 
 Organizations can reduce **opportunity** most directly through internal control.
 
-**COSO Enterprise Risk Management (ERM) framework** (2004, updated 2017 as *ERM–Integrating with Strategy and Performance*) is broader than internal control: it links risk to strategy, risk appetite, and performance. It is covered in Part 2, Section C.
+**COSO Enterprise Risk Management (ERM) framework** (2004, updated 2017 as *ERM–Integrating with Strategy and Performance*) is broader than internal control: it links risk to strategy, risk appetite, and performance. It is covered in Part 2, Section D (Risk Management).
 
 ## 2.6 Assessing and mitigating risk (LOS E.1.v)
 
@@ -192,8 +192,8 @@ When a deficiency is found, management should:
 ## 2.10 Exam traps
 
 1. **SOX 302** = CEO/CFO certification; **SOX 404** = management's ICFR report (a) and auditor attestation (b); **906** = criminal penalties for false certification.
-2. The **PCAOB** is overseen by the SEC and sets standards for audits of public companies only.
-3. AS 2201 requires a **top-down, risk-based** approach starting with entity-level controls.
+2. The **PCAOB** is overseen by the SEC and sets standards for audits of SEC issuers (and SEC-registered broker-dealers), not private companies.
+3. AS 2201 requires a **top-down, risk-based** approach: begin at the financial statement level, then entity-level controls, then significant accounts and relevant assertions.
 4. FCPA **accounting provisions** apply to all SEC issuers, including those with no foreign operations.
 5. COSO: **5 components, 17 principles**; all must be present and functioning and operate together.
 6. The **fraud triangle**: pressure, opportunity, rationalization; controls reduce opportunity.

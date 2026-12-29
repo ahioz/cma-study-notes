@@ -41,7 +41,7 @@ A warranty is a promise that a product will work as agreed. Under ASC 606 / IFRS
 | What it promises | The product meets agreed specifications (it works as intended) | A **service in addition** to that assurance, e.g., extended coverage, maintenance |
 | How to identify it | Required by law, short coverage period, covers defects existing at the sale | **Sold separately** (customer can choose to buy it), or provides coverage beyond normal defects or a longer period |
 | Separate performance obligation? | **No** | **Yes** |
-| Accounting | **Cost accrual approach:** recognize warranty **expense** and a **warranty liability (provision)** for the estimated cost **in the year of sale**, following ASC 460 (contingencies) / IAS 37 | **Allocate part of the transaction price** to the warranty; record a **contract liability (unearned warranty revenue)**; recognize the revenue **over the warranty period** (usually straight-line, or as costs are incurred); costs of servicing it are expensed as incurred |
+| Accounting | **Cost accrual approach:** recognize warranty **expense** and a **warranty liability (provision)** for the estimated cost **in the year of sale**, following ASC 460-10 (Guarantees: product warranties), which applies the loss-contingency criteria of ASC 450-20 / IAS 37 | **Allocate part of the transaction price** to the warranty; record a **contract liability (unearned warranty revenue)**; recognize the revenue **over the warranty period** (usually straight-line, or as costs are incurred); costs of servicing it are expensed as incurred |
 | Effect on revenue in the year of sale | Full sales price recognized as revenue | Revenue reduced by the amount allocated to the warranty |
 
 > **Example 6.2**

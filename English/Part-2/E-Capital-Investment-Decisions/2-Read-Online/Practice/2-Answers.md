@@ -46,7 +46,7 @@
 
 **14. B.** 30,000 × 3.7908 – 100,000 = **$13,724**. *Why not the others:* A uses undiscounted cash flows; C is the PV of the inflows; D applies 10% to one year's cash flow.
 
-**15. A.** The annuity factor that equates 30,000 × factor with 100,000 is 3.333, which for 5 years corresponds to about **15.2%**. *Why not the others:* B divides one year's cash flow by the investment; C is the hurdle rate; D divides annual cash flow by total cash inflows.
+**15. A.** The annuity factor that equates 30,000 × factor with 100,000 is 3.333, which for 5 years corresponds to about **15.2%**. *Why not the others:* B divides one year's cash flow by the investment; C is the hurdle rate; D is far too low: at 6% the PV of the inflows (30,000 × 4.2124 = $126,371) is well above the $100,000 cost, so NPV is not zero.
 
 **16. C.** NPV > 0 exactly when the IRR exceeds the discount rate (conventional projects). *Why not the others:* A would mean a negative NPV; B would mean NPV = 0; D the relationship is defined.
 
@@ -72,13 +72,13 @@
 
 **27. D.** 240,000 ÷ 60,000 = **4.0 years**. *Why not the others:* A is the project life; B inverts the ratio; C uses 6 years × 60%.
 
-**28. A.** After 2 years $70,000 is recovered; the remaining $30,000 ÷ $50,000 = 0.6 → **2.6 years**. *Why not the others:* B ignores the unrecovered amount; C does not interpolate within Year 3; D assumes $40,000 is needed in Year 3.
+**28. A.** After 2 years $70,000 is recovered; the remaining $30,000 ÷ $50,000 = 0.6 → **2.6 years**. *Why not the others:* B ignores the unrecovered amount; C does not interpolate within Year 3; D understates the fraction of Year 3 needed: the $30,000 still unrecovered is 0.6 of Year 3's $50,000, not 0.5.
 
 **29. A.** Discounted cash flows are smaller, so recovery takes longer (for a positive discount rate). *Why not the others:* B the opposite; C only if the discount rate is zero; D they are directly related.
 
 **30. B.** Profitable long-term cash flows are not considered. *Why not the others:* A it is simple; C the opposite; D it can.
 
-**31. C.** PVs: 27,273 and 24,793; after Year 1, 22,727 remains; 22,727 ÷ 24,793 = 0.92 → **1.92 years**. *Why not the others:* A is the simple payback; B does not interpolate; D uses undiscounted Year 1 and discounted Year 2 cash flows inconsistently.
+**31. C.** PVs: 27,273 and 24,793; after Year 1, 22,727 remains; 22,727 ÷ 24,793 = 0.92 → **1.92 years**. *Why not the others:* A is the simple payback; B does not interpolate; D divides the unrecovered $22,727 by Year 1's PV ($27,273) instead of Year 2's PV ($24,793).
 
 **32. D.** Shorter paybacks reduce exposure to distant, uncertain cash flows. *Why not the others:* A NPV does; B it ignores later cash flows; C the cutoff is arbitrary.
 

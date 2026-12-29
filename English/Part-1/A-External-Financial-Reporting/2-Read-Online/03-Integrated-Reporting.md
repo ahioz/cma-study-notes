@@ -11,7 +11,7 @@ Traditional financial statements explain what happened to **financial capital**.
 
 **Integrated reporting (<IR>)** tries to fix this by explaining, in one concise communication, **how an organization creates, preserves, or erodes value over time**.
 
-**Who sets it:** the *International <IR> Framework* was first issued in 2013 by the International Integrated Reporting Council (IIRC) and revised in January 2021. The IIRC merged into the Value Reporting Foundation, which consolidated into the **IFRS Foundation** in 2022. The Framework is now maintained by the IFRS Foundation, alongside the ISSB's sustainability disclosure standards. It is **principles-based and voluntary** in most countries (South Africa's Johannesburg Stock Exchange is the best-known case where listed companies are expected to apply it on an "apply or explain" basis).
+**Who sets it:** the *International <IR> Framework* was first issued in 2013 by the International Integrated Reporting Council (IIRC) and revised in January 2021. The IIRC merged into the Value Reporting Foundation, which consolidated into the **IFRS Foundation** in 2022. The Framework is now maintained by the IFRS Foundation, alongside the ISSB's sustainability disclosure standards. It is **principles-based and voluntary** in most countries (South Africa is the best-known exception: the JSE Listings Requirements require listed companies to publish an integrated report, and the King Code (King V, released October 2025 and effective for financial years beginning on or after 1 January 2026, on an "apply and explain" basis) refers to integrated reporting).
 
 ---
 
@@ -150,7 +150,7 @@ The content elements are framed as **questions**. They are linked, not stand-alo
 ## 3.7 Integrated reporting and sustainability reporting today
 
 The CMA LOS focus on the <IR> Framework, but it is useful to know the landscape:
-- **IFRS S1 and S2** (ISSB, effective 2024 in many jurisdictions) require disclosure of sustainability-related and climate-related financial information. The IFRS Foundation encourages companies to use the <IR> Framework together with these standards.
+- **IFRS S1 and S2** (issued by the ISSB in June 2023, effective for annual periods beginning on or after 1 January 2024 where a jurisdiction adopts them; adoption is being phased in by jurisdiction) require disclosure of sustainability-related and climate-related financial information. The IFRS Foundation encourages companies to use the <IR> Framework together with these standards.
 - **GRI Standards** focus on an organization's impacts on the economy, environment, and people (a wider stakeholder audience).
 - Integrated reporting is not the same as sustainability reporting: a sustainability report focuses on environmental and social impacts, while an integrated report connects all capitals to **strategy and value creation** for providers of financial capital.
 

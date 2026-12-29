@@ -41,7 +41,7 @@ Answer all questions before checking [Answers.md](2-Answers.md). Allow about 1.5
 **6.** A company produced 50,000 units and sold 46,000 units. Fixed manufacturing overhead was $300,000, applied on the basis of the 50,000 units produced. There was no beginning inventory. Compared with variable costing, absorption costing operating income is:
 - A. $24,000 higher
 - B. $24,000 lower
-- C. $27,600 higher
+- C. $26,087 higher
 - D. The same
 
 **7.** Unit cost data: direct materials $8, direct labor $5, variable manufacturing overhead $3, fixed manufacturing overhead $4, variable selling expense $2. The inventory cost per unit under variable costing is:

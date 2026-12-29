@@ -113,7 +113,7 @@ This section tests how costs are measured, accumulated, and managed: cost behavi
 | D.5.l | Financial impact of process improvement | Topic 5, §5.7 |
 
 ## Study tips for this section
-- **Absorption vs. variable:** the difference is always change in inventory units × fixed MOH per unit. Practice both income statement formats.
+- **Absorption vs. variable:** the difference equals fixed MOH in ending inventory minus fixed MOH in beginning inventory; with a constant fixed MOH rate per unit, this is change in inventory units × fixed MOH per unit. Practice both income statement formats.
 - **Joint costs:** learn all four allocation methods, and remember that joint costs never affect process-further decisions.
 - **Service departments:** solve the reciprocal equations by substitution; check that the total allocated equals the total service cost.
 - **ABC:** compute activity rates first, then multiply by each product's driver quantities; watch for cross-subsidization.

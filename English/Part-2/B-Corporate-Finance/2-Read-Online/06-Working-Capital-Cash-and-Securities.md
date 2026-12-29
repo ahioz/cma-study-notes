@@ -24,7 +24,7 @@
 6. Ending cash balance.
 
 > **Example 6.1: Short-term cash forecast**
-> Al Khobar Trading wants a minimum cash balance of $40,000. It can borrow in multiples of $10,000 at 1% per month (interest paid with repayment). Forecast ($000):
+> Al Khobar Trading wants a minimum cash balance of $40,000. It can borrow in multiples of $10,000 at 1% per month (interest paid with repayment). Assume borrowing occurs at the end of the month in which cash is short, and repayments at the end of the month, with interest for the months outstanding. Forecast ($000):
 >
 > | | January | February | March |
 > |---|---|---|---|

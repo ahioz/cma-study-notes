@@ -83,7 +83,7 @@ Good practice: data governance policies, impact assessments, bias testing, human
 
 | Regulation | Scope and key requirements |
 |---|---|
-| **EU General Data Protection Regulation (GDPR, 2018)** | Applies to organizations processing personal data of people in the EU, wherever the organization is located. Principles: lawfulness, fairness, transparency; purpose limitation; data minimization; accuracy; storage limitation; integrity and confidentiality; accountability. Rights of individuals: access, rectification, erasure ("right to be forgotten"), restriction, portability, objection, and rights regarding automated decision-making. Breach notification to authorities within 72 hours. Fines up to €20 million or 4% of global annual turnover, whichever is higher |
+| **EU General Data Protection Regulation (GDPR, 2018)** | Applies to organizations established in the EU, and to organizations outside the EU that offer goods or services to, or monitor the behavior of, people in the EU. Principles: lawfulness, fairness, transparency; purpose limitation; data minimization; accuracy; storage limitation; integrity and confidentiality; accountability. Rights of individuals: access, rectification, erasure ("right to be forgotten"), restriction, portability, objection, and rights regarding automated decision-making. Breach notification to authorities within 72 hours. Fines up to €20 million or 4% of global annual turnover, whichever is higher |
 | **California Consumer Privacy Act (CCPA), as amended by the CPRA** | Gives California residents rights to know what personal information is collected, to delete it, to opt out of its sale or sharing, to correct it, and not to be discriminated against for exercising these rights |
 | **US sector laws** | HIPAA (health information), GLBA (financial institutions), COPPA (children's online data) |
 | **Saudi Personal Data Protection Law (PDPL)** | Regulates the processing of personal data in the Kingdom, with requirements on consent, purpose limitation, data subject rights, security, breach notification, and restrictions on transfers outside the Kingdom; supervised by the Saudi Data and AI Authority (SDAIA) |
@@ -99,7 +99,7 @@ Implications for management accountants: understand which data are personal, ens
 2. The three spheres: **environmental, social, economic**; sustainable development is where they overlap.
 3. Data ethics principles: **fairness, privacy, transparency, ownership, accountability**.
 4. Organizations remain **accountable** for AI-driven decisions; professionals must verify AI outputs.
-5. GDPR applies based on **whose data** is processed (people in the EU), not only where the company is located; fines up to 4% of global turnover.
+5. GDPR applies to organizations **established in the EU** and also to organizations **outside the EU** that **offer goods or services to, or monitor the behavior of, people in the EU**; being located outside the EU does not exempt a company. Fines up to 4% of global turnover.
 6. **Greenwashing** is an ethical (and often legal) violation.
 
 ---

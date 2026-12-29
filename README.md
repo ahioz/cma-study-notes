@@ -7,8 +7,8 @@ Free, complete study material for the **CMA (Certified Management Accountant)** 
 
 | Part | English | العربية |
 |---|---|---|
-| **Part 1**: Financial Planning, Performance, and Analytics | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/CMA-Part-1-Complete-EN.pdf) (430 pages) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/CMA-Part-1-Complete-AR.pdf) (465 صفحة) |
-| **Part 2**: Strategic Financial Management | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/CMA-Part-2-Complete-EN.pdf) (340 pages) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/CMA-Part-2-Complete-AR.pdf) (380 صفحة) |
+| **Part 1**: Financial Planning, Performance, and Analytics | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-1/CMA-Part-1-Complete-EN.pdf) (430 pages) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-1/CMA-Part-1-Complete-AR.pdf) (466 صفحة) |
+| **Part 2**: Strategic Financial Management | [⬇ English PDF](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/CMA-Part-2-Complete-EN.pdf) (344 pages) | [⬇ PDF عربي](https://github.com/ahioz/cma-study-notes/raw/main/Arabic/Part-2/CMA-Part-2-Complete-AR.pdf) (382 صفحة) |
 
 Prefer one section or one topic, or reading online? Use the section tables below, or open the [English](English) or [العربية](Arabic) folder.
 <!--/QUICK-->
@@ -24,14 +24,14 @@ Prefer one section or one topic, or reading online? Use the section tables below
 ### Why this material
 - **Built on the official syllabus.** Every Learning Outcome Statement (LOS) published by the ICMA (effective 1 September 2024, still current) is explained. Each section ends with a coverage map that links every LOS to where it is explained.
 - **Full explanations, not bullet summaries.** Each topic explains the concept, the reasoning behind it, the formulas, a worked example, and the traps examiners like to set.
-- **Ready for the 2026 exam format.** From 2026, essays were replaced by Case-Based Questions (CBQs). The syllabus itself did not change. Every section includes CBQ-style cases with full solutions.
+- **Ready for the current exam format.** Starting with the September/October 2026 testing window, the two essay questions in each part were replaced by two Case-Based Questions (CBQs). The syllabus itself did not change. Every section includes CBQ-style cases with full solutions.
 - **Two languages.** A complete English version, plus a complete Arabic version for candidates who understand better in Arabic. The English terms stay next to the Arabic, because the exam is in English.
 
 ### The exam at a glance
 
 | | Part 1: Financial Planning, Performance, and Analytics | Part 2: Strategic Financial Management |
 |---|---|---|
-| Format | 100 multiple-choice questions + case-based questions | 100 multiple-choice questions + case-based questions |
+| Format | 100 multiple-choice questions + 2 case-based questions | 100 multiple-choice questions + 2 case-based questions |
 | Duration | 4 hours | 4 hours |
 
 ### Part 1: Financial Planning, Performance, and Analytics
@@ -97,7 +97,7 @@ Prepared by **Ahmed Hamdy**, Finance Manager · [LinkedIn](https://www.linkedin.
 ### لماذا هذه المادة
 - **مبنية على المنهج الرسمي:** تشرح المادة جميع أهداف التعلم (Learning Outcome Statements) التي نشرها معهد ICMA، السارية منذ 1 سبتمبر 2024 وما زالت هي المعتمدة. وفي نهاية كل قسم جدول يربط كل هدف بمكان شرحه.
 - **شرح كامل وليس ملخص نقاط:** كل موضوع يشرح الفكرة وسببها والمعادلات، مع مثال محلول والأخطاء التي يتعمد الامتحان أن يوقع فيها الممتحن.
-- **جاهزة لشكل امتحان 2026:** منذ 2026 حلّت أسئلة الحالات العملية (Case-Based Questions) محل أسئلة المقال، بينما لم يتغير المنهج نفسه. ويحتوي كل قسم على حالات عملية بالشكل الجديد مع حلول كاملة.
+- **جاهزة لشكل الامتحان الحالي:** بدءًا من دورة سبتمبر/أكتوبر 2026، حلّ سؤالان من أسئلة الحالات العملية (Case-Based Questions) محل سؤالي المقال في كل جزء، بينما لم يتغير المنهج نفسه. ويحتوي كل قسم على حالات عملية بالشكل الجديد مع حلول كاملة.
 - **بلغتين:** نسخة إنجليزية كاملة، ونسخة عربية كاملة لمن يفهم بالعربية أفضل. وتبقى المصطلحات الإنجليزية بجوار العربية، لأن الامتحان باللغة الإنجليزية.
 
 ### ثلاث طرق لاستخدام المادة

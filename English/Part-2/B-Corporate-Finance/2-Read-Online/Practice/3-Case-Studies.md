@@ -1,8 +1,8 @@
 # Part 2 · Section B: Case Studies
 
-**Corporate Finance · 3 essay-style cases**
+**Corporate Finance · 3 case studies**
 
-These cases follow the style of the CMA exam's essay (constructed-response) questions: a scenario, then several related requirements that mix calculations and written explanations. Allow about 30 minutes per case. Solutions are at the end; try each case on your own first.
+These cases follow the style of the CMA exam's case-based questions (CBQs), which replaced the essays starting with the September/October 2026 testing window: a scenario, then several related requirements that mix calculations and written explanations. Allow about 30 minutes per case. Solutions are at the end; try each case on your own first.
 
 All companies and figures are fictional.
 

@@ -11,7 +11,7 @@
 | 📄 | **Download one topic at a time** | table below |
 | 📖 | **Read online** without downloading | [Open the topics](2-Read-Online) |
 
-Want all of Part 2 in one file? [⬇ Download the whole Part 2](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/CMA-Part-2-Complete-EN.pdf) (340 pages)
+Want all of Part 2 in one file? [⬇ Download the whole Part 2](https://github.com/ahioz/cma-study-notes/raw/main/English/Part-2/CMA-Part-2-Complete-EN.pdf) (344 pages)
 
 ### One file per topic
 
@@ -157,4 +157,4 @@ This section tests corporate finance: risk and return, CAPM, the valuation of bo
 - **Watch the direction of effects:** rates up → bond prices down; higher volatility → higher option value; higher inflation → currency depreciation.
 - **Use marginal, not historical, costs** for investment decisions, and the target capital structure for weights.
 - **Know which hedge fits which exposure:** receivables (sell forward, buy puts) vs. payables (buy forward, buy calls).
-- **Essay questions** often combine a calculation with a recommendation: always state your conclusion and the qualitative factors.
+- **Case-based questions** often combine a calculation with a recommendation: always state your conclusion and the qualitative factors.

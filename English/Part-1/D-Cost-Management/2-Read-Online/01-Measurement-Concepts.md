@@ -18,7 +18,7 @@ Cost management starts with knowing **how a cost responds to activity**.
 
 **Relevant range:** the band of activity over which the assumed cost behavior holds. Inside it, total fixed costs stay constant and the variable cost per unit stays constant. Outside it (for example, above plant capacity), fixed costs jump (a new machine, a new warehouse) and the variable rate may change (overtime premiums, volume discounts on materials).
 
-**Mixed cost formula:** Total cost = Fixed cost + (Variable cost per unit × Activity), or **y = a + bx**. The fixed and variable parts are estimated with the high-low method or regression (Topic 3, §3.11, and Section B).
+**Mixed cost formula:** Total cost = Fixed cost + (Variable cost per unit × Activity), or **y = a + bx**. The fixed and variable parts are estimated with the high-low method or regression (Topic 3, §3.9, and Section B).
 
 **Time horizon:** costs are fixed or variable only for a given period. In the very short run almost every cost is fixed; in the long run almost every cost is variable. **Committed fixed costs** (depreciation, long-term leases) result from past capacity decisions and cannot be changed quickly; **discretionary fixed costs** (advertising, training, research) are set each budget period and can be cut quickly.
 
@@ -123,6 +123,10 @@ Variable selling and administrative costs are **never** product costs under eith
 
 When production and sales differ, the two methods report different operating income because absorption costing **defers** part of fixed MOH in inventory (or **releases** it when inventory falls):
 
+**Absorption income – Variable income = Fixed MOH in ending inventory – Fixed MOH in beginning inventory**
+
+When the fixed MOH rate per unit is constant (the usual exam setup), this equals:
+
 **Absorption income – Variable income = Fixed MOH rate per unit × (Units produced – Units sold)**
 = Change in inventory units × fixed MOH per unit
 
@@ -176,7 +180,7 @@ When production and sales differ, the two methods report different operating inc
 
 **Arguments for variable costing (internal use)**
 - Income moves with **sales**, not with production, so managers cannot increase profit by **building inventory**. Under absorption costing, a manager evaluated on income can raise reported profit by producing more than needed, deferring fixed costs into inventory: a well-known dysfunctional incentive.
-- The contribution margin format supports **cost-volume-profit** analysis, make-or-buy, special-order, and pricing decisions (Section B of Part 2).
+- The contribution margin format supports **cost-volume-profit** analysis, make-or-buy, special-order, and pricing decisions (Part 2, Section C: Decision Analysis).
 - Fixed costs are shown in total, which makes their size visible to management.
 
 **Arguments for absorption costing**
@@ -281,7 +285,7 @@ Joint costs are allocated for **inventory valuation and financial reporting**. A
 2. Direct vs. indirect depends on the **cost object**.
 3. **Normal costing** uses actual direct costs but a **budgeted** overhead rate × **actual** base; **standard costing** uses standard quantities allowed for actual output.
 4. Variable vs. absorption differ only in **fixed manufacturing overhead**. Variable selling costs are never inventoried.
-5. Income difference = **change in inventory units × fixed MOH per unit**. If production > sales, absorption income is higher.
+5. Income difference = **change in inventory units × fixed MOH per unit** (when the fixed rate per unit is constant). If production > sales, absorption income is higher.
 6. Absorption costing can motivate **overproduction**.
 7. Joint costs are **irrelevant** to sell-or-process decisions; compare incremental revenue with separable cost only.
 8. NRV = final sales value – separable costs (not – joint costs).

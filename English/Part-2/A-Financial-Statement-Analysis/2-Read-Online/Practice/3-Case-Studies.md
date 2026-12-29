@@ -94,7 +94,7 @@ Gulf Tech Holdings, a listed technology services group, reported a 28% increase 
 | Days sales outstanding | 48 days | 66 days |
 
 **Exhibit 2: Items included in 2026 net income (all after tax)**
-- Gain from remeasuring a subsidiary's monetary items (temporal method): $0.4 million.
+- Gain from remeasuring the monetary items of an existing subsidiary whose functional currency is the US dollar (temporal method): $0.4 million.
 - Gain on sale of an office building: $0.6 million.
 - Increase in income from extending the estimated useful lives of IT equipment: $0.3 million.
 
@@ -108,7 +108,7 @@ NOPAT $4.0 million; invested capital at the beginning of 2026 $32 million; WACC 
 
 **3.1 (Numeric entry).** Calculate "core" (recurring) net income for 2026 and its growth compared with 2025. Calculate the cash flow to net income ratio and the accruals ratio for 2026.
 
-**3.2 (Multiple choice).** Based on the indicators in Exhibits 2 and 3, which method should be used for the new subsidiary?
+**3.2 (Multiple choice).** Based on the indicators in Exhibit 3, which method should be used for the new subsidiary?
 - A. Temporal method, because the parent is a US company
 - B. Current rate method, because its functional currency is the local currency
 - C. Historical rates for all items
@@ -184,7 +184,7 @@ NOPAT $4.0 million; invested capital at the beginning of 2026 $32 million; WACC 
 
 **2.4 B.** At expected sales, debt gives slightly higher EPS and ROE; if sales disappoint, EPS falls much more under debt. C and D are the opposite.
 
-**2.5** At expected sales, the two plans give almost the same EPS ($2.46 vs. $2.45), so debt offers only a very small EPS gain while increasing risk: DFL rises to 1.22, coverage falls from 10.0 to 5.6, and in the downside scenario EPS falls to $0.96 (vs. $1.09). The expansion also raises fixed operating costs (higher operating leverage, DOL 2.5). Because the benefit of debt is small and the company's business risk is rising, **equity financing (or a mix)** is more prudent, unless management is confident that sales will be well above $25 million, or the share price is considered undervalued (making equity expensive). Debt-to-equity of 0.60 under the debt plan is not excessive, so a mix of debt and equity could balance return and risk.
+**2.5** At expected sales, the two plans give almost the same EPS ($2.46 vs. $2.45), so debt offers only a very small EPS gain while increasing risk: DFL is 1.22 under debt vs. 1.11 under equity, and times interest earned is 5.6 under debt vs. 10.0 under equity (7.5 today); and in the downside scenario EPS falls to $0.96 (vs. $1.09). The expansion also raises fixed operating costs (higher operating leverage, DOL 2.5). Because the benefit of debt is small and the company's business risk is rising, **equity financing (or a mix)** is more prudent, unless management is confident that sales will be well above $25 million, or the share price is considered undervalued (making equity expensive). Debt-to-equity of 0.60 under the debt plan is not excessive, so a mix of debt and equity could balance return and risk.
 
 ## Case 3 solutions
 
@@ -216,5 +216,5 @@ The local currency weakened, so the translation adjustment is a **loss of $0.56 
 - **Earnings are not backed by cash:** operating cash flow fell while net income rose; the cash flow to net income ratio dropped from 1.04 to 0.66, and accruals became positive (3.7% of assets).
 - **DSO rose from 48 to 66 days**, suggesting looser credit, collection problems, or aggressive revenue recognition.
 - The extension of useful lives should be examined for reasonableness (technology equipment usually becomes obsolete quickly).
-- Positive signs: the company still earns more than its cost of capital (EVA $0.48 million) and the new subsidiary's translation loss does not affect net income.
+- Positive sign: the company still earns more than its cost of capital (EVA $0.48 million). Note also that the new subsidiary's $0.56 million translation loss bypasses net income (it is reported in OCI), so comprehensive income ($3.2 – 0.56 = $2.64 million) is lower than net income; the analyst should consider the economic currency exposure it represents.
 - The analyst should base valuation on core earnings and cash flow, investigate receivables, and ask management about revenue recognition and the change in estimate.

@@ -250,7 +250,7 @@ Answer all questions before checking [Answers.md](2-Answers.md). Allow about 1.5
 - A. The total dollar amount of invoices in a batch
 - B. The number of documents in a batch
 - C. The sum of employee identification numbers in a payroll batch
-- D. The total hours worked in a payroll batch
+- D. The total gross pay in a payroll batch
 
 **41.** A check digit is designed mainly to detect:
 - A. Missing documents

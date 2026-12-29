@@ -159,7 +159,7 @@ To find the Q4 ending raw materials, we need Q1 2027 production: 8,500 sales + 2
 ### Assessing whether production goals are feasible
 Budgets must be checked against **capacity**. Suppose Hijaz has 44 production workers, each available for 125 hours per quarter, giving capacity of **5,500 direct labor hours per quarter**.
 - Q3 needs 5,700 hours, a **shortfall of 200 hours** (400 units).
-- Options: (1) pay **overtime** or hire **temporary workers** for Q3; (2) **produce 400 units earlier** in Q2, which needs only 5,200 hours and has 300 spare hours (only enough for 600 units), and in Q1 (1,300 spare hours), which increases inventory carrying costs; (3) **outsource** part of production; (4) accept lost sales (usually the worst option).
+- Options: (1) pay **overtime** or hire **temporary workers** for Q3; (2) **produce the 400 units earlier**: Q2 needs only 5,200 hours and has 300 spare hours (enough for 600 units), so the 400 units (200 hours) can be moved into Q2 (Q1 also has 1,300 spare hours); producing early raises Q2 ending inventory and carrying costs; (3) **outsource** part of production; (4) accept lost sales (usually the worst option).
 - The same check applies to materials: can suppliers deliver 32,325 kg in Q3? Is there warehouse space for the ending inventory?
 
 The budget process is valuable precisely because it reveals such bottlenecks **before** they happen.

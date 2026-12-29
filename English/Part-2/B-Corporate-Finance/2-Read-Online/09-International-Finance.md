@@ -165,7 +165,7 @@ International trade raises risks for both sides: the exporter fears non-payment;
 
 ## 9.9 Exam traps
 
-1. Direct quote = domestic per foreign; % change is calculated from the rate quoted in terms of the currency whose change you are measuring.
+1. Direct quote = domestic per foreign; to measure the % change of a currency, use the rate that expresses the *price of one unit of that currency* (that currency in the denominator, e.g., $/€ for the euro): (new – old) ÷ old.
 2. Appreciation of one currency is **not** the same percentage as depreciation of the other.
 3. **Higher inflation → depreciation** (PPP); **higher nominal interest → forward discount** (IRP) and expected depreciation (Fisher).
 4. Exporters (receivables) fear foreign currency **depreciation**: sell forward or buy puts. Importers (payables) fear **appreciation**: buy forward or buy calls.

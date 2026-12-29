@@ -27,7 +27,7 @@
 
 **3. A.** Conversion costs = direct labor + overhead; prime costs = direct materials + direct labor. Overhead is conversion only. B is both. C is prime only. D is a period cost.
 
-**4. C.** COGM = 850,000 + 70,000 – 95,000 = 825,000. COGS = 120,000 + 825,000 – 100,000 = **$845,000**. A is COGM. B and D reverse the inventory changes.
+**4. C.** COGM = 850,000 + 70,000 – 95,000 = 825,000. COGS = 120,000 + 825,000 – 100,000 = **$845,000**. A is COGM. B skips the WIP adjustment (it treats total manufacturing costs of $850,000 as COGM). D reverses the finished goods change.
 
 **5. B.** Normal costing uses actual direct costs and a predetermined (budgeted) overhead rate × actual base. A is actual costing. C is standard costing. D is not a recognized method.
 

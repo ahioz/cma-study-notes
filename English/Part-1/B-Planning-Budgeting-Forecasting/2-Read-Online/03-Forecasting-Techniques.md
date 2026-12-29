@@ -35,7 +35,7 @@ a = (Σy – bΣx) ÷ n          (equivalently, a = ȳ – b·x̄)
 - **Coefficient of correlation (r):** measures the strength and direction of the linear relationship, from –1 to +1. Close to +1 = strong positive relationship.
 - **Coefficient of determination (R²):** the proportion of the variation in y explained by x, from 0 to 1. An R² of 0.97 means 97% of the variation in cost is explained by machine hours.
 - **Standard error of the estimate:** the typical size of the prediction errors; smaller is better.
-- Section F (Topic 4) covers these measures, t-statistics, and confidence intervals in more detail.
+- Section F (Topic 5, §5.2 and §5.5) covers these measures, t-statistics, and confidence intervals in more detail.
 
 ## 3.2 Calculating a regression result (LOS B.3.c)
 

@@ -49,7 +49,7 @@
 
 **14. C.** Participation improves commitment but takes time and invites slack. A and B are advantages of participation (higher motivation, use of local knowledge), not disadvantages. D describes top-down budgeting.
 
-**15. A.** The price standard includes all costs to acquire and receive the material, less expected discounts. B ignores freight and discounts. C and D include costs that are not part of materials cost.
+**15. A.** The price standard includes all costs to acquire and receive the material, less expected discounts. The result is the standard net price per kilogram. B ignores freight and discounts. C and D include costs that are not part of materials cost.
 
 **16. C.** (4.0 + 0.4) ÷ 0.90 = 4.89 kg. Good units must absorb the materials in normally rejected units. A ignores rejected units. B multiplies by 1.10 instead of dividing by 0.90. D is wrong.
 
@@ -67,7 +67,7 @@
 
 **23. D.** Variable rate = (61,000 – 43,000) ÷ (9,000 – 5,000) = $4.50 per hour. Fixed cost = 61,000 – 4.50 × 9,000 = **$20,500**. A is the change in cost. B is total cost at the low point. C is the variable cost at the high point.
 
-**24. B.** R² is the proportion of variation explained. A: r would be 0.9 (the square root of 0.81). C and D are misinterpretations.
+**24. B.** R² is the proportion of variation explained. A: r would be ±0.9 (the square root of 0.81, with the sign of the slope), not 0.81. C and D are misinterpretations.
 
 **25. C.** Cumulative average for 4 units = 200 × 0.9 × 0.9 = 162 hours; total = 162 × 4 = **648 hours**. A is 4 × 180 (the average for 2 units). B is the average, not the total. D ignores learning.
 
@@ -95,13 +95,13 @@
 
 **37. B.** A project budget covers the project's life. A, C, and D are wrong.
 
-**38. D.** (800,000 – 20,000) × 1.03 + 50,000 = **$853,400**. A applies inflation to the new program and keeps the eliminated item. B and C are other incorrect combinations.
+**38. D.** (800,000 – 20,000) × 1.03 + 50,000 = **$853,400**. A keeps the eliminated $20,000 item (800,000 × 1.03 + 50,000). B removes the item after applying inflation instead of before (800,000 × 1.03 – 20,000 + 50,000). C ignores inflation (800,000 – 20,000 + 50,000).
 
 **39. A.** Incremental budgeting starts from last year and rarely questions existing activities. B and C describe ZBB and ABB. D is false.
 
 **40. B.** 50,000 + 6,000 – 4,000 = **52,000 units**. A reverses the inventory adjustment. C and D are wrong.
 
-**41. C.** 52,000 × 2 = 104,000 kg needed + 10,000 ending – 8,000 beginning = **106,000 kg**. A uses sales instead of production. B ignores the inventory change. D reverses it.
+**41. C.** 52,000 × 2 = 104,000 kg needed + 10,000 ending – 8,000 beginning = **106,000 kg**. A uses sales instead of production and ignores the change in raw materials inventory (50,000 × 2). B ignores the inventory change. D reverses it.
 
 **42. A.** Purchases = 106,000 × $3 = $318,000. Payments = 90,000 + 40% × 318,000 = **$217,200**. B is total purchases. C applies the next period's 60% share instead of 40% (90,000 + 60% × 318,000 = 280,800). D is only 40% of purchases.
 
@@ -117,7 +117,7 @@
 
 **48. D.** Commissions are a variable selling cost, so higher commissions reduce unit CM. A is the opposite. B is wrong: variable selling costs reduce CM. C: gross margin is not affected by selling costs.
 
-**49. C.** 30,000 + 500,000 – 40,000 = **$490,000**. A and D add ending inventory. B is wrong.
+**49. C.** 30,000 + 500,000 – 40,000 = **$490,000**. A reverses the inventory adjustment (500,000 + 40,000 – 30,000). D forgets to subtract ending inventory (30,000 + 500,000). B is wrong.
 
 **50. A.** Capital spending is a cash outflow and increases future depreciation. B, C, and D understate its links.
 

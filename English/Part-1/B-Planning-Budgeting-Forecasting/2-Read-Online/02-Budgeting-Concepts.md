@@ -144,7 +144,7 @@ Most organizations use **currently attainable** standards for budgeting and cont
 
 ### Steps to develop a direct material standard
 1. **Quantity standard:** determine the materials needed per unit from **product specifications** (engineering bill of materials), then add allowances for **normal waste, evaporation, shrinkage, and normal spoilage** (rejected units). Abnormal waste is not included.
-2. **Price standard:** start from the expected **net purchase price** (considering quality, quantity discounts, and the expected price in the budget period), then **add freight-in, receiving, and handling costs**, and **deduct expected purchase discounts**.
+2. **Price standard:** start from the expected **invoice (list) price** per unit of input for the budget period (considering quality and quantity discounts), then **add freight-in, receiving, and handling costs**, and **deduct expected purchase (cash) discounts**. The result is the standard **net** price per unit of input.
 3. **Standard cost** = quantity standard × price standard.
 
 ### Steps to develop a direct labor standard
@@ -153,7 +153,7 @@ Most organizations use **currently attainable** standards for budgeting and cont
 3. **Standard cost** = time standard × rate standard.
 
 > **Example 2.1: Developing standards**
-> Gulf Ceramics makes decorative tiles. One box of tiles contains 2.5 kg of clay. Normal waste in mixing is 0.2 kg per box, and 4% of boxes are normally rejected at inspection (good boxes must "carry" the materials used in rejected ones).
+> Gulf Ceramics makes decorative tiles. One box of tiles contains 2.5 kg of clay. Normal waste in mixing is 0.2 kg per box, and 4% of boxes are normally rejected at inspection (good boxes must "carry" the materials **and labor** used in rejected ones).
 > - Clay costs $4.80 per kg, freight-in is $0.30 per kg, receiving costs are $0.10 per kg, and the supplier gives a 2% discount for prompt payment (taken routinely).
 > - Workers are paid $20 per hour; payroll taxes and benefits add 25%. Basic time is 1.5 hours per box; rest breaks add 0.15 hours, and setup and cleanup add 0.10 hours per box.
 >
@@ -162,8 +162,8 @@ Most organizations use **currently attainable** standards for budgeting and cont
 > **Standard material cost per box:** 2.8125 × 5.104 = **$14.355**.
 >
 > **Labor rate standard:** 20 × 1.25 = **$25 per hour**.
-> **Labor time standard:** 1.5 + 0.15 + 0.10 = **1.75 hours per box**.
-> **Standard labor cost per box:** 1.75 × 25 = **$43.75**.
+> **Labor time standard:** (1.5 + 0.15 + 0.10) ÷ 0.96 = 1.75 ÷ 0.96 = **1.8229 hours per good box**.
+> **Standard labor cost per box:** 1.8229 × 25 = **$45.57**.
 
 ### Techniques for setting standards (LOS B.2.p)
 

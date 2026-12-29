@@ -119,7 +119,7 @@ The old machine's book value is a **sunk cost**; the accounting loss does not af
 
 | | M1 | M2 |
 |---|---|---|
-| PV of inflows (× 3.0373) | 379,669 | 698,590 |
+| PV of inflows (× 3.03735) | 379,669 | 698,590 |
 | **NPV** | **79,669** | **98,590** |
 | **IRR** | **24.1%** | 19.6% |
 | **PI** | **1.27** | 1.16 |

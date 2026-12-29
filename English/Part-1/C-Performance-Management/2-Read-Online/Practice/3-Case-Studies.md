@@ -54,7 +54,7 @@ Arabian Petrochem has two divisions. The **Chemicals Division** (in Country A, t
 
 **Exhibit 1: Chemicals Division**
 - Capacity: 10,000 tons of resin per year.
-- Variable cost: $400 per ton. Fixed costs: $1,500,000 per year ($150 per ton at capacity).
+- Variable production cost: $400 per ton. Fixed costs: $1,500,000 per year ($150 per ton at capacity).
 - External market price: $650 per ton. A variable selling cost of $20 per ton is avoided on internal sales.
 - Current external demand: 8,000 tons per year.
 

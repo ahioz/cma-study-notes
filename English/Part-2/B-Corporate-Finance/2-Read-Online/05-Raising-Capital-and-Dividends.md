@@ -29,7 +29,7 @@ A market is **efficient** if prices **fully and quickly reflect available inform
 |---|---|---|
 | **Weak form** | All **past market data** (prices, trading volumes) | **Technical analysis** (chart patterns) cannot produce consistent abnormal returns |
 | **Semi-strong form** | All **publicly available information** (past prices plus financial statements, announcements, economic news) | **Fundamental analysis** of public information cannot produce consistent abnormal returns; prices react almost instantly to news |
-| **Strong form** | **All information, public and private (inside information)** | Even insiders cannot earn abnormal returns (evidence suggests this form does **not** hold, which is why insider trading is illegal) |
+| **Strong form** | **All information, public and private (inside information)** | Even insiders cannot earn abnormal returns. Evidence shows insiders can profit from private information, so this form does **not** hold; trading on such information is illegal because it breaches a duty of trust and undermines market fairness |
 
 Each form includes the weaker ones. Evidence generally supports the weak and semi-strong forms for large, liquid markets, with some anomalies (momentum, small-firm and value effects, behavioral biases).
 
@@ -89,10 +89,12 @@ An **IPO** is a company's first sale of shares to the public, after which it bec
 The lease-versus-buy decision is a **financing** decision: once the company has decided to acquire the use of an asset, it compares the cost of leasing with the cost of buying with borrowed money.
 
 **Method:**
-1. Compute the after-tax cash flows of **leasing** (after-tax lease payments; any lost depreciation tax shields and residual value).
-2. Compute the after-tax cash flows of **buying** (purchase price, depreciation tax shields, maintenance if borne by the owner, after-tax residual value).
+1. Cost of **leasing**: the after-tax lease payments (plus any costs the lessee pays).
+2. Cost of **buying**: purchase price – PV of depreciation tax shields – PV of after-tax residual value (+ after-tax maintenance if borne by the owner).
 3. Discount both at the **after-tax cost of borrowing**, because lease payments are fixed obligations like debt.
 4. **Net advantage to leasing (NAL)** = PV of the cost of buying – PV of the cost of leasing. If NAL > 0, lease.
+
+Count each difference between the two alternatives **once**. Equivalently, the lost depreciation tax shields and residual value can be put on the lease side as opportunity costs, but then not on the buy side as well.
 
 > **Example 5.1: Lease vs. buy**
 > Jubail Plastics needs a machine for 5 years. It can buy it for $100,000 (straight-line depreciation over 5 years, no residual value) with a 5-year loan at 8%, or lease it for $24,000 per year, paid at the end of each year. Tax rate 25%. After-tax cost of debt = 8% × (1 – 0.25) = 6%; PV annuity factor (6%, 5 years) = 4.2124.

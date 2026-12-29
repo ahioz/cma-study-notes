@@ -63,7 +63,7 @@
 
 **21. C.** (450,000 + 60,000) ÷ (90,000 + 60,000) = 510,000 ÷ 150,000 = **3.4**. A is times interest earned. B omits the lease payments from the numerator.
 
-**22. A.** Debt magnifies ROE when assets earn more than the after-tax cost of borrowing. D lowers ROE.
+**22. A.** Debt magnifies ROE when assets earn more, before interest and after tax (EBIT × (1 – t) ÷ total assets), than the after-tax cost of borrowing. D lowers ROE.
 
 **23. D.** High business risk should be balanced with lower financial risk.
 
@@ -87,7 +87,7 @@
 
 **33. A.** BVPS = 6,000,000 ÷ 400,000 = $15; market-to-book = 30 ÷ 15 = **2.0**.
 
-**34. C.** Cumulative preferred dividends are deducted whether or not declared: (1,500,000 – 100,000) ÷ 700,000 = **$2.00**. A ignores the preferred dividends.
+**34. C.** The current year's cumulative preferred dividend is deducted whether or not declared: (1,500,000 – 100,000) ÷ 700,000 = **$2.00**. A ignores the preferred dividends.
 
 **35. B.** (500,000 + 100,000 × 6/12) × 2 = 550,000 × 2 = **1,100,000**. The split is applied retroactively. A ignores the split.
 

@@ -140,7 +140,7 @@ When a resource is limited (machine hours, skilled labor, materials, floor space
 >
 > Produce Y first: 6,000 units use 6,000 hours; the remaining 4,000 hours produce 2,000 units of X.
 > Total CM = 6,000 × 24 + 2,000 × 30 = **$204,000**. Producing X first would give 4,000 × 30 + 2,000 × 24 = $168,000.
-> With several constraints, **linear programming** finds the optimal mix (Part 1, Section D). The **theory of constraints** focuses on relieving the bottleneck: the value of one more hour of the constraint is its CM per hour ($24 here, while Y's demand is unmet; once all Y demand is met, it is X's $15).
+> With several constraints, **linear programming** finds the optimal mix (a general quantitative technique; not a separate LOS topic). The **theory of constraints** focuses on relieving the bottleneck. The value of one more hour of the constraint is the CM per hour of the product that hour would be used for. Here all Y demand is already met, so an extra hour would make more X and is worth **$15**. It would be worth $24 only while some Y demand is still unmet.
 
 **Capacity changes:** decisions to add a shift, rent extra space, buy equipment, or reduce capacity compare the incremental CM from the additional (or lost) volume with the incremental fixed costs.
 
@@ -155,7 +155,7 @@ Short-term capacity decisions should also consider long-term demand trends, the 
 - When the same tax rate applies to all alternatives, taxes do not change the ranking: after-tax incremental income = pre-tax incremental income × (1 – t).
 - Taxes matter when alternatives have **different tax effects**: for example, a gain or loss on the sale of equipment (taxed or deductible), depreciation tax shields, different tax rates in different countries (outsourcing to another country), or tax credits.
 
-> **Example 4.8:** Jazan's special order (Example 4.1) increases pre-tax income by $24,000; at a 25% tax rate, net income rises by **$18,000**. In the equipment replacement example of Topic 3, the $30,000 loss on disposal would save 30,000 × 25% = $7,500 of tax, which is a relevant cash flow (the book value itself remains sunk, but its tax effect is relevant).
+> **Example 4.8:** Jazan's special order (Example 4.1) increases pre-tax income by $24,000; at a 25% tax rate, net income rises by **$18,000**. In the equipment replacement example of Topic 3, the book value of the old machine is still sunk, but the **tax deductions it produces differ** between the alternatives: replacing gives a $7,500 tax saving now from the $30,000 loss (30,000 × 25%), while keeping gives $12,500 of depreciation tax shields over four years (50,000 × 25%). Both, together with the new machine's depreciation tax shield and the tax on the operating savings, are relevant cash flows.
 
 ## 4.7 Recommending a course of action (LOS C.2.n)
 

@@ -116,7 +116,7 @@ In process costing, costs are accumulated by department for a period and divided
 
 **Weighted-average vs. FIFO (conceptual):** when there is beginning WIP, the **weighted-average method** combines beginning WIP costs and work with current period costs and work, so all completed units carry one average cost. The **FIFO method** separates them: equivalent units include only work done **this period** (finishing beginning WIP + units started and completed + ending WIP), and cost per EU uses current period costs only. FIFO isolates current-period performance and is better for control; weighted average is simpler. With no beginning WIP, both give the same result.
 
-**Spoilage in process costing:** normal spoilage cost is added to the cost of good units completed (it is part of producing them); abnormal spoilage is a loss. Spoiled units are counted in equivalent units when the inspection point has been reached.
+**Spoilage in process costing:** normal spoilage cost is assigned to the good units that have passed the inspection point: usually the units completed, but also ending WIP if it has passed inspection. Abnormal spoilage is a period loss. Spoiled units are counted in equivalent units up to the inspection point.
 
 ## 2.5 Activity-based costing: concepts (LOS D.2.g)
 

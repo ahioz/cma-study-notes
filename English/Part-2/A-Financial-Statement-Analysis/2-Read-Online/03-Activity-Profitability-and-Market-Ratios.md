@@ -94,7 +94,7 @@ Higher turnover means more sales generated per dollar of assets. Turnover is inf
 
 **Basic EPS = (Net income – Preferred dividends) ÷ Weighted-average common shares outstanding**
 
-- Preferred dividends are deducted for **cumulative** preferred stock whether or not declared, and for **non-cumulative** preferred only if declared.
+- For **cumulative** preferred stock, deduct the **current year's** dividend whether or not it is declared. Arrears paid this year for prior years are not deducted again. For **non-cumulative** preferred stock, deduct only dividends declared for the current year.
 - **Weighted-average shares:** shares issued or repurchased during the year are weighted by the fraction of the year outstanding. **Stock splits and stock dividends** are applied **retroactively** to all periods presented, as if they had happened at the beginning.
 
 > **Example 3.3: Weighted-average shares**
@@ -116,8 +116,9 @@ Higher turnover means more sales generated per dollar of assets. Turnover is inf
 > **Basic EPS** = (2,400,000 – 200,000) ÷ 1,000,000 = **$2.20**
 >
 > **Diluted EPS**
-> - Bonds: after-tax interest added back = 5,000,000 × 6% × (1 – 0.25) = 225,000; shares +200,000. (Effect per share = 225,000 ÷ 200,000 = $1.125 < $2.20, so dilutive.)
+> - Bonds: after-tax interest added back = 5,000,000 × 6% × (1 – 0.25) = 225,000; shares +200,000. (Incremental EPS = 225,000 ÷ 200,000 = $1.125.)
 > - Options: proceeds 100,000 × $20 = 2,000,000 buy back 2,000,000 ÷ 25 = 80,000 shares; incremental shares = 100,000 – 80,000 = 20,000.
+> - Rank by incremental EPS: options (incremental EPS $0) first, giving 2,200,000 ÷ 1,020,000 = $2.16; then bonds ($1.125 < $2.16, dilutive), giving $1.99. Each security is compared with the running diluted EPS, not with basic EPS.
 >
 > Diluted EPS = (2,200,000 + 225,000) ÷ (1,000,000 + 200,000 + 20,000) = 2,425,000 ÷ 1,220,000 = **$1.99**
 
@@ -152,7 +153,7 @@ Higher turnover means more sales generated per dollar of assets. Turnover is inf
 |---|---|
 | **Company filings** (annual reports, 10-K and 10-Q filings with the SEC, notes, MD&A) | Financial statements, segment data, risks, management discussion |
 | **Credit rating agencies** (S&P Global Ratings, Moody's, Fitch) | Credit ratings, industry reports, ratio medians by rating category |
-| **Commercial data providers** (Dun & Bradstreet, Bloomberg, Refinitiv, S&P Capital IQ, Morningstar) | Company data, industry ratios, credit reports |
+| **Commercial data providers** (Dun & Bradstreet, Bloomberg, LSEG (formerly Refinitiv), S&P Capital IQ, Morningstar) | Company data, industry ratios, credit reports |
 | **Risk Management Association (RMA) Annual Statement Studies** | Industry ratios by company size, widely used by bank lenders |
 | **Industry and trade associations**, government statistics | Industry benchmarks, economic data |
 | **Stock exchanges and regulators** | Filings of listed companies |

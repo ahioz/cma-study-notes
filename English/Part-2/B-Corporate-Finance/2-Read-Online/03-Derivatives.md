@@ -53,7 +53,8 @@ Both are agreements to **buy or sell an asset at a specified price on a future d
 ## 3.3 Long and short positions (LOS B.2.j)
 
 - A **long position** profits when the price of the underlying **rises**: buying the asset, buying a futures or forward contract (agreeing to buy), buying a call option.
-- A **short position** profits when the price **falls**: selling an asset not owned (short selling), selling a futures or forward contract (agreeing to sell), buying a put option, or writing a call.
+- A **short position** profits when the price **falls**: selling an asset not owned (short selling), or selling a futures or forward contract (agreeing to sell).
+- **Options:** the buyer (holder) of any option is always **long** the option, and the writer is always **short**. A put buyer is *long the put* but has bearish (short-like) exposure to the underlying; a call writer is *short the call*.
 - **Hedging rule:** take a derivative position **opposite** to the exposure. A company that will **buy** an asset later (short the asset economically) hedges with a **long** forward or futures position; a company that **owns** or will **sell** an asset hedges with a **short** position.
 
 | Exposure | Risk | Hedge |

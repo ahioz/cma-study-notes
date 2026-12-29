@@ -112,21 +112,21 @@ Answer all questions before checking [Answers.md](2-Answers.md). Allow about 1.5
 - C. Follow the organization's established policies on resolving such issues
 - D. Resign
 
-**18.** If a management accountant's immediate supervisor is involved in an ethical problem, the accountant should normally:
+**18.** A management accountant's organization has no established policy for resolving ethical issues. If the accountant's immediate supervisor appears to be involved in an ethical problem, the accountant should consider:
 - A. Take the matter to the next higher level of management
 - B. Discuss it only with the supervisor
 - C. Contact the external auditors first
 - D. Ignore the matter
 
-**19.** Under the IMA guidance, communicating an ethical problem to authorities outside the organization is generally appropriate only when:
-- A. The accountant disagrees with a management estimate
-- B. The supervisor refuses to give a raise
-- C. There is a clear violation of the law or a legal requirement to report
-- D. The accountant wants to protect his reputation
+**19.** Under the current IMA Statement of Ethical Professional Practice, which statement best describes a member's position before disclosing an unresolved ethical issue to parties outside the organization?
+- A. The Statement requires the member to report the issue to regulators once the immediate supervisor has been informed
+- B. Outside disclosure is appropriate whenever the member disagrees with a management estimate
+- C. The Confidentiality standard permits disclosure of confidential information only when authorized or legally required, and the member should consider consulting his or her own attorney about legal obligations, rights, and risks
+- D. The Statement requires the member to escalate the issue to the audit committee and then the board of directors before taking any other step
 
-**20.** To clarify an ethical issue confidentially and understand possible courses of action, an IMA member may:
+**20.** To get guidance on how key elements of the IMA Statement apply to an ethical issue, without having to identify themselves, an IMA member may:
 - A. Post the issue on social media
-- B. Consult an IMA Ethics Counselor or another impartial advisor
+- B. Call IMA's anonymous ethics helpline
 - C. Discuss it with a competitor
 - D. Ask the involved supervisor to investigate himself
 
@@ -312,4 +312,4 @@ Answer all questions before checking [Answers.md](2-Answers.md). Allow about 1.5
 - A. Only companies headquartered in the EU
 - B. Only government agencies
 - C. Only health data
-- D. Organizations anywhere that process personal data of people in the EU
+- D. Organizations established in the EU, and organizations outside the EU that offer goods or services to, or monitor the behavior of, people in the EU

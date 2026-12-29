@@ -130,7 +130,7 @@ Install the QA system: it has a positive net benefit, reduces the likelihood and
 
 **5. Appetite, tolerance, and capacity**
 
-- **Risk appetite:** the amount and type of risk Qassim is willing to accept, e.g., "no tolerance for risks to food safety; moderate appetite for commodity price risk."
+- **Risk appetite:** the amount and type of risk Qassim is willing to accept, e.g., "very low appetite for food safety risk: we will invest in prevention and transfer catastrophic recall losses; moderate appetite for commodity price risk."
 - **Risk tolerance:** acceptable variation around objectives, e.g., "gross margin between 28% and 32%"; "no more than one minor quality incident per quarter."
 - **Risk capacity:** the maximum loss Qassim could absorb without threatening survival, determined by equity, cash, and borrowing capacity, e.g., about $5 million. Appetite must remain well within capacity.
 

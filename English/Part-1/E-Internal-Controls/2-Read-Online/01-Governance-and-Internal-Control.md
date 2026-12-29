@@ -65,7 +65,7 @@ Lower-level documents must be consistent with higher-level ones: a procedure can
 |---|---|
 | **Shareholders** | Elect directors; vote on major matters (mergers, charter amendments, auditor ratification in many companies, executive pay "say on pay") |
 | **Board of directors** | Oversee management and strategy; appoint the CEO; protect shareholder interests; oversee risk and internal control |
-| **Audit committee** | Board committee of **independent** directors (at least one **financial expert**); oversees financial reporting, internal control, internal audit, and the external auditor; appoints, compensates, and oversees the external auditor; receives complaints and whistleblower reports |
+| **Audit committee** | Board committee of **independent** directors (SOX 301). Under SOX 407 the company must **disclose** whether at least one member is a **financial expert**, and if not, why not; exchange listing rules also require members to be financially literate and at least one to have accounting or financial-management expertise. Oversees financial reporting, internal control, internal audit, and the external auditor; appoints, compensates, and oversees the external auditor; receives complaints and whistleblower reports |
 | **Compensation committee** | Sets executive pay; links incentives to long-term performance |
 | **Nominating / governance committee** | Selects board candidates; oversees governance practices |
 | **CEO** | Runs the company; ultimately responsible for internal control (with the CFO, certifies financial reports under SOX) |
@@ -154,7 +154,7 @@ IR and CR together form the **risk of material misstatement (RMM)**. The auditor
 >
 > Acceptable DR = 0.05 ÷ (0.80 × 0.50) = **12.5%**
 >
-> If control risk were assessed at 100% (controls not relied upon), acceptable DR = 0.05 ÷ 0.80 = 6.25%, requiring roughly twice as much substantive evidence.
+> If control risk were assessed at 100% (controls not relied upon), acceptable DR = 0.05 ÷ 0.80 = 6.25%, so substantially more (and more persuasive) substantive evidence is needed.
 
 ## 1.8 Preventive, detective, and corrective controls (LOS E.1.o)
 
@@ -176,7 +176,7 @@ Other classifications include **directive** controls (policies, procedures, trai
 2. The three COSO objective categories are **operations, reporting, compliance**.
 3. The **control environment** is the foundation of internal control.
 4. Hierarchy: **articles → bylaws → policies → procedures**.
-5. The **audit committee** (independent directors, with a financial expert) oversees the external auditor.
+5. The **audit committee** (independent directors; SOX 407 requires disclosure of whether it has a financial expert) oversees the external auditor.
 6. Separate **authorization, recording, custody, and reconciliation**.
 7. **Collusion** and **management override** can defeat even good controls.
 8. Mandatory vacations and job rotation are mainly **detective** controls against fraud.

@@ -80,11 +80,11 @@ The process is **continuous and iterative**, embedded in strategy-setting and da
 | Concept | Meaning |
 |---|---|
 | **Risk attitude** | The general approach of an individual or organization toward risk: **risk averse** (prefers certainty; requires higher returns for more risk), **risk neutral** (decides on expected values), **risk seeking** (willing to accept more risk for possible high returns) |
-| **Risk appetite** | The types and amount of risk an organization is **willing to accept** in pursuit of value, set by the board (e.g., "we will not accept any risk to employee safety"; "we accept moderate market risk in new products") |
+| **Risk appetite** | The types and amount of risk an organization is **willing to accept** in pursuit of value, set by management and approved/overseen by the board (e.g., "we will not accept any risk to employee safety"; "we accept moderate market risk in new products") |
 | **Risk tolerance** | The acceptable **variation** in performance around objectives (e.g., "operating margin between 12% and 16%"; "no more than $5 million loss from FX in a year"); more specific and measurable than appetite |
 | **Risk capacity** | The **maximum** risk the organization can bear without threatening its survival (determined by capital, liquidity, borrowing ability, and obligations). Appetite should be well within capacity |
 
-> **Example 2.3:** A Saudi family-owned retailer with little debt and conservative owners is risk averse: its board sets a low appetite for financial risk (it hedges all foreign currency purchases), a moderate appetite for strategic risk (it will open new stores in tested markets only), and zero tolerance for compliance breaches.
+> **Example 2.3:** A Saudi family-owned retailer with little debt and conservative owners is risk averse: its management, with board approval, sets a low appetite for financial risk (it hedges all foreign currency purchases), a moderate appetite for strategic risk (it will open new stores in tested markets only), and zero tolerance for compliance breaches.
 
 Risk attitude influences every response decision: a risk-averse company pays insurance premiums above expected losses; a risk-seeking company may retain more risk or exploit opportunities.
 

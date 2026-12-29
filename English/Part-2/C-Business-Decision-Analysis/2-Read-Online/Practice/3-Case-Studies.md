@@ -157,7 +157,7 @@ Value engineering would bring together design, engineering, purchasing, producti
 | Revenue | 60 × 40,000 = 2,400,000 | 54 × 48,000 = 2,592,000 | +192,000 |
 | Contribution margin | (60 – 40) × 40,000 = 800,000 | (54 – 40) × 48,000 = 672,000 | **–128,000** |
 
-Revenue rises (elastic demand), but contribution margin **falls** by $128,000 a month because the CM per unit drops from $20 to $14 (–30%) while volume rises only 20%. Makkah should **not** price at $54 on these figures unless the lower price brings other benefits (market share, scale economies that reduce costs, accessory sales). Note also that $54 would leave only $9 for fixed costs and profit at a $45 target cost, below the required $13.50 (25%).
+Revenue rises (elastic demand), but contribution margin **falls** by $128,000 a month because the CM per unit drops from $20 to $14 (–30%) while volume rises only 20%. Makkah should **not** price at $54 on these figures unless the lower price brings other benefits (market share, scale economies that reduce costs, accessory sales). Note also that at $54 the $45 target (full) cost would leave operating income of only $9 per unit, below the required $13.50 (25% of $54); to earn the required margin at $54, the target cost would have to fall to $40.50.
 
 **4. Market structure**
 

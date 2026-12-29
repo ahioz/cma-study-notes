@@ -2,7 +2,7 @@
 
 **External Financial Reporting Decisions · 3 cases**
 
-From 2026, the CMA exam uses **case-based questions (CBQs)** instead of essays. Each case gives you a business scenario with exhibits, followed by several tasks of different types: numeric entry, multiple choice, multiple selection, and short judgments. Allow about **25 to 30 minutes per case**. Try all the tasks before reading the solutions at the end of this file.
+Starting with the September/October 2026 testing window, the CMA exam uses **case-based questions (CBQs)** instead of essays. Each case gives you a business scenario with exhibits, followed by several tasks of different types: numeric entry, multiple choice, multiple selection, and short judgments. Allow about **25 to 30 minutes per case**. Try all the tasks before reading the solutions at the end of this file.
 
 ---
 

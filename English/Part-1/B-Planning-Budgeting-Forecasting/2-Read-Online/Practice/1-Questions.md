@@ -95,7 +95,7 @@ Answer all questions before checking [Answers.md](2-Answers.md). Allow about 1.5
 - D. That budgets are imposed without discussion
 
 **15.** The standard price per kilogram of direct materials should include:
-- A. The expected net purchase price plus freight-in and receiving costs, less expected purchase discounts
+- A. The expected invoice price plus freight-in and receiving costs, less expected purchase discounts
 - B. The list price only
 - C. The purchase price plus selling expenses
 - D. The purchase price plus a share of administrative overhead

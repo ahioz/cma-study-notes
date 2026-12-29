@@ -254,7 +254,7 @@ Answer all questions before checking [Answers.md](2-Answers.md). Allow about 1.5
 - C. $30,000
 - D. $50,000
 
-*Use the following data for questions 40 to 42.* A selling division's variable cost is $18 per unit and its full cost is $25. It sells the product externally for $32, incurring a $2 variable selling cost per unit that is avoided on internal transfers.
+*Use the following data for questions 40 to 42.* A selling division's variable production cost is $18 per unit and its full cost is $25. It sells the product externally for $32, incurring a $2 variable selling cost per unit that is avoided on internal transfers.
 
 **40.** If the selling division has excess capacity, the minimum transfer price it should accept is:
 - A. $18

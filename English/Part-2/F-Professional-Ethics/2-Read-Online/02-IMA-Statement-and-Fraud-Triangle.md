@@ -51,23 +51,26 @@ To evaluate a situation:
 | Telling a friend about the company's unannounced acquisition plans; using inside information to buy shares | **Confidentiality** (and **Integrity**; illegal insider trading) |
 | Discussing a client's financial problems at a social event | **Confidentiality** |
 | Approving purchases from a company owned by a relative without disclosure; accepting expensive gifts from a supplier | **Integrity** (conflict of interest) |
-| Pressuring staff to ignore control weaknesses; actively or passively subverting the organization's objectives | **Integrity** |
+| Pressuring staff to ignore control weaknesses; conduct that would prejudice carrying out duties ethically | **Integrity** |
 | Omitting unfavorable information from a report to the board; presenting only favorable scenarios | **Credibility** |
 | Not reporting known internal control deficiencies | **Credibility** |
 | Inflating sales forecasts to obtain project approval or meet bonus targets | **Credibility** and **Integrity** (and honesty, objectivity) |
 
 ## 2.3 Resolving ethical issues (LOS F.2.d)
 
-The Statement recognizes that members may encounter unethical issues or behavior. In applying the standards, members should take steps such as the following (summarized):
+The Statement recognizes that members may encounter unethical issues or behavior. Its guidance, summarized:
 
-1. **Follow the organization's established policies** on resolving ethical issues (code of conduct, ethics or compliance office, hotline).
-2. If the policies do not resolve the issue, **discuss it with the immediate supervisor**, unless the supervisor appears to be involved; in that case, take it to the **next level of management**. If satisfactory resolution is not achieved, continue to higher levels, which may include the **audit committee, board of directors**, or similar governing body (or owners).
-3. **Communication with authorities or individuals outside the organization** (regulators, media, external auditors) is generally **not** appropriate **unless** the member believes there is a **clear violation of the law** or legal requirements require it. (Whistleblower laws may provide protection when reporting legally reportable matters.)
-4. **Clarify relevant ethical issues** through a **confidential discussion** with an IMA Ethics Counselor (IMA ethics helpline) or another impartial advisor to obtain a better understanding of possible courses of action.
-5. **Consult your own attorney** about legal obligations, rights, and risks.
-6. If the issue cannot be resolved after exhausting internal review, the member may consider **resigning** from the organization (and possibly providing a memo to an appropriate representative explaining the reasons).
+1. **Do not ignore the issue**: actively seek its resolution. In deciding which steps to take, consider **all the risks involved** and whether **protections against retaliation** exist.
+2. **Follow the organization's established policies** for resolving ethical issues, including an **anonymous reporting system** if one is available.
+3. **Only if the organization has no established policies**, the member should consider the following courses of action:
+   - **Discuss the issue with the immediate supervisor**; if the supervisor appears to be involved, present it to the **next level of management**.
+   - Call **IMA's anonymous helpline** for guidance on how the key elements of the Statement apply to the issue.
+   - **Consult your own attorney** about legal obligations, rights, and risks concerning the issue.
+   - If resolution efforts are not successful, consider **disassociating** from the organization.
 
-The member should document the steps taken and the communications made.
+Documenting the facts, the steps taken, and the communications made is good practice, but it is not a step listed in the Statement.
+
+> **Note on older versions:** Earlier versions of the Statement (before 2017) said that communicating with authorities or individuals outside the organization was not appropriate unless legally required or there was a clear violation of law, and that escalation could continue to the audit committee or board of directors. Many textbooks still cite that wording; the current Statement does not contain it. Under the current Statement, the **Confidentiality** standard still limits disclosure of confidential information to cases where it is authorized or legally required. (Whistleblower laws may protect reporting of legally reportable matters.)
 
 ## 2.4 Fraudulent financial reporting and manipulated forecasts (LOS F.2.e)
 
@@ -81,7 +84,7 @@ These acts violate **Credibility** (fair and objective communication; disclose a
 > **Example 2.1: Manipulated forecast**
 > Sara, a senior financial analyst at Tihama Foods, prepares the NPV analysis for a new plant. The division manager, whose bonus depends on approval, asks her to raise forecast sales growth from 4% to 9% "because the board will never approve it otherwise." Sara has no evidence for 9%.
 > - **Standards at risk:** Credibility (the board would receive misleading information), Integrity (conduct prejudicing her duties), Competence (decision support must be accurate), and the principles of honesty and objectivity.
-> - **Resolution:** Sara should refuse to change the assumption without support, document her analysis, follow company policy, and discuss the issue with the manager. If pressure continues, she should raise it with the next level (e.g., the CFO), and, if necessary, the audit committee. She may seek confidential advice from the IMA ethics helpline and consult an attorney. She should not contact outside parties unless there is a clear legal violation requiring it.
+> - **Resolution:** Sara should not ignore the request; she should refuse to change the assumption without support and keep a record of her analysis (good practice). She should weigh the risks involved and any protections against retaliation, then follow Tihama Foods' established policies for ethical issues, including an anonymous reporting system if one exists. If the company has no such policies, she should consider raising the issue with her immediate supervisor, or with the next level of management (e.g., the CFO) because the division manager is involved; calling IMA's anonymous helpline; and consulting her own attorney. If these efforts fail, she may consider disassociating from the company. Confidentiality still applies: she should not disclose confidential information outside the company unless authorized or legally required.
 
 ## 2.5 The fraud triangle (LOS F.2.f)
 
@@ -119,8 +122,8 @@ The **fraud triangle** (developed by criminologist Donald Cressey) explains why 
 1. Principles: **Honesty, Fairness, Objectivity, Responsibility**. Standards: **Competence, Confidentiality, Integrity, Credibility**.
 2. Communicating limitations appears under **Competence** and **Credibility**.
 3. Conflicts of interest → **Integrity**; disclosing all relevant information and reporting control deficiencies → **Credibility**; misuse of inside information → **Confidentiality**.
-4. Resolution: follow **policy** → **immediate supervisor** (unless involved) → **higher levels / audit committee / board** → confidential advice (**IMA helpline**) → **own attorney** → possibly resign.
-5. Contacting **outside authorities** is generally inappropriate **unless there is a clear legal violation** or a legal requirement.
+4. Resolution: **do not ignore** the issue; weigh **risks and protections against retaliation** → follow the organization's **established policies** (including an **anonymous reporting system**) → only **if there are no policies**: **immediate supervisor** (or **next level of management** if the supervisor is involved), **IMA anonymous helpline**, **own attorney** → if unsuccessful, consider **disassociating** from the organization.
+5. The rule that contacting **outside authorities** is inappropriate **unless there is a clear legal violation** comes from the **pre-2017** Statement; the current Statement has no such clause and does not name the audit committee or board. Disclosure of confidential information is still limited by **Confidentiality** (only when authorized or legally required).
 6. Fraud triangle: **pressure, opportunity, rationalization**; organizations control **opportunity** most directly.
 
 ---
@@ -128,6 +131,6 @@ The **fraud triangle** (developed by criminologist Donald Cressey) explains why 
 ## Key takeaways
 - The IMA Statement sets four principles (honesty, fairness, objectivity, responsibility) and four standards (competence, confidentiality, integrity, credibility).
 - Ethical situations are evaluated by identifying the facts, the standards involved, and alternatives.
-- Ethical conflicts are resolved internally through policies and the chain of command up to the audit committee, with confidential advice and legal counsel; outside disclosure is generally limited to clear legal violations.
+- Members should not ignore ethical issues: they weigh the risks and protections against retaliation and follow the organization's established policies (including anonymous reporting); if there are none, they consider the immediate supervisor or next level of management, IMA's anonymous helpline, their own attorney, and, if efforts fail, disassociating from the organization.
 - Manipulating financial reports or forecasts violates credibility and integrity.
 - The fraud triangle (pressure, opportunity, rationalization) helps identify fraud risks and the controls to reduce them.

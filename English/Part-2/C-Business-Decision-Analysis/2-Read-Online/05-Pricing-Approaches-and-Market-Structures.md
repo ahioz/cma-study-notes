@@ -86,7 +86,7 @@ Price = Full cost per unit + Markup per unit
 
 A **cartel** is a group of firms (or countries) in an oligopoly that **agree to coordinate** prices or output to act like a monopoly and raise joint profits (e.g., agreements to fix prices, divide markets, or restrict production; OPEC coordinates oil output among member countries).
 - Cartels raise prices above the competitive level and reduce output, harming consumers.
-- **Price fixing and market division among companies are illegal** in most countries under antitrust/competition laws (e.g., the US Sherman Act; Saudi Arabia's Competition Law), with heavy fines and criminal penalties.
+- **Price fixing and market division among companies are illegal** in most countries under antitrust/competition laws (e.g., the US Sherman Act; Saudi Arabia's Competition Law), with heavy fines and, in some countries such as the US, criminal penalties including imprisonment. Saudi Arabia's Competition Law provides fines (up to 10% of annual sales subject of the violation, or up to SAR 10 million, or up to three times the gains) and no imprisonment.
 - Cartels tend to be **unstable**: each member has an incentive to cheat (produce more or cut price secretly), and high prices attract new entrants and substitutes.
 - **Tacit collusion** (price leadership, following a dominant firm's price changes without explicit agreement) is harder to prove but can produce similar results.
 

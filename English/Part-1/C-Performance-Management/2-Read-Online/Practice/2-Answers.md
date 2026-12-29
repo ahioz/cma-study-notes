@@ -91,7 +91,7 @@
 
 **35. C.** 200,000 – 90,000 = **$110,000**. A is controllable margin. B deducts allocated common costs. D is contribution margin.
 
-**36. A.** The company would lose the segment margin of **$110,000**; the allocated common costs ($70,000) would remain. B and C treat the allocated costs as avoidable. D is wrong.
+**36. A.** The company would lose the segment margin of **$110,000**; the allocated common costs ($70,000) would remain. C wrongly treats the $70,000 of allocated common costs as avoidable (110,000 – 70,000 = 40,000). B also has the wrong sign: dropping a segment with a positive segment margin lowers company income. D is wrong.
 
 **37. D.** Common costs are not controllable by segment managers, and allocation bases are arbitrary. A, B, and C are false.
 

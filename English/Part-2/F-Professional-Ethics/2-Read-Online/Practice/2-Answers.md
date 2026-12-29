@@ -52,17 +52,17 @@
 
 **16. B.** Members should report deficiencies in information, processing, or internal controls. *Why not the others:* A the issue is non-disclosure of required information; C not primarily about skills; D is a principle, not a standard.
 
-**17. C.** If policies do not resolve the issue, escalate through management. *Why not the others:* A external disclosure is generally inappropriate; B only for clear legal violations; D a last resort.
+**17. C.** The Statement tells members to follow the organization's established policies (including anonymous reporting, if available); other courses of action (supervisor, IMA helpline, own attorney) apply if there are no such policies. *Why not the others:* A and B going straight to outside parties skips the organization's policies and may breach Confidentiality (disclosure only when authorized or legally required); D disassociating is considered only if resolution efforts fail.
 
-**18. A.** Escalation bypasses the involved supervisor. *Why not the others:* B the supervisor is involved; C external parties are generally not appropriate; D inappropriate.
+**18. A.** If the supervisor appears to be involved, the issue is presented to the next level of management. *Why not the others:* B the supervisor is involved; C going to outside parties first is not part of the Statement's guidance and may breach Confidentiality; D members should not ignore unethical issues. (This applies when the organization has no established policies; otherwise the member follows those policies first.)
 
-**19. C.** Otherwise issues should be resolved internally. *Why not the others:* A a disagreement is not a legal violation; B not an ethical reporting matter; D not a valid reason.
+**19. C.** The current Statement has no separate rule on outside communication. Members follow the organization's established policies (including any anonymous reporting system). The Confidentiality standard allows disclosure of confidential information only when authorized or legally required, and the Statement suggests consulting one's own attorney about legal obligations, rights, and risks (see Topic 2, §2.3). *Why not the others:* A the Statement contains no duty to report to regulators; B a disagreement over an estimate is not grounds for outside disclosure and would breach Confidentiality; D naming the audit committee and board as required escalation levels comes from the pre-2017 Statement, and the current Statement does not name them.
 
-**20. B.** Confidential discussion with an impartial advisor is part of the resolution guidance. *Why not the others:* A breaches confidentiality; C breaches confidentiality; D lacks independence.
+**20. B.** The current Statement says IMA offers an anonymous helpline that members may call to ask how key elements of the Statement could apply to the ethical issue. (Earlier versions referred to a confidential discussion with an IMA Ethics Counselor.) *Why not the others:* A breaches confidentiality; C breaches confidentiality; D the supervisor is involved and lacks independence.
 
 **21. D.** Users would receive misleading information, and the analyst would engage in conduct that prejudices ethical performance. *Why not the others:* A no confidential information is disclosed; B the main issue is misleading communication; C the analyst remains responsible.
 
-**22. D.** Resignation is a last resort after internal escalation, advice, and legal counsel. *Why not the others:* A external disclosure is generally inappropriate; B not acceptable; C unethical and possibly illegal.
+**22. D.** If resolution efforts are not successful, the Statement says the member may consider disassociating from the organization. *Why not the others:* A leaking documents may breach Confidentiality (disclosure only when authorized or legally required); B members should not ignore unethical issues; C unethical and possibly illegal.
 
 **23. A.** Developed by Donald Cressey. *Why not the others:* B not the fraud triangle; C capability belongs to the fraud diamond; detection is not an element; D not the fraud triangle.
 
@@ -118,7 +118,7 @@
 
 **49. C.** Competence, credibility, and confidentiality still apply. *Why not the others:* A violates competence and credibility; B accountability remains; D violates confidentiality.
 
-**50. D.** Its reach depends on whose data are processed. *Why not the others:* A too narrow; B applies to private organizations too; C covers all personal data.
+**50. D.** GDPR reaches beyond EU-based companies: it applies to organizations established in the EU and to organizations outside the EU that offer goods or services to, or monitor the behavior of, people in the EU. *Why not the others:* A too narrow; B applies to private organizations too; C covers all personal data.
 
 ---
 

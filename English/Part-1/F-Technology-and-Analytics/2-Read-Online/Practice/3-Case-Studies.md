@@ -116,7 +116,7 @@ Next month: 20,000 cases and 260 deliveries are expected.
 Single-point (base case) NPV estimate prepared earlier: $1,450,000.
 
 **Exhibit 3: A chart from the marketing presentation**
-A 3-D column chart compares this year's sales ($96 million) with the competitor's ($100 million). The vertical axis starts at $90 million, so the company's column appears less than half the height of the competitor's. A second chart is a 3-D pie with nine slices showing sales by region.
+A 3-D column chart compares this year's sales ($96 million) with the competitor's ($100 million). The vertical axis starts at $90 million, so the company's column appears only about 60% as tall as the competitor's (6 vs. 10 units above the axis). A second chart is a 3-D pie with nine slices showing sales by region.
 
 **Tasks**
 
@@ -231,7 +231,7 @@ ORDER BY Occurrences DESC, Amount DESC;
 
 | Problem | Why it misleads | Better alternative |
 |---|---|---|
-| Column chart axis starts at $90 million | A 4% gap looks like a 60% gap | Start the axis at zero, or show the values and the percentage difference in a simple table or labeled bar chart |
+| Column chart axis starts at $90 million | A 4% gap looks like a 40% gap (the company's column is 6 units tall against 10 for the competitor) | Start the axis at zero, or show the values and the percentage difference in a simple table or labeled bar chart |
 | 3-D columns | Perspective distorts heights | Use flat 2-D bars |
 | 3-D pie with nine slices | Hard to compare slice sizes; perspective exaggerates front slices | Use a sorted horizontal bar chart of sales by region (with values labeled) |
 | Possibly missing context | Comparison to one competitor only | Add market share, trend over several years, and source of data |

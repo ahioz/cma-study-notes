@@ -192,7 +192,7 @@ To be useful, predictions must be **interpreted** in business terms, with their 
 | **Truncated vertical axis** on bar charts | Small differences look huge | Start bar chart axes at zero (line charts may use a narrower range if clearly labeled) |
 | **Inconsistent scales** or intervals | Trends look steeper or flatter than they are | Use consistent, labeled scales |
 | **3-D effects**, perspective, exploded pies | Distort the perceived size of values | Use simple 2-D charts |
-| **Area or volume symbols** scaled by height only | A doubling of height looks like a quadrupling of area | Scale area proportionally or use bars |
+| **Pictograms / area or volume symbols** whose height *and* width are both scaled to the value | Doubling the value quadruples the area (×8 for 3-D volume), so the change looks much bigger than it is | Scale the symbol's *area* in proportion to the value, or use bars of equal width |
 | **Dual axes** chosen to suggest a relationship | Can make unrelated series look correlated | Use dual axes sparingly and label them clearly |
 | **Cherry-picked periods** | Hides the true trend | Show a representative period; disclose choices |
 | **Cluttered charts** ("chartjunk"), too many colors | Distract from the message | Remove non-essential elements; highlight the key data |

@@ -30,10 +30,10 @@ B: management has access to internal information and is not the primary user. C 
 A applies the one-year rule only, ignoring the operating cycle. C and D: the whisky is inventory held for sale, not an investment or a productive asset.
 
 **4. D.** 200,000 + 30,000 (depreciation) – 25,000 (AR increase) + 10,000 (inventory decrease) – 8,000 (AP decrease) – 6,000 (gain) = **$201,000**.
-A forgets to subtract the gain (213,000). B and C mishandle the working capital signs.
+A adds the gain instead of subtracting it (213,000). C ignores the gain entirely (207,000). B mishandles the working capital signs.
 
 **5. A.** U.S. GAAP classifies interest paid (and interest and dividends received) as **operating**.
-B and D describe the IFRS options. C is never correct for interest paid.
+B and D describe the IFRS options under IAS 7 (under IFRS 18, effective 2027, most companies will classify interest paid as financing). C is never correct for interest paid.
 
 **6. C.** Issuing shares for land involves no cash. It is disclosed as a **noncash investing and financing activity** in a separate schedule or the notes.
 A would imply a cash flow that did not occur. B is wrong. D: it must be disclosed.
@@ -112,7 +112,7 @@ B, C, and D are selling costs or post-production storage costs, expensed as incu
 A applies to trading securities (or credit losses). C is wrong. D applies to HTM securities.
 
 **32. C.** Equity securities with readily determinable fair values are measured at fair value through **net income** under U.S. GAAP (ASC 321).
-A: there is no AFS category for equity securities under U.S. GAAP (it exists only as an IFRS election). B and D are wrong.
+A: U.S. GAAP has no AFS (OCI) category for equity securities since ASU 2016-01. (IFRS 9 instead allows an irrevocable election to measure equity investments not held for trading at fair value through OCI, with no recycling.) B and D are wrong.
 
 **33. A.** DDB rate = 2 ÷ 5 = 40%. Year 1: 40% × 50,000 = 20,000; carrying amount 30,000. Year 2: 40% × 30,000 = **$12,000**.
 B applies the rate to a base reduced by residual value (40% × 27,000), but DDB ignores residual value in the calculation. C uses 40% of 45,000. D is straight-line.

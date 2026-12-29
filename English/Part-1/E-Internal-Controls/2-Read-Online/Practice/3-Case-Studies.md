@@ -224,7 +224,7 @@ The immutable cloud store protects the logs from the ransomware; lost orders mus
 | Warm site | 60,000 | 36,000 | **96,000** | No |
 | Cold site | 20,000 | 240,000 | 260,000 | No |
 
-The warm site has the lowest expected cost, but its 36-hour recovery breaks the **8-hour RTO** set by the business impact analysis (beyond 8 hours, customers move permanently to competitors, a cost not included in the hourly estimate). **Recommend the cloud hot site**: its extra expected cost of 56,000 per year buys compliance with the RTO.
+The warm site has the lowest expected cost, but its 36-hour recovery breaks the company's **8-hour RTO**. An RTO is normally set through a business impact analysis to capture costs the hourly figure leaves out, such as customers lost permanently, regulatory exposure, and reputational damage. **Recommend the cloud hot site**: it is the only option that meets the RTO, and it costs 56,000 more per year in expected terms. If management believes the RTO is stricter than necessary, it should revisit the RTO formally rather than choose an option that breaches it.
 
 **3.4 B.** Encrypting with the processor's public key means only the processor's private key can decrypt the data. A would allow anyone with the website's public key to read the data. C is secret to the processor. D is not encryption that can be reversed.
 

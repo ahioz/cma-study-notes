@@ -47,7 +47,7 @@
 
 **13. A.** Synthesis creates new values by logic or inference from existing data.
 
-**14. D.** Once data are published outside the organization's use (to customers, regulators, the public), they cannot be recalled.
+**14. D.** Once data are published outside the organization (to customers, regulators, the public), they cannot be recalled.
 
 **15. C.** Handling missing values and duplicates is data cleaning.
 

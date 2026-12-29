@@ -73,7 +73,7 @@ The data life cycle describes the stages data pass through from creation to dest
 | **3. Data synthesis** | Creating new data values by applying logic or inference to other data (e.g., computing a credit score or customer segment) | Validation of logic and assumptions, documentation |
 | **4. Data usage** | Applying data to tasks: running processes, making decisions | Access rights, appropriate use, privacy restrictions |
 | **5. Data analytics** | Analyzing data to find patterns, insights, and predictions | Model validation, avoiding bias and misinterpretation |
-| **6. Data publication** | Sending data outside the place where it is used: reports to customers, regulators, the public | Accuracy review, confidentiality, release approvals; once published, data cannot be recalled |
+| **6. Data publication** | Sending data to a location **outside the organization** (e.g., statements to customers, filings to regulators, public reports). Once data has left the organization, it cannot be recalled | Accuracy review, confidentiality, release approvals; once published, data cannot be recalled |
 | **7. Data archival** | Moving data no longer in active use to long-term storage, from which it can be restored if needed | Retention schedules, secure and retrievable storage |
 | **8. Data purging** | Permanently deleting data at the end of its useful and required life | Legal retention requirements, secure deletion, legal holds |
 
@@ -134,7 +134,7 @@ A **records retention schedule** lists each record type with its retention perio
 3. **COBIT** (ISACA) separates governance (**EDM**) from management (**APO, BAI, DSS, MEA**).
 4. COSO **Principle 13** deals with relevant, quality information.
 5. Data life cycle order: **capture, maintenance, synthesis, usage, analytics, publication, archival, purging**.
-6. **Synthesis** creates new data by applying logic to existing data; **publication** sends data outside the organization's use and cannot be recalled.
+6. **Synthesis** creates new data by applying logic to existing data; **publication** sends data outside the organization and cannot be recalled.
 7. Preprocessing steps: **consolidation, cleaning, transformation, reduction**.
 8. **Litigation holds** override normal destruction schedules.
 9. **Penetration testing** exploits weaknesses; **vulnerability scanning** identifies them.

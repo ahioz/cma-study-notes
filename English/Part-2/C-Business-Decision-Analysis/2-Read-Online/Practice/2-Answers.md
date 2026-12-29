@@ -77,7 +77,7 @@
 
 **27. D.** It reflects a past expenditure that no decision can change. *Why not the others:* A is a future, relevant inflow; B is a future cost; C is an opportunity cost.
 
-**28. D.** 12,000 + 3 × 18,000 – 60,000 = **+$6,000**. Book value is sunk. *Why not the others:* A deducts the $28,000 book loss; B ignores the sale proceeds; C counts the book value as a benefit.
+**28. D.** 12,000 + 3 × 18,000 – 60,000 = **+$6,000**. Book value is sunk. *Why not the others:* A deducts the $28,000 book loss; B ignores the sale proceeds; C adds the $28,000 book loss as a benefit instead of ignoring it.
 
 **29. A.** Nothing is given up by using capacity that would otherwise be idle. *Why not the others:* B fixed costs are incurred anyway; C not available if no alternative use exists; D includes irrelevant fixed costs.
 
@@ -99,7 +99,7 @@
 
 **38. C.** (18 – 12) × 5,000 = **+$30,000**; fixed overhead does not change. *Why not the others:* A deducts full cost including fixed overhead; B includes the variable selling cost not incurred; D compares with the regular price.
 
-**39. B.** Order CM 4,000 × 10 = 40,000; lost regular CM 3,000 × 20 = 60,000; net **–$20,000**. *Why not the others:* A ignores the regular sales lost; C counts lost CM on all 4,000 units; D reverses the sign of the net effect.
+**39. B.** Order CM 4,000 × 10 = 40,000; lost regular CM 3,000 × 20 = 60,000; net **–$20,000**. *Why not the others:* A ignores the regular sales lost; C counts lost regular CM on all 4,000 units (4,000 × $20) and ignores the order's own $40,000 CM; D reverses the sign of the net effect.
 
 **40. A.** 20 + 60,000 ÷ 4,000 = **$35**. *Why not the others:* B ignores the opportunity cost; C is the regular price; D is the offered price.
 
@@ -111,7 +111,7 @@
 
 **44. A.** Incremental revenue 30,000 – processing cost 25,000 = **+$5,000**; joint costs are irrelevant. *Why not the others:* B includes allocated joint costs; C ignores the processing cost; D joint costs are irrelevant.
 
-**45. C.** CM lost 80,000 – fixed costs avoided 50,000 = **$30,000** decrease. *Why not the others:* A assumes allocated costs disappear; B ignores avoidable fixed costs; D treats allocated costs as avoidable.
+**45. C.** CM lost 80,000 – fixed costs avoided 50,000 = **$30,000** decrease. *Why not the others:* A assumes allocated costs disappear; B ignores avoidable fixed costs; D counts only the $45,000 of allocated common costs as a saving and ignores the CM lost and the avoidable fixed costs.
 
 **46. A.** CM per machine hour: A $10, B $15, C **$18**. *Why not the others:* B has the highest CM per unit but the lowest CM per hour; C ranks second per hour; D CM per hour differs.
 
@@ -121,7 +121,7 @@
 
 **49. D.** 40,000 × (1 – 0.30) = **$28,000**. *Why not the others:* A ignores taxes; B is the tax; C adds the tax.
 
-**50. B.** The $30,000 loss is deductible: 30,000 × 25% = **$7,500**. Book value is sunk, but its tax effect is relevant. *Why not the others:* A taxes the sale proceeds; C the tax effect of the loss is a future cash flow; D applies the rate to the full book value.
+**50. B.** The $30,000 loss is deductible: 30,000 × 25% = **$7,500**. Book value is sunk, but its tax effect is relevant. *Why not the others:* A taxes the sale proceeds; C the tax effect of the loss is a future cash flow; D ($12,500 = 50,000 × 25%) is the tax shield the remaining book value would give through depreciation if the old machine were kept; that is a separate relevant flow in the full replacement analysis, not the tax effect of the sale.
 
 **51. C.** It does not differ between the alternatives. *Why not the others:* A avoidable if bought; B avoidable fixed cost; D opportunity cost.
 
@@ -151,9 +151,9 @@
 
 **64. C.** It evaluates the value chain to remove cost without reducing customer value. *Why not the others:* A is a pricing decision; B may add non-valued cost; D is a costing method.
 
-**65. B.** Customers do not pay for internal movement. *Why not the others:* A transforms the product; C adds value; D contributes to customer value.
+**65. B.** Customers do not pay for internal movement. *Why not the others:* A transforms the product; C adds value; D design that improves performance customers want is value-added.
 
-**66. C.** %ΔQ = –100 ÷ 450 = –22.2%; %ΔP = 2 ÷ 11 = 18.2%; Ed = **–1.22**. *Why not the others:* A uses beginning values as bases (–20% ÷ 20%); B inverts the ratio; D mixes bases (–20% ÷ 16.7%).
+**66. C.** %ΔQ = –100 ÷ 450 = –22.2%; %ΔP = 2 ÷ 11 = 18.2%; Ed = **–1.22**. *Why not the others:* A uses beginning values as bases (–20% ÷ 20%); B inverts the ratio; D mixes bases (–25% ÷ 20%, using the ending quantity and the beginning price).
 
 **67. D.** Quantity falls less than proportionally, so revenue rises. *Why not the others:* A occurs with elastic demand; B occurs with unit elasticity; C occurs with perfectly elastic demand.
 

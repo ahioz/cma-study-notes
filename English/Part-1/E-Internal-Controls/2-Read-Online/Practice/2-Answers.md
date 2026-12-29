@@ -59,7 +59,7 @@
 
 **19. D.** Section 302 requires certification by the CEO and CFO. A is Section 203. B is Section 101. C is Section 401.
 
-**20. B.** 404(b) requires auditor attestation on ICFR. A is related to Section 406. C is Section 407. D is Section 806.
+**20. B.** 404(b) requires auditor attestation on ICFR. A is related to Section 406. C relates to Section 407, which requires disclosure of whether the audit committee has a financial expert, not that it include one. D is Section 806.
 
 **21. A.** The PCAOB is overseen by the SEC and sets standards for audits of issuers. Accounting standards are set by the FASB (B). Private company audits follow AICPA standards (C). It is independent of the AICPA (D).
 

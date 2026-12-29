@@ -127,7 +127,7 @@ Non-financial companies are more concerned about cash flows and earnings than ab
 >
 > Expected net income is $24 million (standard deviation $5 million) on 20 million shares (expected EPS $1.20). At 95% confidence, net income should not fall below 24 – 1.645 × 5 = $15.78 million: **EaR = $8.23 million**; EPS would be about $0.79.
 >
-> If Najd's loan covenant requires operating cash flow of at least $35 million, the CFaR analysis shows a little less than a 5% chance of a breach; management may hedge or arrange additional liquidity.
+> If Najd's loan covenant requires operating cash flow of at least $35 million: z = (35 − 50) ÷ 8 = −1.875, so the probability of a breach is about 3%, which is below 5% because $35 million is below the 95% floor of $36.84 million. Management may still hedge or arrange additional liquidity.
 
 ## 1.10 Value at risk (VaR) (LOS D.s)
 

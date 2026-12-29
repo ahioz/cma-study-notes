@@ -120,7 +120,7 @@ If any condition fails, the transfer is a **secured borrowing**: the receivables
 > | Recourse liability | | 1,500 |
 > | Accounts receivable | | 100,000 |
 >
-> **(c) With recourse, failing the sale conditions (secured borrowing):** receivables stay on the balance sheet. Riyadh records Dr Cash 92,000, Dr Due from factor 5,000, Dr Interest (finance) expense 3,000, Cr Liability to factor 100,000. As customers pay the factor, both the receivables and the liability are reduced.
+> **(c) With recourse, failing the sale conditions (secured borrowing):** receivables stay on the balance sheet (they may be shown as pledged/assigned). Riyadh records only the borrowing: Dr Cash 92,000, Dr Interest (finance) expense 3,000, Cr Liability to factor (note payable) 95,000. No "due from factor" is recorded, because the holdback relates to receivables Riyadh still reports. As customers pay, the receivables and the liability are reduced. Any holdback the factor later releases is received in cash.
 >
 > **Ratio effect:** a sale without recourse reduces receivables and increases cash, which shortens days sales outstanding (DSO). A secured borrowing increases liabilities and leaves DSO unchanged.
 
@@ -157,7 +157,7 @@ Inventory cost includes all costs to bring the goods to their **present location
 | Import duties and non-recoverable taxes | Storage costs after production (unless necessary before a further production stage, e.g., aging wine) |
 | **Freight-in** and handling | Administrative overhead not related to production |
 | Direct materials, direct labor, and **production overhead** (variable and fixed) for manufactured goods | **Selling costs** and **freight-out** (delivery to customers) |
-| Fixed production overhead based on **normal capacity** (unallocated overhead from low production is expensed) | Interest costs (generally; see qualifying assets under IFRS) |
+| Fixed production overhead based on **normal capacity** (unallocated overhead from low production is expensed) | Interest costs (generally; under both U.S. GAAP and IFRS, interest is capitalized only for qualifying assets, e.g. inventory built as a discrete long-term project, such as ships or real estate, not routinely manufactured goods) |
 
 **Purchase discounts: gross vs. net method**
 - **Gross method:** purchases are recorded at the invoice price; discounts taken are recorded when paid (as a reduction of purchases).

@@ -132,7 +132,7 @@ A company can be **solvent but illiquid** (valuable long-term assets but no cash
 
 **Effect of shifting from equity to debt (LOS A.2.g, A.2.h)**
 - Higher debt ratios and equity multiplier → higher **financial risk** (fixed interest and repayment obligations, higher bankruptcy risk), and lower solvency.
-- Debt is usually **cheaper** than equity (interest is tax-deductible and lenders require lower returns), so moderate leverage can **raise ROE** when the return on assets exceeds the after-tax cost of debt.
+- Debt is usually **cheaper** than equity (interest is tax-deductible and lenders require lower returns), so moderate leverage can **raise ROE** when the return on assets **before interest and after tax** (EBIT × (1 – t) ÷ total assets) exceeds the after-tax cost of debt (interest rate × (1 – t)). Net-income ROA is already after interest, so it is not the right measure for this test.
 - **ROE = ROA × Equity multiplier** (when ROA is measured with net income): increasing leverage magnifies ROE upward in good years and downward in bad years.
 
 > **Example 2.4: Effect of capital structure on ROE**
@@ -183,7 +183,7 @@ At Najd Industrial, debt-to-equity rose from 0.95 to 1.05, coverage fell, and sh
 3. Buying inventory for cash leaves the current ratio unchanged but **lowers the quick ratio**.
 4. **DOL** = contribution margin ÷ EBIT; **DFL** = EBIT ÷ EBT (without preferred stock); **DTL** = DOL × DFL.
 5. Equity multiplier = total assets ÷ equity = 1 + D/E.
-6. Leverage raises ROE only when the return on assets exceeds the **after-tax cost of debt**.
+6. Leverage raises ROE only when the return on assets **before interest and after tax** (EBIT × (1 – t) ÷ total assets) exceeds the after-tax cost of debt (interest rate × (1 – t)).
 7. **Times interest earned** uses EBIT (before interest and taxes), not net income.
 8. **Solvency** is long-term; **liquidity** is short-term.
 

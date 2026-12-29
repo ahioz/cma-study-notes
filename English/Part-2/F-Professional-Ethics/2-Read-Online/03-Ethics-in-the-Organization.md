@@ -85,7 +85,7 @@ For a code to be effective, it must be supported by leaders, communicated and un
 **Whistleblowing** is reporting illegal, unethical, or improper conduct to people or bodies able to act (internally or externally).
 - **Internal channels:** supervisors, compliance office, internal audit, audit committee, and confidential and anonymous **hotlines** (required for US public companies under SOX: audit committees must establish procedures for confidential, anonymous submission of concerns about accounting or auditing matters).
 - **Protection:** organizations must **prohibit retaliation**; laws protect whistleblowers in many jurisdictions (e.g., SOX section 806 for employees of public companies; the **Dodd-Frank Act** whistleblower program, under which the SEC pays awards of 10% to 30% of monetary sanctions over $1 million for original information; the EU Whistleblower Directive).
-- **External reporting** may be appropriate when internal channels fail or the law requires it; under the IMA resolution guidance, contacting outside parties is generally appropriate only for clear legal violations (Topic 2).
+- **External reporting** may be appropriate when internal channels fail or the law requires it. The current IMA resolution guidance (Topic 2) does not address outside reporting directly: it tells members to follow the organization's policies (including anonymous reporting), consult their own attorney about legal obligations, rights, and risks, and respect the Confidentiality standard (disclose confidential information only when authorized or legally required). The older rule that outside contact is appropriate only for clear legal violations comes from the pre-2017 Statement.
 - Effective programs: multiple channels, anonymity, prompt and fair investigation, feedback to reporters, protection from retaliation, and analysis of reports to improve controls.
 
 ## 3.10 Ethical vs. legal behavior (LOS F.3.n)
@@ -100,7 +100,7 @@ Laws set **minimum** standards and often lag behind practice; ethics asks what i
 ## 3.11 Anti-bribery laws: the US FCPA and the UK Bribery Act (LOS F.3.o)
 
 ### US Foreign Corrupt Practices Act (FCPA, 1977)
-- **Anti-bribery provisions:** prohibit US companies and citizens, foreign companies listed in the US (issuers), and anyone acting in the US from offering or paying anything of value to a **foreign government official**, political party, or candidate to obtain or retain business or gain an improper advantage. Payments through intermediaries (agents, consultants) are covered if the company knew or should have known.
+- **Anti-bribery provisions:** prohibit US companies and citizens, foreign companies listed in the US (issuers), and anyone acting in the US from offering or paying anything of value to a **foreign government official**, political party, or candidate to obtain or retain business or gain an improper advantage. Payments through intermediaries (agents, consultants) are covered if the company knows, or is aware of a high probability, that the payment will be passed on to a foreign official; deliberately ignoring red flags (willful blindness) counts as knowledge.
 - **Accounting provisions** (apply to issuers): keep **books and records** that accurately and fairly reflect transactions in reasonable detail, and maintain a system of **internal accounting controls** that provides reasonable assurance.
 - **Exception:** **facilitating (grease) payments** for routine governmental actions (e.g., processing visas, providing utilities) are permitted under the FCPA (but must be recorded properly and may be illegal under local law).
 - **Affirmative defenses:** the payment was lawful under the written laws of the foreign country; or it was a reasonable and bona fide expenditure (e.g., travel) directly related to promoting products or performing a contract.
@@ -112,18 +112,18 @@ Generally considered stricter than the FCPA:
 - Covers bribery of **private parties** as well as public officials.
 - **No exception for facilitation payments.**
 - The only defense to the corporate offense is having **adequate procedures** to prevent bribery (risk assessment, top-level commitment, due diligence, communication and training, monitoring).
-- Applies to organizations that carry on business in the UK, wherever the bribery occurs.
+- The failure-to-prevent offense applies to any organization that carries on business (or part of a business) in the UK, wherever the bribery occurs and whoever commits it; the other offenses apply to acts in the UK or by persons with a close connection to the UK (e.g., British citizens, UK residents, UK-incorporated bodies).
 
 | | FCPA | UK Bribery Act |
 |---|---|---|
 | Bribery of foreign public officials | Yes | Yes |
 | Commercial (private) bribery | No (covered by other US laws) | Yes |
-| Receiving bribes | No | Yes |
+| Receiving bribes | No under the FCPA (but the Foreign Extortion Prevention Act of 2023 criminalizes foreign officials demanding or accepting bribes from US issuers, domestic concerns, or persons in the US) | Yes |
 | Facilitation payments | Allowed (exception) | Prohibited |
 | Corporate failure to prevent bribery | No specific offense | Yes (defense: adequate procedures) |
 | Accounting/record-keeping provisions | Yes | No (but covered by other UK laws) |
 
-> **Example 3.1:** A sales manager of a US-listed company pays $5,000 to a foreign customs official so that the company's goods clear customs faster than competitors' goods. This is not a routine governmental action to which the company is already entitled, and it gains an improper advantage: it likely violates the FCPA. If the company also does business in the UK, even a small routine facilitation payment would violate the UK Bribery Act.
+> **Example 3.1:** A sales manager of a US-listed company pays $5,000 to a foreign customs official so that the company's goods clear customs faster than competitors' goods. Customs clearance of lawfully imported goods is a routine, non-discretionary governmental action to which the company is entitled, so a payment made **only to speed it up** may qualify as a **facilitating payment** under the FCPA (it must still be recorded accurately in the books). The amount and purpose must be examined closely, however: the $5,000 size and the aim of beating competitors are red flags. If the payment buys a **discretionary** decision or an improper advantage (e.g., skipping a required inspection, classifying goods at a lower duty rate, or admitting non-compliant goods), it is a **bribe** and violates the FCPA. If the company also does business in the UK, even a small routine facilitation payment would violate the UK Bribery Act.
 
 ---
 

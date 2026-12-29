@@ -135,7 +135,7 @@ A **supply chain** is the flow of goods, services, information, and money from t
 - Loss of internal skills and knowledge; reputational risk (supplier labor practices).
 - Hidden costs: contract management, monitoring, transition.
 
-**Decision rule (make or buy):** compare the outside price with the **relevant (avoidable) cost** of making, plus any **opportunity cost** of the capacity used. Unavoidable fixed costs are irrelevant (this analysis is developed further in Part 2, Section B).
+**Decision rule (make or buy):** compare the outside price with the **relevant (avoidable) cost** of making, plus any **opportunity cost** of the capacity used. Unavoidable fixed costs are irrelevant (this analysis is developed further in Part 2, Section C: Decision Analysis).
 
 > **Example 4.2: Outsourcing a component**
 > Abha Motors makes 20,000 valves per year. Its full cost per valve is $38: DM $14, DL $9, variable overhead $5, and allocated fixed overhead $10 ($200,000 in total). If valves are bought, $80,000 of the fixed overhead (a leased machine and a supervisor) can be avoided. A supplier offers valves at $31. The freed space could be rented for $25,000 per year.
@@ -156,7 +156,7 @@ A **supply chain** is the flow of goods, services, information, and money from t
 |---|---|---|
 | **Theoretical (ideal) capacity** | Maximum output at full efficiency 100% of the time, with no breakdowns, maintenance, or setups | Supply-based; unattainable |
 | **Practical capacity** | Theoretical capacity less unavoidable interruptions (maintenance, holidays, setups) | Supply-based; attainable |
-| **Normal capacity utilization** | Average expected demand over a period long enough to cover seasonal and cyclical swings (2 to 5 years) | Demand-based |
+| **Normal capacity utilization** | Average expected demand over a period long enough to even out seasonal and cyclical swings (often 2 to 3 years) | Demand-based |
 | **Master-budget capacity utilization** | Expected demand for the coming year only | Demand-based |
 
 The choice of **denominator level** for the fixed overhead rate affects:
@@ -182,11 +182,11 @@ The choice of **denominator level** for the fixed overhead rate affects:
 - **Product costs reflect only the capacity customers actually use.** Customers should not pay for unused capacity.
 - **Avoids the downward demand spiral:** with master-budget capacity, a fall in demand raises the fixed cost per unit, which leads to higher prices, which reduces demand further, which raises costs again.
 - **Makes unused capacity visible** as a separate cost to be managed.
-- **Consistent with financial reporting principles:** IFRS (IAS 2) and US GAAP allocate fixed overhead to inventory on the basis of **normal capacity** and expense the cost of abnormally low production or idle plant instead of adding it to inventory. Using practical capacity internally applies the same idea: the cost of unused capacity is a period cost, not part of the cost of good units.
+- **Consistent with financial reporting principles:** IFRS (IAS 2) and US GAAP allocate fixed overhead to inventory on the basis of **normal capacity** and expense the cost of abnormally low production or idle plant instead of adding it to inventory. Using practical capacity internally applies the same idea: the cost of unused capacity is a period cost, not part of the cost of good units. Note that the GAAP/IFRS basis is normal capacity, not practical capacity. A company that uses practical capacity internally may need to adjust inventory for external reporting if the difference is material.
 
 **Theoretical capacity** is unattainable and creates large unfavorable variances that demotivate. **Normal capacity** smooths costs across years and is useful for long-term pricing. **Master-budget capacity** gives the closest match between applied and actual costs in the year but hides unused capacity.
 
-**Tax and reporting:** if the production-volume variance is written off to COGS, income is lower with larger denominators in the year the variance arises. Using a larger denominator lowers inventory values under absorption costing.
+**Tax and reporting:** if the production-volume variance is written off to COGS, the denominator choice affects operating income only through the change in inventory. When production exceeds sales, a larger denominator (lower fixed rate) defers less fixed overhead in inventory and gives lower income. When sales exceed production, it gives higher income. When production equals sales, income is the same under any denominator. A larger denominator always gives lower inventory values under absorption costing.
 
 ## 4.8 Theory of constraints (TOC) (LOS D.4.j)
 

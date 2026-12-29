@@ -155,7 +155,7 @@ The general approach for all short-term decisions (special orders, make-or-buy, 
 - Treating **unitized fixed costs** as variable (fixed cost per unit changes with volume).
 - Including **allocated** common costs that will continue.
 - Ignoring **opportunity costs** when capacity is limited.
-- Ignoring **sunk** costs incorrectly (e.g., counting the book value of old equipment).
+- **Including** sunk costs (e.g., counting the book value of old equipment or past spending).
 - Focusing only on short-term income when long-term relationships or pricing are affected.
 
 ---

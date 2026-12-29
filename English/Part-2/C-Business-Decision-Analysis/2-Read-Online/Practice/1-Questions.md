@@ -406,7 +406,7 @@ Answer all questions before checking [Answers.md](2-Answers.md). Allow about 1.5
 - A. Assembling the product
 - B. Moving materials between workstations
 - C. Installing a feature customers want
-- D. Testing that ensures required product performance through design
+- D. Designing the product to improve the performance customers want
 
 **66.** When the price rises from $10 to $12, quantity demanded falls from 500 to 400 units. Using the midpoint method, the price elasticity of demand is about:
 - A. –1.00 (unit elastic)

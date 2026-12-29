@@ -52,6 +52,8 @@ Capital budgeting uses **incremental after-tax cash flows**, not accounting prof
 | **Operating cash flows (Years 1 to n)** | Incremental revenues – incremental cash operating costs, after tax, + depreciation tax shield |
 | **Terminal cash flows (final year)** | After-tax salvage value of new assets + recovery of net working capital – any removal or cleanup costs (after tax) |
 
+In a **replacement** decision, operating cash flows are incremental to keeping the old asset: the tax shield is on **incremental depreciation** = depreciation on the new asset – depreciation the old asset would have had. The terminal cash flow is reduced by the after-tax salvage the old asset would have had at the end of the horizon.
+
 ## 1.3 Effects of income taxes on cash flows (LOS E.1.c)
 
 ```
@@ -85,7 +87,7 @@ After-tax proceeds = Sale price – Tax on gain (or + Tax saving on loss)
 > | **Initial investment (Year 0)** | **(1,075,000)** |
 
 > **Example 1.2: Annual operating cash flows**
-> The new line will increase revenues by $800,000 a year and cash operating costs by $400,000 a year for 5 years. It is depreciated straight-line over 5 years for tax ($200,000 a year, zero salvage for tax purposes). (For simplicity, assume the old machine was fully depreciated apart from its $30,000 book value, which would have been deducted only on disposal.)
+> The new line will increase revenues by $800,000 a year and cash operating costs by $400,000 a year for 5 years. It is depreciated straight-line over 5 years for tax ($200,000 a year, zero salvage for tax purposes). (For simplicity, assume the old machine would generate no further tax depreciation and no salvage value if kept, so all depreciation on the new line is incremental.)
 >
 > | Item | Amount ($) |
 > |---|---|
