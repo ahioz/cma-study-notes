@@ -102,7 +102,7 @@ Raw data are rarely ready for analysis. **Data preprocessing** prepares them; it
 A **record retention policy** specifies **which records** must be kept, **for how long**, in **what form**, **where**, and **how they are destroyed**. It balances legal requirements, business needs, storage costs, and privacy obligations.
 
 **Considerations**
-- **Legal and regulatory requirements:** tax laws (e.g., the US IRS generally requires records supporting a return to be kept at least three years, longer in some cases, and employment tax records four years; many tax authorities require longer periods, such as Saudi ZATCA's requirement to keep accounting records for at least six years), securities laws (SOX Section 802 makes destruction of records to obstruct investigations a crime; auditors keep audit workpapers seven years), labor laws, and industry rules (banking, health care).
+- **Legal and regulatory requirements:** tax laws (e.g., the US IRS generally requires records supporting a return to be kept at least three years, longer in some cases, and employment tax records four years; many other tax authorities require five to ten years), securities laws (SOX Section 802 makes destruction of records to obstruct investigations a crime; auditors keep audit workpapers seven years), labor laws, and industry rules (banking, health care).
 - **Business needs:** contracts, warranties, intellectual property, historical analysis.
 - **Privacy laws:** personal data must not be kept longer than necessary for its purpose (the GDPR "storage limitation" principle); people may have a right to erasure.
 - **Litigation holds:** when litigation or an investigation is anticipated, normal destruction must be **suspended** for relevant records.
